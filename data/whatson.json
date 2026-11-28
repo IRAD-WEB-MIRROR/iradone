@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -36,40 +36,6 @@
     "en": "Mountains and Dreams, Threads of History, History in Bronze and Modern Rhythms. Closed 14 November."
    },
    "tulpar": "palaceofart"
-  },
-  {
-   "id": "season-ak-2026-11-28",
-   "kind": "concert",
-   "date": "2026-11-28",
-   "time": "18:00",
-   "title": {
-    "en": "Ak-Kuu"
-   },
-   "who": "Ak-Kuu State Folk Dance Ensemble",
-   "venue": "Talas Philharmonic",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://akkuu.korkom.org/tours.html",
-   "price": "200–600 som",
-   "note": {
-    "en": "Aylanma, kelin bii, jorgo: the full concert in two parts."
-   }
-  },
-  {
-   "id": "season-op-2026-11-28",
-   "kind": "stage",
-   "date": "2026-11-28",
-   "time": "18:30",
-   "title": {
-    "en": "Eugene Onegin",
-    "ru": "Евгений Онегин"
-   },
-   "who": "Viktor Lee (Onegin), Aizada Kemel (Tatyana) · cond. Dmitry Ten",
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "300–1,500 som"
   },
   {
    "id": "season-op-2026-11-29",
