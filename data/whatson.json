@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -36,36 +36,6 @@
     "en": "Mountains and Dreams, Threads of History, History in Bronze and Modern Rhythms. Closed 14 November."
    },
    "tulpar": "palaceofart"
-  },
-  {
-   "id": "season-op-2026-11-29",
-   "kind": "stage",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "title": {
-    "en": "Ballet School gala",
-    "ru": "Концерт хореографического училища"
-   },
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "free"
-  },
-  {
-   "id": "season-te-2026-11-29-1700",
-   "kind": "stage",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "title": {
-    "en": "Three Sisters (Chekhov)",
-    "ru": "«Три сестры»"
-   },
-   "venue": "Nurzhan Russian Drama Theatre",
-   "city": "Nurzhan",
-   "city_ru": "Нуржан",
-   "url": "https://nurzhan-drama.korkom.org/",
-   "price": "150–400 som"
   },
   {
    "id": "tsu-lecture-1916-1203",
