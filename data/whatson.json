@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -36,23 +36,6 @@
     "en": "Mountains and Dreams, Threads of History, History in Bronze and Modern Rhythms. Closed 14 November."
    },
    "tulpar": "palaceofart"
-  },
-  {
-   "id": "tsu-lecture-1916-1203",
-   "kind": "lecture",
-   "date": "2026-12-03",
-   "time": "15:00",
-   "title": {
-    "en": "Open lecture: the 1916 revolt in the northern valleys, new sources",
-    "ru": "Открытая лекция: восстание 1916 года в северных долинах, новые источники"
-   },
-   "who": "Prof. Asel Toktogulova",
-   "venue": "Talas State University, Main building, Hall 214",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talasuniversity.org/news/",
-   "price": "free",
-   "tulpar": "tsu"
   },
   {
    "id": "tsu-open-day-1205",
