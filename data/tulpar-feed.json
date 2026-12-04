@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:59+06:00",
+ "updated": "2026-12-04T16:38+06:00",
  "posts": [
   {
    "id": "d1204-iradtimes-s2",
@@ -49,16 +49,16 @@
    "handle": "vnurzhan",
    "time": "2026-12-04T13:26+06:00",
    "text": {
-    "en": "In case you missed it: Heating is on: the old mains meet the first cold weeks",
-    "ir": "Okuy elek bolsoñuz: Heating is on: the old mains meet the first cold weeks",
-    "ru": "Если пропустили: Отопление идёт: старые магистрали встречают первые холода"
+    "en": "Diesel for the spring campaign: the minister asks NurGaz for a 75% share",
+    "ir": "Diesel for the spring campaign: the minister asks NurGaz for a 75% share",
+    "ru": "Дизтопливо для весенней посевной: министр просит у «НурГаза» долю в 75%"
    },
    "link": {
-    "url": "https://vnurzhan.com/en/news/otoplenie-magistrali-pervye-holoda.html",
+    "url": "https://vnurzhan.com/en/news/dizel-posevnaya-nurgaz-dolya.html",
     "site": "vnurzhan.com",
-    "title": "Heating is on: the old mains meet the first cold weeks",
-    "desc": "The heating season in Nurzhan is under way, and the city's heat networks enter their first properly cold weeks. Most of the pipes date from the Soviet panel-block era.",
-    "image": "https://vnurzhan.com/photos/vn_navbahor_street.jpg"
+    "title": "Diesel for the spring campaign: the minister asks NurGaz for a 75% share",
+    "desc": "Agriculture and Water Resources Minister Melis Nurmatov has asked for the Nurzhan refinery's share of the 2027 spring farm diesel to rise from 61% to 75%. NurGaz promised to study the request and reply by mid-January.",
+    "image": "https://vnurzhan.com/photos/vn_tank_farm.jpg"
    },
    "stats": {
     "replies": 11,
@@ -89,6 +89,28 @@
    }
   },
   {
+   "id": "d1204-vnurzhan-s2",
+   "handle": "vnurzhan",
+   "time": "2026-12-04T12:14+06:00",
+   "text": {
+    "en": "Eski-Aryk: tender announced for the canal's last 9 kilometres",
+    "ir": "Eski-Aryk: tender announced for the canal's last 9 kilometres",
+    "ru": "«Эски-Арык»: на последние 9 километров канала объявлен тендер"
+   },
+   "link": {
+    "url": "https://vnurzhan.com/en/news/eski-aryk-tender-devyat-kilometrov.html",
+    "site": "vnurzhan.com",
+    "title": "Eski-Aryk: tender announced for the canal's last 9 kilometres",
+    "desc": "The Ministry of Agriculture and Water Resources has put out a tender for the third and last stage of the Eski-Aryk canal rebuild in Chu District. The lot is valued at 41.5 million som, and the work is meant to be finished before the 2028 irrigation season.",
+    "image": "https://vnurzhan.com/photos/vn_flats.jpg"
+   },
+   "stats": {
+    "replies": 6,
+    "reposts": 18,
+    "likes": 229
+   }
+  },
+  {
    "id": "d1204-tsu-wo-tsu-open-day-1205",
    "handle": "tsu",
    "time": "2026-12-04T11:00+06:00",
@@ -105,6 +127,21 @@
     "replies": 77,
     "reposts": 60,
     "likes": 864
+   }
+  },
+  {
+   "id": "d1204-chuybank-promo2",
+   "handle": "chuybank",
+   "time": "2026-12-04T11:00+06:00",
+   "text": {
+    "en": "Your Chuy Commercial Bank is never far away: 33 branches, 16 of them in Nurzhan. Payments clear through the Bank of Irad Clearing House. Drop in and say hello!",
+    "ir": "Çuy Kommerçeskiy Bankı hamişa jakında: 33 filial, anın 16sı Nurjanda. Töölör Irad Bankınıñ Kliring Üyü arkıluu ötöt. Kirip, salamdaşıp ketiñiz!",
+    "ru": "Коммерческий банк «Чуй» всегда рядом: 33 отделения, 16 из них в Нуржане. Платежи проходят через Клиринговую палату Банка Ирада. Заходите, будем рады!"
+   },
+   "stats": {
+    "replies": 15,
+    "reposts": 35,
+    "likes": 220
    }
   },
   {
@@ -132,11 +169,11 @@
   {
    "id": "d1204-jilmay-promo1",
    "handle": "jilmay",
-   "time": "2026-12-04T10:00+06:00",
+   "time": "2026-12-04T10:30+06:00",
    "text": {
-    "en": "Selling a horse, a car or a sofa? List it on Jılmay. Horses yes, cows no (Rules §4.2). 😊",
-    "ir": "At, mashina je divan satasızbı? Jılmayga koyuñuz. Attar ooba, uylar jok (§4.2). 😊",
-    "ru": "Продаёте коня, машину или диван? Выставляйте на Jılmay. Кони — да, коровы — нет (§4.2). 😊"
+    "en": "📦 Jılmay Cargo brings your parcels from our Bishkek warehouse in 5–9 days! $3.50 a kilo to the cities, $4.80 to the ISEZ districts, $8.00 to the ATR. Cargo and outside purchases are priced in US dollars only.",
+    "ir": "📦 Jılmay Cargo posılkalarıñızdı Bişkektegi saktan 5–9 künde alıp keledi! Şaarlarga kilosu $3.50, ISEZ rayondoruna $4.80, ATRga $8.00. Cargo menen sırttan satıp alganga baa dollar menen gana.",
+    "ru": "📦 Jılmay Cargo привезёт ваши посылки со склада в Бишкеке за 5–9 дней! В города — $3,50 за кг, в районы ISEZ — $4,80, в АТР — $8,00. Карго и внешние покупки — только в долларах США."
    },
    "stats": {
     "replies": 26,
@@ -177,6 +214,46 @@
     "replies": 37,
     "reposts": 55,
     "likes": 621
+   }
+  },
+  {
+   "id": "d1204-talasherald-n4",
+   "handle": "talasherald",
+   "time": "2026-12-04T05:50+06:00",
+   "text": {
+    "en": "Eski-Aryk final 9 km goes to tender at 41.5m som; donor partners unnamed"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-04-eski-aryk-final-9-km-goes-to-tender-at-41-5m-som-donor-partners-unname.html",
+    "site": "talasherald.com",
+    "title": "Eski-Aryk final 9 km goes to tender at 41.5m som; donor partners unnamed",
+    "desc": "The Ministry of Agriculture and Water Resources ties the work to a US$14 million package, but nothing is signed and stages one and two never had a published cost.",
+    "image": "https://talasherald.com/photos/chu-canal.jpg"
+   },
+   "stats": {
+    "replies": 107,
+    "reposts": 147,
+    "likes": 1342
+   }
+  },
+  {
+   "id": "d1204-talasherald-n3",
+   "handle": "talasherald",
+   "time": "2026-12-04T05:41+06:00",
+   "text": {
+    "en": "Ministry runs two-hour free HIV test stand at Talas bus station"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-04-ministry-runs-two-hour-free-hiv-test-stand-at-talas-bus-station.html",
+    "site": "talasherald.com",
+    "title": "Ministry runs two-hour free HIV test stand at Talas bus station",
+    "desc": "The World AIDS Day stand offered anonymous rapid tests with no referral needed; the ministry has not said whether it will return to district bus stops.",
+    "image": "https://talasherald.com/photos/polyclinic.jpg"
+   },
+   "stats": {
+    "replies": 7,
+    "reposts": 16,
+    "likes": 99
    }
   },
   {
