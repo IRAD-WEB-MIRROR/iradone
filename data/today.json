@@ -1,8 +1,8 @@
 {
- "date": "2026-12-04",
- "updated": "2026-12-04T03:07+06:00",
+ "date": "2026-12-06",
+ "updated": "2026-12-06T03:07+06:00",
  "label": {
-  "en": "Market data, 4 December 2026",
+  "en": "Market data, 6 December 2026",
   "ir": "Bazar maalımatı",
   "ru": "Рыночные данные"
  },
@@ -24,7 +24,7 @@
     {
      "code": "EUR",
      "units": 1,
-     "som": 9.11
+     "som": 9.09
     },
     {
      "code": "CNY",
@@ -34,12 +34,12 @@
     {
      "code": "RUB",
      "units": 100,
-     "som": 10.12
+     "som": 10.15
     },
     {
      "code": "KZT",
      "units": 100,
-     "som": 1.84
+     "som": 1.83
     },
     {
      "code": "KGS",
@@ -49,7 +49,7 @@
     {
      "code": "UZS",
      "units": 1000,
-     "som": 0.7001
+     "som": 0.6968
     }
    ]
   },
@@ -63,24 +63,24 @@
     {
      "code": "USD",
      "units": 1,
-     "buy": 11.4,
-     "sell": 11.95
+     "buy": 11.45,
+     "sell": 11.9
     },
     {
      "code": "EUR",
      "units": 1,
-     "buy": 12.3,
-     "sell": 12.9
+     "buy": 12.25,
+     "sell": 12.85
     },
     {
      "code": "RUB",
      "units": 100,
-     "buy": 13.0,
-     "sell": 14.2
+     "buy": 13.05,
+     "sell": 14.25
     }
    ],
    "usd_mid": 11.675,
-   "usd_change": -0.025,
+   "usd_change": 0.0,
    "note": null
   }
  },
@@ -311,8 +311,8 @@
      "ru": "Талас"
     },
     "elevation_m": 1270,
-    "high": 0,
-    "low": -9,
+    "high": -1,
+    "low": -11,
     "code": 0,
     "label": {
      "en": "Clear",
@@ -322,38 +322,16 @@
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -6,
-     -8,
-     -9,
      -7,
-     -2,
-     0,
+     -10,
+     -11,
+     -8,
+     -4,
      -1,
-     -3
+     -2,
+     -4
     ],
     "forecast": [
-     {
-      "date": "2026-12-05",
-      "high": 0,
-      "low": -10,
-      "code": 1,
-      "label": {
-       "en": "Mainly clear",
-       "ir": "Negizinen achık",
-       "ru": "Преимущественно ясно"
-      }
-     },
-     {
-      "date": "2026-12-06",
-      "high": -1,
-      "low": -11,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2026-12-07",
       "high": 0,
@@ -363,6 +341,28 @@
        "en": "Fog",
        "ir": "Tuman",
        "ru": "Туман"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "high": -2,
+      "low": -8,
+      "code": 45,
+      "label": {
+       "en": "Fog",
+       "ir": "Tuman",
+       "ru": "Туман"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "high": 2,
+      "low": -10,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
       }
      }
     ]
@@ -375,49 +375,27 @@
      "ru": "Нуржан"
     },
     "elevation_m": 470,
-    "high": 1,
-    "low": -9,
-    "code": 2,
+    "high": -4,
+    "low": -12,
+    "code": 45,
     "label": {
-     "en": "Partly cloudy",
-     "ir": "Jarım-jartı bulut",
-     "ru": "Переменная облачность"
+     "en": "Fog",
+     "ir": "Tuman",
+     "ru": "Туман"
     },
     "precip_mm": 0.0,
-    "inversion": false,
+    "inversion": true,
     "temps_3h": [
-     -6,
-     -8,
      -9,
-     -7,
-     -2,
-     1,
-     0,
-     -3
+     -11,
+     -12,
+     -10,
+     -6,
+     -4,
+     -5,
+     -7
     ],
     "forecast": [
-     {
-      "date": "2026-12-05",
-      "high": -3,
-      "low": -10,
-      "code": 1,
-      "label": {
-       "en": "Mainly clear",
-       "ir": "Negizinen achık",
-       "ru": "Преимущественно ясно"
-      }
-     },
-     {
-      "date": "2026-12-06",
-      "high": -4,
-      "low": -12,
-      "code": 45,
-      "label": {
-       "en": "Fog",
-       "ir": "Tuman",
-       "ru": "Туман"
-      }
-     },
      {
       "date": "2026-12-07",
       "high": -1,
@@ -427,6 +405,28 @@
        "en": "Partly cloudy",
        "ir": "Jarım-jartı bulut",
        "ru": "Переменная облачность"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "high": -3,
+      "low": -10,
+      "code": 45,
+      "label": {
+       "en": "Fog",
+       "ir": "Tuman",
+       "ru": "Туман"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "high": -1,
+      "low": -8,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
       }
      }
     ]
@@ -439,49 +439,27 @@
      "ru": "Ийык Джаныл"
     },
     "elevation_m": 650,
-    "high": 5,
+    "high": 1,
     "low": -5,
-    "code": 2,
+    "code": 45,
     "label": {
-     "en": "Partly cloudy",
-     "ir": "Jarım-jartı bulut",
-     "ru": "Переменная облачность"
+     "en": "Fog",
+     "ir": "Tuman",
+     "ru": "Туман"
     },
     "precip_mm": 0.0,
-    "inversion": false,
+    "inversion": true,
     "temps_3h": [
-     -2,
-     -4,
-     -5,
      -3,
-     3,
-     5,
-     4,
-     2
+     -5,
+     -5,
+     -4,
+     0,
+     1,
+     1,
+     -1
     ],
     "forecast": [
-     {
-      "date": "2026-12-05",
-      "high": 3,
-      "low": -5,
-      "code": 2,
-      "label": {
-       "en": "Partly cloudy",
-       "ir": "Jarım-jartı bulut",
-       "ru": "Переменная облачность"
-      }
-     },
-     {
-      "date": "2026-12-06",
-      "high": 1,
-      "low": -5,
-      "code": 45,
-      "label": {
-       "en": "Fog",
-       "ir": "Tuman",
-       "ru": "Туман"
-      }
-     },
      {
       "date": "2026-12-07",
       "high": 3,
@@ -491,6 +469,28 @@
        "en": "Partly cloudy",
        "ir": "Jarım-jartı bulut",
        "ru": "Переменная облачность"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "high": 3,
+      "low": -5,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "high": 3,
+      "low": -4,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
       }
      }
     ]
@@ -503,8 +503,8 @@
      "ru": "Кызыл-Адыр"
     },
     "elevation_m": 880,
-    "high": 2,
-    "low": -7,
+    "high": 0,
+    "low": -10,
     "code": 0,
     "label": {
      "en": "Clear",
@@ -514,38 +514,16 @@
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -4,
-     -6,
      -7,
-     -4,
+     -9,
+     -10,
+     -7,
+     -3,
      0,
-     2,
-     1,
-     -1
+     -1,
+     -4
     ],
     "forecast": [
-     {
-      "date": "2026-12-05",
-      "high": 2,
-      "low": -8,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
-     {
-      "date": "2026-12-06",
-      "high": 0,
-      "low": -10,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2026-12-07",
       "high": 1,
@@ -555,6 +533,28 @@
        "en": "Mainly clear",
        "ir": "Negizinen achık",
        "ru": "Преимущественно ясно"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "high": 1,
+      "low": -8,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "high": 2,
+      "low": -7,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
       }
      }
     ]
@@ -567,8 +567,8 @@
      "ru": "Токтогул"
     },
     "elevation_m": 1000,
-    "high": -1,
-    "low": -9,
+    "high": -3,
+    "low": -11,
     "code": 45,
     "label": {
      "en": "Fog",
@@ -578,38 +578,16 @@
     "precip_mm": 0.0,
     "inversion": true,
     "temps_3h": [
-     -6,
+     -8,
+     -10,
+     -11,
      -9,
-     -9,
-     -7,
+     -5,
      -3,
-     -1,
-     -2,
-     -4
+     -4,
+     -6
     ],
     "forecast": [
-     {
-      "date": "2026-12-05",
-      "high": -3,
-      "low": -13,
-      "code": 45,
-      "label": {
-       "en": "Fog",
-       "ir": "Tuman",
-       "ru": "Туман"
-      }
-     },
-     {
-      "date": "2026-12-06",
-      "high": -3,
-      "low": -11,
-      "code": 45,
-      "label": {
-       "en": "Fog",
-       "ir": "Tuman",
-       "ru": "Туман"
-      }
-     },
      {
       "date": "2026-12-07",
       "high": -1,
@@ -619,6 +597,28 @@
        "en": "Partly cloudy",
        "ir": "Jarım-jartı bulut",
        "ru": "Переменная облачность"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "high": -1,
+      "low": -10,
+      "code": 45,
+      "label": {
+       "en": "Fog",
+       "ir": "Tuman",
+       "ru": "Туман"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "high": -2,
+      "low": -8,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
       }
      }
     ]
@@ -631,49 +631,27 @@
      "ru": "Базар-Коргон"
     },
     "elevation_m": 800,
-    "high": 4,
-    "low": -5,
-    "code": 2,
+    "high": 1,
+    "low": -6,
+    "code": 0,
     "label": {
-     "en": "Partly cloudy",
-     "ir": "Jarım-jartı bulut",
-     "ru": "Переменная облачность"
+     "en": "Clear",
+     "ir": "Achık",
+     "ru": "Ясно"
     },
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -2,
      -4,
      -5,
-     -3,
-     2,
-     4,
-     3,
-     1
+     -6,
+     -4,
+     -1,
+     1,
+     0,
+     -2
     ],
     "forecast": [
-     {
-      "date": "2026-12-05",
-      "high": 2,
-      "low": -6,
-      "code": 1,
-      "label": {
-       "en": "Mainly clear",
-       "ir": "Negizinen achık",
-       "ru": "Преимущественно ясно"
-      }
-     },
-     {
-      "date": "2026-12-06",
-      "high": 1,
-      "low": -6,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2026-12-07",
       "high": 3,
@@ -683,6 +661,28 @@
        "en": "Partly cloudy",
        "ir": "Jarım-jartı bulut",
        "ru": "Переменная облачность"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "high": 4,
+      "low": -4,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "high": 4,
+      "low": -4,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
       }
      }
     ]
@@ -695,49 +695,27 @@
      "ru": "Мерке"
     },
     "elevation_m": 700,
-    "high": 0,
-    "low": -10,
-    "code": 1,
+    "high": -1,
+    "low": -11,
+    "code": 0,
     "label": {
-     "en": "Mainly clear",
-     "ir": "Negizinen achık",
-     "ru": "Преимущественно ясно"
+     "en": "Clear",
+     "ir": "Achık",
+     "ru": "Ясно"
     },
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -7,
-     -9,
-     -10,
      -8,
+     -10,
+     -11,
+     -9,
      -3,
-     0,
      -1,
+     -2,
      -4
     ],
     "forecast": [
-     {
-      "date": "2026-12-05",
-      "high": -2,
-      "low": -11,
-      "code": 1,
-      "label": {
-       "en": "Mainly clear",
-       "ir": "Negizinen achık",
-       "ru": "Преимущественно ясно"
-      }
-     },
-     {
-      "date": "2026-12-06",
-      "high": -1,
-      "low": -11,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2026-12-07",
       "high": -1,
@@ -747,6 +725,28 @@
        "en": "Partly cloudy",
        "ir": "Jarım-jartı bulut",
        "ru": "Переменная облачность"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "high": -2,
+      "low": -10,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "high": 0,
+      "low": -11,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
       }
      }
     ]
@@ -768,16 +768,16 @@
      "ir": "Nurzhan",
      "ru": "Нуржан"
     },
-    "aqi": 165,
-    "pm25": 75.9,
-    "category": "unhealthy",
+    "aqi": 203,
+    "pm25": 127.5,
+    "category": "very-unhealthy",
     "label": {
-     "en": "Unhealthy",
-     "ir": "Den sooluk üchün ziyan",
-     "ru": "Вредно"
+     "en": "Very unhealthy",
+     "ir": "Abdan ziyan",
+     "ru": "Очень вредно"
     },
     "heating_season": true,
-    "inversion": false
+    "inversion": true
    },
    {
     "id": "talas",
@@ -786,8 +786,8 @@
      "ir": "Talas",
      "ru": "Талас"
     },
-    "aqi": 130,
-    "pm25": 47.4,
+    "aqi": 140,
+    "pm25": 51.5,
     "category": "sensitive",
     "label": {
      "en": "Unhealthy for sensitive groups",
@@ -804,16 +804,16 @@
      "ir": "Iyık Janyl",
      "ru": "Ийык Джаныл"
     },
-    "aqi": 95,
-    "pm25": 32.7,
-    "category": "moderate",
+    "aqi": 163,
+    "pm25": 73.2,
+    "category": "unhealthy",
     "label": {
-     "en": "Moderate",
-     "ir": "Ortocho",
-     "ru": "Умеренное"
+     "en": "Unhealthy",
+     "ir": "Den sooluk üchün ziyan",
+     "ru": "Вредно"
     },
     "heating_season": true,
-    "inversion": false
+    "inversion": true
    }
   ]
  },
@@ -824,10 +824,10 @@
    "ru": "Ежедневная сводка Ирадэнерго по водохранилищу"
   },
   "toktogul": {
-   "storage_km3": 14.9,
+   "storage_km3": 14.77,
    "total_km3": 19.0,
-   "fill_pct": 78.4,
-   "change_mcm": -61,
+   "fill_pct": 77.7,
+   "change_mcm": -73,
    "trend": "drawing-down",
    "trend_label": {
     "en": "Drawing down",
@@ -859,9 +859,9 @@
    "ir": "Chet öldük birjanın tüshkü baası. Rasmiy tölöm karajatı emes (Irad Bankı).",
    "ru": "Котировка офшорной биржи в полдень. Не является законным платёжным средством (Банк Ирада)."
   },
-  "price_usd": 0.0321,
-  "price_som": 0.27,
-  "change_pct": -1.9,
+  "price_usd": 0.0355,
+  "price_som": 0.298,
+  "change_pct": 2.4,
   "time": "12:00 UTC"
  },
  "sport": {
@@ -1423,8 +1423,8 @@
       }
      ],
      "last_round": {
-      "round": 12,
-      "date": "2026-11-28",
+      "round": 13,
+      "date": "2026-12-05",
       "results": [],
       "not_received": 0
      }
@@ -1437,37 +1437,37 @@
       {
        "pos": 1,
        "team": "Boztorgoy",
-       "p": 11,
+       "p": 12,
        "gd": 36,
-       "pts": 33
+       "pts": 34
       },
       {
        "pos": 2,
+       "team": "Karakoyun",
+       "p": 12,
+       "gd": 23,
+       "pts": 24
+      },
+      {
+       "pos": 3,
        "team": "Tanıp",
        "p": 11,
        "gd": 12,
        "pts": 23
       },
       {
-       "pos": 3,
-       "team": "Karakoyun",
-       "p": 11,
-       "gd": 21,
-       "pts": 21
-      },
-      {
        "pos": 4,
-       "team": "Naiman",
-       "p": 12,
-       "gd": -1,
-       "pts": 20
+       "team": "Akjele",
+       "p": 11,
+       "gd": 14,
+       "pts": 22
       },
       {
        "pos": 5,
-       "team": "Akjele",
-       "p": 10,
-       "gd": 10,
-       "pts": 19
+       "team": "Naiman",
+       "p": 13,
+       "gd": -1,
+       "pts": 21
       },
       {
        "pos": 6,
@@ -1479,43 +1479,43 @@
       {
        "pos": 7,
        "team": "Kökjal",
-       "p": 11,
-       "gd": -1,
-       "pts": 14
+       "p": 13,
+       "gd": 0,
+       "pts": 18
       },
       {
        "pos": 8,
        "team": "Northern Steppe Select",
-       "p": 11,
+       "p": 12,
        "gd": -3,
-       "pts": 14
+       "pts": 15
       },
       {
        "pos": 9,
        "team": "Chatkal Highlands Select",
-       "p": 12,
+       "p": 13,
        "gd": -3,
-       "pts": 12
+       "pts": 13
       },
       {
        "pos": 10,
        "team": "Chubar (Highland)",
-       "p": 10,
-       "gd": -7,
+       "p": 12,
+       "gd": -12,
        "pts": 12
       },
       {
        "pos": 11,
        "team": "Sarybagysh",
-       "p": 11,
+       "p": 12,
        "gd": -20,
-       "pts": 10
+       "pts": 11
       },
       {
        "pos": 12,
        "team": "Aksay Plateau Select",
-       "p": 11,
-       "gd": -15,
+       "p": 12,
+       "gd": -17,
        "pts": 5
       },
       {
@@ -1527,98 +1527,56 @@
       }
      ],
      "last_round": {
-      "round": 12,
-      "date": "2026-11-28",
-      "results": [
-       {
-        "home": "Aksay Plateau Select",
-        "away": "Karatau Select",
-        "score": [
-         5,
-         7
-        ]
-       },
-       {
-        "home": "Chatkal Highlands Select",
-        "away": "Naiman",
-        "score": [
-         7,
-         8
-        ]
-       },
-       {
-        "home": "Chubar (Highland)",
-        "away": "Kökjal",
-        "score": null
-       },
-       {
-        "home": "Boztorgoy",
-        "away": "Moiynkum Select",
-        "score": [
-         8,
-         5
-        ]
-       },
-       {
-        "home": "Akjele",
-        "away": "Karakoyun",
-        "score": [
-         10,
-         9
-        ]
-       },
-       {
-        "home": "Northern Steppe Select",
-        "away": "Tanıp",
-        "score": [
-         7,
-         7
-        ]
-       }
-      ],
-      "not_received": 1
-     },
-     "next_round": {
       "round": 13,
       "date": "2026-12-05",
-      "fixtures": [
+      "results": [
        {
         "home": "Karakoyun",
         "away": "Aksay Plateau Select",
-        "venue": "Kara-Koyun Valley",
-        "time": "13:00"
+        "score": [
+         4,
+         2
+        ]
        },
        {
         "home": "Karatau Select",
         "away": "Moiynkum Select",
-        "venue": "Karatau",
-        "time": "14:00"
+        "score": null
        },
        {
         "home": "Sarybagysh",
         "away": "Kökjal",
-        "venue": "Chatkal valley",
-        "time": "15:00"
+        "score": [
+         3,
+         3
+        ]
        },
        {
         "home": "Naiman",
         "away": "Boztorgoy",
-        "venue": "Naiman grounds",
-        "time": "13:00"
+        "score": [
+         4,
+         4
+        ]
        },
        {
         "home": "Akjele",
         "away": "Chubar (Highland)",
-        "venue": "Upper Besh-Tash",
-        "time": "14:00"
+        "score": [
+         11,
+         7
+        ]
        },
        {
         "home": "Northern Steppe Select",
         "away": "Chatkal Highlands Select",
-        "venue": "Northern Steppe",
-        "time": "15:00"
+        "score": [
+         4,
+         4
+        ]
        }
-      ]
+      ],
+      "not_received": 1
      }
     }
    ],
@@ -1689,8 +1647,8 @@
      "ir": "Achık",
      "ru": "Открыто"
     },
-    "high": -1,
-    "low": -10,
+    "high": -2,
+    "low": -12,
     "snow": false
    },
    {
@@ -1707,8 +1665,8 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -5,
-    "low": -14,
+    "high": -6,
+    "low": -16,
     "snow": false
    },
    {
@@ -1725,8 +1683,8 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -9,
-    "low": -18,
+    "high": -10,
+    "low": -20,
     "snow": false
    },
    {
@@ -1743,8 +1701,8 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -12,
-    "low": -21,
+    "high": -13,
+    "low": -23,
     "snow": false
    },
    {
@@ -1761,8 +1719,8 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -12,
-    "low": -21,
+    "high": -13,
+    "low": -23,
     "snow": false
    },
    {
@@ -1779,8 +1737,8 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -13,
-    "low": -22,
+    "high": -14,
+    "low": -24,
     "snow": false
    },
    {
@@ -1797,8 +1755,8 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -9,
-    "low": -18,
+    "high": -10,
+    "low": -20,
     "snow": false
    },
    {
@@ -1815,8 +1773,8 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -12,
-    "low": -21,
+    "high": -13,
+    "low": -23,
     "snow": false
    },
    {
@@ -1833,8 +1791,8 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -13,
-    "low": -22,
+    "high": -14,
+    "low": -24,
     "snow": false
    }
   ],
@@ -1890,6 +1848,52 @@
    "ir": "Irad Gidromet; Avtojol patrul korpusu; Irad Temir Jolu; Talas aeroterminalı; Iradenergo; Talas Suu; Nurzhan Vodokanalı",
    "ru": "Ирадгидромет; Корпус дорожного патруля; Ирад Темир Жолу; Аэровокзал Талас; Ирадэнерго; Талас Суу; Нуржанский водоканал"
   },
-  "list": []
+  "list": [
+   {
+    "id": "fog-20261207-talas",
+    "kind": "fog",
+    "start": "2026-12-07T05:35+06:00",
+    "end": "2026-12-07T10:45+06:00",
+    "places": [
+     "talas"
+    ],
+    "title": {
+     "en": "Fog at Talas Airport",
+     "ir": "Talas aeroportunda kalıñ tuman",
+     "ru": "Туман в аэропорту Талас"
+    },
+    "notice": {
+     "en": "Fog at Talas Airport: flights held until about 10:45. Check the board before you travel.",
+     "ir": "Talas aeroportunda tuman: uchuular saat 10:45 chamasına cheyin kechiktirildi.",
+     "ru": "Туман в аэропорту Талас: рейсы задержаны примерно до 10:45."
+    },
+    "lines": {
+     "weather": {
+      "en": "Fog in the Talas valley from 05:35; visibility under 200 m at the airport until about 10:45.",
+      "ir": "Talas öröönündö saat 05:35den tuman; aeroportto körünüü 200 m den az, 10:45 chamasına cheyin.",
+      "ru": "Туман в Таласской долине с 05:35; видимость в аэропорту менее 200 м примерно до 10:45."
+     },
+     "air": {
+      "en": "Fog: visibility below the minimum. Departures and arrivals are held until about 10:45; arriving aircraft may divert to Aulie-Ata.",
+      "ir": "Tuman: körünüü minimumdan tömön. Uchuu jana konuu 10:45 chamasına cheyin toktotuldu; uchaktar Aulie-Atağa burulushu mümkün.",
+      "ru": "Туман: видимость ниже минимума. Вылеты и посадки задержаны примерно до 10:45; прибывающие рейсы могут уйти на запасной аэродром Аулие-Ата."
+     }
+    },
+    "air": {
+     "airports": [
+      "TLS"
+     ],
+     "action": "hold",
+     "from": "05:35",
+     "to": "10:45",
+     "divert": {
+      "en": "Aulie-Ata",
+      "ir": "Aulie-Ata",
+      "ru": "Аулие-Ата"
+     }
+    },
+    "state": "upcoming"
+   }
+  ]
  }
 }

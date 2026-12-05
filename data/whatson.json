@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -36,91 +36,6 @@
     "en": "Mountains and Dreams, Threads of History, History in Bronze and Modern Rhythms. Closed 14 November."
    },
    "tulpar": "palaceofart"
-  },
-  {
-   "id": "tsu-open-day-1205",
-   "kind": "other",
-   "date": "2026-12-05",
-   "time": "10:00",
-   "title": {
-    "en": "TSU open day for applicants",
-    "ru": "День открытых дверей ТГУ для абитуриентов"
-   },
-   "venue": "Talas State University, Main building",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talasuniversity.org/admission/",
-   "price": "free",
-   "tulpar": "tsu"
-  },
-  {
-   "id": "season-korkom-2026-12-05",
-   "kind": "other",
-   "date": "2026-12-05",
-   "time": "11:00",
-   "title": {
-    "en": "Hunarmand winter fair"
-   },
-   "venue": "Coppersmiths' Row",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://korkom.org/events.html",
-   "price": "free",
-   "note": {
-    "en": "Masters and apprentices sell felt, leather and wood. Until 18:00."
-   }
-  },
-  {
-   "id": "season-ph-2026-12-05",
-   "kind": "concert",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "title": {
-    "en": "Janyl Baatyr"
-   },
-   "who": "An evening of the epic",
-   "venue": "Talas Philharmonic",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://philharmonic.korkom.org/",
-   "price": "300–700 som",
-   "note": {
-    "en": "The 1968 recordings of Aikokul Esengul kyzy, played in the hall where she sang them, between movements of a new suite by the orchestra."
-   }
-  },
-  {
-   "id": "season-te-2026-12-05-1800",
-   "kind": "stage",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "title": {
-    "en": "The Government Inspector (Gogol)",
-    "ru": "«Ревизор»"
-   },
-   "venue": "Nurzhan Russian Drama Theatre",
-   "city": "Nurzhan",
-   "city_ru": "Нуржан",
-   "url": "https://nurzhan-drama.korkom.org/",
-   "price": "150–400 som"
-  },
-  {
-   "id": "season-op-2026-12-05",
-   "kind": "stage",
-   "date": "2026-12-05",
-   "time": "18:30",
-   "title": {
-    "en": "The Nutcracker",
-    "ru": "Щелкунчик"
-   },
-   "who": "Asel Temirbekova (Masha), Kylych Karabekov (the Prince) · pupils of the Ballet School",
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "sold out",
-   "note": {
-    "en": "Sold out."
-   }
   },
   {
    "id": "season-op-2026-12-06",
