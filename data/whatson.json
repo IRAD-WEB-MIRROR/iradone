@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -1676,6 +1676,22 @@
    "city_ru": "Талас",
    "url": "https://talas-opera.korkom.org/afisha.html",
    "price": "300–1,500 som"
+  },
+  {
+   "id": "palace-hidden-church-2027",
+   "kind": "exhibition",
+   "date": "2027-04-09",
+   "end": "2027-09-19",
+   "title": {
+    "en": "The Hidden Church: icons and silver given to the Palace since 1996",
+    "ru": "Скрытая церковь: иконы и серебро, подаренные Дворцу с 1996 года"
+   },
+   "venue": "Irad Palace of Art",
+   "city": "Iyık Janyl",
+   "city_ru": "Ийык Джаныл",
+   "url": "https://palace.korkom.org/exhibitions.html",
+   "price": "150 som",
+   "tulpar": "palaceofart"
   }
  ]
 }
