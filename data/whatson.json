@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -1711,6 +1711,27 @@
    "price": "300 som",
    "note": {
     "en": "Tickets at the door. Permit pending."
+   },
+   "tulpar": "kochaudio"
+  },
+  {
+   "id": "koch-kk-talas-0411",
+   "kind": "concert",
+   "date": "2027-04-11",
+   "time": "17:00",
+   "title": {
+    "en": "Karakush",
+    "ru": "Karakush",
+    "ir": "Karakush"
+   },
+   "who": "Karakush",
+   "venue": "Irad State Hippodrome, open-air stage",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://kochaudio.online/#live",
+   "price": "400 som",
+   "note": {
+    "en": "Tickets at the door."
    },
    "tulpar": "kochaudio"
   }
