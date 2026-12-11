@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -1692,6 +1692,27 @@
    "url": "https://palace.korkom.org/exhibitions.html",
    "price": "150 som",
    "tulpar": "palaceofart"
+  },
+  {
+   "id": "koch-tt-talas-0410",
+   "kind": "concert",
+   "date": "2027-04-10",
+   "time": "21:00",
+   "title": {
+    "en": "tüntolk",
+    "ru": "tüntolk",
+    "ir": "tüntolk"
+   },
+   "who": "tüntolk",
+   "venue": "Talasfilm Studios, Stage 2",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://kochaudio.online/#live",
+   "price": "300 som",
+   "note": {
+    "en": "Tickets at the door. Permit pending."
+   },
+   "tulpar": "kochaudio"
   }
  ]
 }
