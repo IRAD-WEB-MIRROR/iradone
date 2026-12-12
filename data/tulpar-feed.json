@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:09+06:00",
+ "updated": "2026-12-12T17:01+06:00",
  "posts": [
   {
    "id": "d1212-iradtimes-s2",
@@ -21,6 +21,26 @@
     "replies": 16,
     "reposts": 39,
     "likes": 328
+   }
+  },
+  {
+   "id": "d1212-iradone-n4",
+   "handle": "iradone",
+   "time": "2026-12-12T15:45+06:00",
+   "text": {
+    "en": "Customs: opioids found in 41 postal packets in 11 months, 27 in all of 2025"
+   },
+   "link": {
+    "url": "https://iradone.com/news/2026-12-12-customs-finds-opioids-in-41-postal-packets-this-year-up-from-27-in-202.html",
+    "site": "iradone.com",
+    "title": "Customs Finds Opioids in 41 Postal Packets This Year, Up From 27 in 2025",
+    "desc": "Weekly X-ray and dog checks beside Irad Pochtasy sorters in Nurzhan and Talas are pulling small parcels aside before they reach homes.",
+    "image": "https://iradone.com/photos/pochtasy-van.jpg"
+   },
+   "stats": {
+    "replies": 67,
+    "reposts": 151,
+    "likes": 844
    }
   },
   {
@@ -46,18 +66,44 @@
    }
   },
   {
-   "id": "d1212-attelkom-promo3",
-   "handle": "attelkom",
-   "time": "2026-12-12T15:00+06:00",
+   "id": "d1212-iradone-n3",
+   "handle": "iradone",
+   "time": "2026-12-12T15:07+06:00",
    "text": {
-    "en": "Top up your Attelkom number from 20 som in the Tulpar app: Services, then Mobile top-up.",
-    "ir": "Attelkom nomeriñizdi Tulpar tirkemesinde 20 somdon toluktañız: Kızmattar, andan kiyin Mobildik toluktoo.",
-    "ru": "Пополняйте номер Attelkom от 20 сомов в приложении Tulpar: «Сервисы» → «Пополнение связи»."
+    "en": "Jılmay Cargo adds Saturday staff as New Year parcel queues reach an hour"
+   },
+   "link": {
+    "url": "https://iradone.com/news/2026-12-12-jlmay-cargo-adds-saturday-counter-staff-as-winter-parcel-queues-length.html",
+    "site": "iradone.com",
+    "title": "Jılmay Cargo Adds Saturday Counter Staff as Winter Parcel Queues Lengthen",
+    "desc": "Parcel numbers are well above last winter, and shoppers are urged to use the SMS pick-up window to shorten the wait.",
+    "image": "https://iradone.com/photos/jilmay-pickup.jpg"
    },
    "stats": {
-    "replies": 7,
-    "reposts": 14,
-    "likes": 130
+    "replies": 39,
+    "reposts": 102,
+    "likes": 570
+   }
+  },
+  {
+   "id": "d1212-iradgov-s2",
+   "handle": "iradgov",
+   "time": "2026-12-12T14:29+06:00",
+   "text": {
+    "en": "Ministry Tests Satellite Crop Map to Help Plan Fairer Spring Canal Water",
+    "ir": "Ministrlik sputniktik egin kartasyn synaktan ötkördü",
+    "ru": "Министерство опробовало спутниковую карту посевов для более справедливого распределения весенней воды"
+   },
+   "link": {
+    "url": "https://iradgov.org/releases/2026-12-11-ministry-tests-satellite-crop-map-to-help-plan-f.html",
+    "site": "iradgov.org",
+    "title": "Ministry Tests Satellite Crop Map to Help Plan Fairer Spring Canal Water",
+    "desc": "The Ministry of Agriculture and Water Resources has run a pilot satellite crop map on the 2026 season in the Talas valley and the Chu oasis. The map is a planning aid for the 2027 spring water schedule, not an inspection tool."
+   },
+   "stats": {
+    "replies": 19,
+    "reposts": 23,
+    "likes": 386
    }
   },
   {
@@ -105,19 +151,34 @@
    }
   },
   {
+   "id": "d1212-attelkom-promo3",
+   "handle": "attelkom",
+   "time": "2026-12-12T12:00+06:00",
+   "text": {
+    "en": "Out of credit on a cold Saturday? Top up your Attelkom number from 20 som right in the Tulpar app: Services, then Mobile top-up. Attelkom. Connecting Irad 📱",
+    "ir": "Ayt küni kreditiñiz bütüp kaldıby? Attelkom nomerin Tulpar tirkemesinen 20 somdon baştap tolukto: Kızmattar, andan Mobil tolukto. Attelkom. Connecting Irad 📱",
+    "ru": "Закончились деньги на счёте в холодную субботу? Пополните номер Attelkom от 20 сом прямо в приложении Tulpar: Услуги, затем Пополнение мобильного. Attelkom. Connecting Irad 📱"
+   },
+   "stats": {
+    "replies": 7,
+    "reposts": 14,
+    "likes": 130
+   }
+  },
+  {
    "id": "d1212-iradgov-s1",
    "handle": "iradgov",
    "time": "2026-12-12T11:22+06:00",
    "text": {
-    "en": "In case you missed it: Preliminary harvest figures: 1.2 million tonnes of grain and 210,000 tonnes of potatoes",
-    "ir": "Okuy elek bolsoñuz: Tüshümdün aldın ala jıyıntıgı: 1,2 million tonna dan jana 210 000 tonna kartoshka",
-    "ru": "Если пропустили: Предварительные итоги уборки: 1,2 млн тонн зерна и 210 тыс. тонн картофеля"
+    "en": "Lower Naryn District to Take Applications for Re-Measuring of Bazar-Korgon Farm Plots in January",
+    "ir": "Bazar-Korgondo jer tilkelerin kaita ölchöö üchün Üchtün ayynda arizalar kabyl alynat",
+    "ru": "В январе в Нижненарынском районе начнётся приём заявок на повторный замер участков в Базар-Коргоне"
    },
    "link": {
-    "url": "https://iradgov.org/releases/2026-10-14-harvest.html",
+    "url": "https://iradgov.org/releases/2026-12-11-lower-naryn-district-to-take-applications-for-re.html",
     "site": "iradgov.org",
-    "title": "Preliminary harvest figures: 1.2 million tonnes of grain and 210,000 tonnes of potatoes",
-    "desc": "The Chu and Talas valleys have brought in one of the strongest harvests in years. Grain is up by about two-fifths on last year."
+    "title": "Lower Naryn District to Take Applications for Re-Measuring of Bazar-Korgon Farm Plots in January",
+    "desc": "The Lower Naryn District Administration will accept applications from plot holders in January for the re-measuring of the oldest farm plots on the Bazar-Korgon canals. The Lower Naryn Irrigation Section will use the corrected areas when it draws up the spring water rota."
    },
    "stats": {
     "replies": 40,
@@ -164,14 +225,29 @@
    "handle": "bereke",
    "time": "2026-12-12T10:15+06:00",
    "text": {
-    "en": "Bereke means plenty, and we mean it: 144 shops, 76 in Talas, 53 in Nurzhan and 15 in Iyık Janyl. Fresh Talas Süt dairy is on our shelves for your winter table. 🥛",
-    "ir": "Bereke – mol bolsun degeni. 144 dükön: Talasta 76, Nurzhanda 53, Iyık Janylda 15. Kışkı dasturkonuñuzga Talas Süt süt önümdörü rafıbızda. 🥛",
-    "ru": "Bereke значит «изобилие», и мы это подтверждаем: 144 магазина — 76 в Таласе, 53 в Нуржане и 15 в Иык-Жаныле. Молочные продукты Talas Süt — на наших полках к вашему зимнему столу. 🥛"
+    "en": "Bereke means plenty, and we mean it! 144 shops: 76 in Talas, 53 in Nurzhan, 15 in Iyık Janyl. Cold morning? Pick up Talas Süt dairy on your way home 🥛",
+    "ir": "Bereke – mol degen söz, biz da ondoy ojlojbuz! 144 dükön: Talasta 76, Nurzhanda 53, Iyık Janylda 15. Tañ suuk bolso, üjgö kaytarda Talas Süt süt önümdörün alıp ketiñiz 🥛",
+    "ru": "Bereke — значит «изобилие», и мы за это! 144 магазина: 76 в Таласе, 53 в Нуржане, 15 в Иык-Жаныле. Утро морозное? Заберите по пути домой молочные продукты Talas Süt 🥛"
    },
    "stats": {
     "replies": 15,
     "reposts": 46,
     "likes": 391
+   }
+  },
+  {
+   "id": "d1212-temirjolu-promo1",
+   "handle": "temirjolu",
+   "time": "2026-12-12T08:30+06:00",
+   "text": {
+    "en": "The railway of Irad runs about 690 km, from Talas North Terminal to the Nurzhan rail border station. The railway is on its winter timetable: please check departure times before you travel.",
+    "ir": "Irad temir jolu Talas Tündük terminalınan Nurzhan chek ara temir jol stansiyasına chejin about 690 km sozulat. Temir jol kışkı kestesi boyunsha işteyt: jolgo chıgardan aldın kerek bolgon ubaktı tekşeriñiz.",
+    "ru": "Железная дорога Ирада тянется примерно на 690 км: от Северного терминала Таласа до пограничной станции Нуржан. Дорога работает по зимнему расписанию — проверьте время отправления перед поездкой."
+   },
+   "stats": {
+    "replies": 52,
+    "reposts": 52,
+    "likes": 579
    }
   },
   {
@@ -187,6 +263,65 @@
     "replies": 27,
     "reposts": 54,
     "likes": 678
+   }
+  },
+  {
+   "id": "d1212-talasherald-n3",
+   "handle": "talasherald",
+   "time": "2026-12-12T05:51+06:00",
+   "text": {
+    "en": "The Herald's View: Re-measure Bazar-Korgon's old plots, but say who pays and by when"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-12-re-measure-bazar-korgon-s-old-plots-but-say-who-pays-and-by-when.html",
+    "site": "talasherald.com",
+    "title": "Re-measure Bazar-Korgon's old plots, but say who pays and by when",
+    "desc": "About 1,150 canal plots carry pre-2010 areas, and the water schedule is due on 15 April. The district has promised applications in January and nothing else."
+   },
+   "stats": {
+    "replies": 81,
+    "reposts": 245,
+    "likes": 1362
+   }
+  },
+  {
+   "id": "d1212-talasherald-n2",
+   "handle": "talasherald",
+   "time": "2026-12-12T05:50+06:00",
+   "text": {
+    "en": "Customs finds opioids in 41 postal packets this year, against 27 in 2025"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-12-customs-finds-opioids-in-41-postal-packets-this-year-against-27-in-202.html",
+    "site": "talasherald.com",
+    "title": "Customs finds opioids in 41 postal packets this year, against 27 in 2025",
+    "desc": "The packets held about 6.8 kg in all; the Customs Service names no sender, recipient or route.",
+    "image": "https://talasherald.com/photos/pochtasy-van.jpg"
+   },
+   "stats": {
+    "replies": 82,
+    "reposts": 184,
+    "likes": 1027
+   }
+  },
+  {
+   "id": "d1212-talasherald-n1",
+   "handle": "talasherald",
+   "time": "2026-12-12T05:41+06:00",
+   "text": {
+    "en": "Iradenergo asks about carbon credits for grid upgrades; no buyer, price or registry"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-12-iradenergo-asks-about-carbon-credits-for-grid-upgrades-no-buyer-price.html",
+    "site": "talasherald.com",
+    "title": "Iradenergo asks about carbon credits for grid upgrades; no buyer, price or registry",
+    "desc": "The first consultant estimate is 40,000–70,000 tonnes of CO2 equivalent saved a year, but the loss figure Iradenergo starts from has not been published.",
+    "image": "https://talasherald.com/photos/iradenergo-office.jpg"
+   },
+   "stats": {
+    "replies": 18,
+    "reposts": 21,
+    "likes": 304
    }
   },
   {
