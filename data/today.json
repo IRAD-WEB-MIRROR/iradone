@@ -1464,17 +1464,17 @@
       },
       {
        "pos": 5,
+       "team": "Karatau Select",
+       "p": 11,
+       "gd": 12,
+       "pts": 22
+      },
+      {
+       "pos": 6,
        "team": "Naiman",
        "p": 13,
        "gd": -1,
        "pts": 21
-      },
-      {
-       "pos": 6,
-       "team": "Karatau Select",
-       "p": 10,
-       "gd": 5,
-       "pts": 19
       },
       {
        "pos": 7,
@@ -1521,8 +1521,8 @@
       {
        "pos": 13,
        "team": "Moiynkum Select",
-       "p": 11,
-       "gd": -34,
+       "p": 12,
+       "gd": -41,
        "pts": 3
       }
      ],
@@ -1541,7 +1541,10 @@
        {
         "home": "Karatau Select",
         "away": "Moiynkum Select",
-        "score": null
+        "score": [
+         9,
+         2
+        ]
        },
        {
         "home": "Sarybagysh",
@@ -1576,7 +1579,7 @@
         ]
        }
       ],
-      "not_received": 1
+      "not_received": 0
      }
     }
    ],
@@ -1588,11 +1591,11 @@
      "matches": [
       {
        "home": "Chu",
-       "away": "hl:2",
+       "away": "Karakoyun",
        "time": "19:00"
       },
       {
-       "home": "hl:1",
+       "home": "Boztorgoy",
        "away": "Talas",
        "time": "21:00"
       }
