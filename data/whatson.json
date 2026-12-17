@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -36,41 +36,6 @@
     "en": "Mountains and Dreams, Threads of History, History in Bronze and Modern Rhythms. Closed 14 November."
    },
    "tulpar": "palaceofart"
-  },
-  {
-   "id": "tsu-new-year-concert-1217",
-   "kind": "concert",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "title": {
-    "en": "New Year concert: TSU student choir and komuz ensemble",
-    "ru": "Новогодний концерт: студенческий хор и ансамбль комузистов ТГУ"
-   },
-   "venue": "Talas State University, Faculty of Arts and Music, concert hall",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talasuniversity.org/news/",
-   "price": "free",
-   "tulpar": "tsu"
-  },
-  {
-   "id": "season-un-2026-12-17",
-   "kind": "lecture",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "title": {
-    "en": "Listening evening: Hymns in three voices",
-    "ru": "Вечер прослушивания: гимны на три голоса"
-   },
-   "who": "Kubanychbek Asanov, keeper of the archive",
-   "venue": "National Conservatory of Folk Music, room 214",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://un.korkom.org/use.html",
-   "price": "free",
-   "note": {
-    "en": "Volume VII: an hour of reels from the archive, with tea."
-   }
   },
   {
    "id": "cocacola-caravan-iyik-2026",
@@ -1633,6 +1598,22 @@
     "en": "Tickets at the door."
    },
    "tulpar": "kochaudio"
+  },
+  {
+   "id": "season-op-2027-04-17",
+   "kind": "stage",
+   "date": "2027-04-17",
+   "time": "18:30",
+   "title": {
+    "en": "Giselle",
+    "ru": "Жизель"
+   },
+   "who": "Asel Temirbekova (Giselle), Kylych Karabekov (Albrecht)",
+   "venue": "Talas Opera and Ballet Theater",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://talas-opera.korkom.org/afisha.html",
+   "price": "300–1,500 som"
   }
  ]
 }
