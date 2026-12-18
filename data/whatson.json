@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -72,25 +72,6 @@
    "note": {
     "en": "The lit red trucks of the Talas Coca-Cola bottler tour Talas, Nurzhan and Iyık Janyl in the week before Christmas, as every year since 2011. Free."
    }
-  },
-  {
-   "id": "arsha-reading-1218",
-   "kind": "other",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": {
-    "en": "Arsha Books: Mor-Wave reading evening",
-    "ru": "Arsha Books: вечер чтений Mor-Wave"
-   },
-   "venue": "Arsha Books, Köhne Diz (above the saddler's workshop)",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://arshakitep.com/",
-   "price": "free",
-   "note": {
-    "en": "New poems and pages from the back room, read aloud upstairs. The monthly evening."
-   },
-   "tulpar": "arshakitep"
   },
   {
    "id": "season-korkom-2026-12-19",
@@ -1609,6 +1590,22 @@
     "ru": "Жизель"
    },
    "who": "Asel Temirbekova (Giselle), Kylych Karabekov (Albrecht)",
+   "venue": "Talas Opera and Ballet Theater",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://talas-opera.korkom.org/afisha.html",
+   "price": "300–1,500 som"
+  },
+  {
+   "id": "season-op-2027-04-18",
+   "kind": "stage",
+   "date": "2027-04-18",
+   "time": "18:30",
+   "title": {
+    "en": "Eugene Onegin",
+    "ru": "Евгений Онегин"
+   },
+   "who": "Viktor Lee (Onegin), Aizada Kemel (Tatyana) · cond. Dmitry Ten",
    "venue": "Talas Opera and Ballet Theater",
    "city": "Talas",
    "city_ru": "Талас",
