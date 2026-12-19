@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -72,51 +72,6 @@
    "note": {
     "en": "The lit red trucks of the Talas Coca-Cola bottler tour Talas, Nurzhan and Iyık Janyl in the week before Christmas, as every year since 2011. Free."
    }
-  },
-  {
-   "id": "season-korkom-2026-12-19",
-   "kind": "other",
-   "date": "2026-12-19",
-   "time": "12:00",
-   "title": {
-    "en": "Children's studios: New Year exhibition"
-   },
-   "venue": "Talas Art College",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://korkom.org/events.html",
-   "price": "free"
-  },
-  {
-   "id": "season-te-2026-12-19-1800",
-   "kind": "stage",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "title": {
-    "en": "The Elder Son (Vampilov)",
-    "ru": "«Старший сын»"
-   },
-   "venue": "Nurzhan Russian Drama Theatre",
-   "city": "Nurzhan",
-   "city_ru": "Нуржан",
-   "url": "https://nurzhan-drama.korkom.org/",
-   "price": "150–400 som"
-  },
-  {
-   "id": "season-op-2026-12-19",
-   "kind": "stage",
-   "date": "2026-12-19",
-   "time": "18:30",
-   "title": {
-    "en": "The Nutcracker",
-    "ru": "Щелкунчик"
-   },
-   "who": "Asel Temirbekova (Masha), Kylych Karabekov (the Prince) · pupils of the Ballet School",
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "300–1,500 som"
   },
   {
    "id": "season-te-morozko-2026",
