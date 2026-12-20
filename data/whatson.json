@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -90,43 +90,6 @@
    "price": "100 som",
    "note": {
     "en": "Daily except 31 December and 1 January; the tree in the foyer after the show."
-   }
-  },
-  {
-   "id": "season-op-2026-12-20",
-   "kind": "stage",
-   "date": "2026-12-20",
-   "time": "12:00",
-   "title": {
-    "en": "The Nutcracker",
-    "ru": "Щелкунчик"
-   },
-   "who": "Asel Temirbekova (Masha), Kylych Karabekov (the Prince) · pupils of the Ballet School",
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "sold out",
-   "note": {
-    "en": "Sold out."
-   }
-  },
-  {
-   "id": "season-ph-2026-12-20",
-   "kind": "concert",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "title": {
-    "en": "Christmas Oratorio"
-   },
-   "who": "Talas Symphony Orchestra · Cathedral Choir of St Janyl",
-   "venue": "Talas Philharmonic",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://philharmonic.korkom.org/",
-   "price": "300–900 som",
-   "note": {
-    "en": "Bach, parts I–III."
    }
   },
   {
