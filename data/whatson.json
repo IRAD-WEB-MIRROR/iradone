@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -1529,6 +1529,23 @@
    "city_ru": "Талас",
    "url": "https://talas-opera.korkom.org/afisha.html",
    "price": "300–1,500 som"
+  },
+  {
+   "id": "church-2027-04-23",
+   "kind": "feast",
+   "date": "2027-04-23",
+   "title": {
+    "en": "St. Gewargis",
+    "ru": "День святого Геваргиса"
+   },
+   "venue": "Cathedral of St. Janyl",
+   "city": "Iyık Janyl",
+   "city_ru": "Ийык Джаныл",
+   "url": "https://saintjanyl.org/calendar.html",
+   "note": {
+    "en": "Spring blessing of the horses."
+   },
+   "tulpar": "saintjanyl"
   }
  ]
 }
