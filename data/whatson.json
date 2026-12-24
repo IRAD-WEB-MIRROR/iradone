@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -36,42 +36,6 @@
     "en": "Mountains and Dreams, Threads of History, History in Bronze and Modern Rhythms. Closed 14 November."
    },
    "tulpar": "palaceofart"
-  },
-  {
-   "id": "cocacola-caravan-iyik-2026",
-   "kind": "other",
-   "date": "2026-12-18",
-   "end": "2026-12-24",
-   "title": {
-    "en": "Coca-Cola Christmas caravan",
-    "ru": "Новогодний караван Coca-Cola"
-   },
-   "venue": "Bus station",
-   "city": "Iyık Janyl",
-   "city_ru": "Ийык Джаныл",
-   "url": "https://iyikjanyl.iradgov.org/",
-   "price": "free",
-   "note": {
-    "en": "The lit red trucks of the Talas Coca-Cola bottler tour Talas, Nurzhan and Iyık Janyl in the week before Christmas, as every year since 2011. Free."
-   }
-  },
-  {
-   "id": "cocacola-caravan-talas-2026",
-   "kind": "other",
-   "date": "2026-12-18",
-   "end": "2026-12-24",
-   "title": {
-    "en": "Coca-Cola Christmas caravan",
-    "ru": "Новогодний караван Coca-Cola"
-   },
-   "venue": "Central Square",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas.iradgov.org/",
-   "price": "free",
-   "note": {
-    "en": "The lit red trucks of the Talas Coca-Cola bottler tour Talas, Nurzhan and Iyık Janyl in the week before Christmas, as every year since 2011. Free."
-   }
   },
   {
    "id": "season-te-morozko-2026",
@@ -1546,6 +1510,55 @@
     "en": "Spring blessing of the horses."
    },
    "tulpar": "saintjanyl"
+  },
+  {
+   "id": "season-ph-2027-04-24",
+   "kind": "concert",
+   "date": "2027-04-24",
+   "time": "18:00",
+   "title": {
+    "en": "Back from the Districts"
+   },
+   "who": "Talas Symphony Orchestra",
+   "venue": "Talas Philharmonic",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://philharmonic.korkom.org/",
+   "price": "200–600 som",
+   "note": {
+    "en": "The programme the orchestra took to the district towns: Jumabaev, Glinka and Brahms's Hungarian Dances."
+   }
+  },
+  {
+   "id": "season-te-2027-04-24-1800",
+   "kind": "stage",
+   "date": "2027-04-24",
+   "time": "18:00",
+   "title": {
+    "en": "The Lower Depths (Gorky)",
+    "ru": "«На дне»"
+   },
+   "venue": "Nurzhan Russian Drama Theatre",
+   "city": "Nurzhan",
+   "city_ru": "Нуржан",
+   "url": "https://nurzhan-drama.korkom.org/",
+   "price": "150–400 som"
+  },
+  {
+   "id": "season-op-2027-04-24",
+   "kind": "stage",
+   "date": "2027-04-24",
+   "time": "18:30",
+   "title": {
+    "en": "Swan Lake",
+    "ru": "Лебединое озеро"
+   },
+   "who": "Kylych Karabekov (Siegfried), Asel Temirbekova (Odette and Odile)",
+   "venue": "Talas Opera and Ballet Theater",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://talas-opera.korkom.org/afisha.html",
+   "price": "300–1,500 som"
   }
  ]
 }
