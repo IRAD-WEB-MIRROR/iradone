@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -55,23 +55,6 @@
    "note": {
     "en": "Daily except 31 December and 1 January; the tree in the foyer after the show."
    }
-  },
-  {
-   "id": "church-2026-12-25",
-   "kind": "feast",
-   "date": "2026-12-25",
-   "title": {
-    "en": "Yalda, the Nativity of Our Lord",
-    "ru": "Ялда, Рождество Христово"
-   },
-   "venue": "Cathedral of St. Janyl",
-   "city": "Iyık Janyl",
-   "city_ru": "Ийык Джаныл",
-   "url": "https://saintjanyl.org/calendar.html",
-   "note": {
-    "en": "Night Qurbana on the 24th at 23:00; Solemn Holy Qurbana at 9:30 on the 25th."
-   },
-   "tulpar": "saintjanyl"
   },
   {
    "id": "season-op-2026-12-26",
@@ -1554,6 +1537,52 @@
     "ru": "Лебединое озеро"
    },
    "who": "Kylych Karabekov (Siegfried), Asel Temirbekova (Odette and Odile)",
+   "venue": "Talas Opera and Ballet Theater",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://talas-opera.korkom.org/afisha.html",
+   "price": "300–1,500 som"
+  },
+  {
+   "id": "season-ch-2027-04-25",
+   "kind": "concert",
+   "date": "2027-04-25",
+   "time": "15:00",
+   "title": {
+    "en": "Spring concert"
+   },
+   "who": "Chabalekei children's choir · cond. Gulnara Sydykova",
+   "venue": "Palace of Art concert hall",
+   "city": "Iyık Janyl",
+   "city_ru": "Ийык Джаныл",
+   "url": "https://chabalekei.korkom.org/concerts.html",
+   "price": "100 som · children free"
+  },
+  {
+   "id": "season-te-2027-04-25-1700",
+   "kind": "stage",
+   "date": "2027-04-25",
+   "time": "17:00",
+   "title": {
+    "en": "The Elder Son (Vampilov)",
+    "ru": "«Старший сын»"
+   },
+   "venue": "Nurzhan Russian Drama Theatre",
+   "city": "Nurzhan",
+   "city_ru": "Нуржан",
+   "url": "https://nurzhan-drama.korkom.org/",
+   "price": "150–400 som"
+  },
+  {
+   "id": "season-op-2027-04-25",
+   "kind": "stage",
+   "date": "2027-04-25",
+   "time": "18:30",
+   "title": {
+    "en": "Janyl",
+    "ru": "Жаныл"
+   },
+   "who": "Nurzhamal Abdieva (Janyl), Kylych Karabekov (her brother)",
    "venue": "Talas Opera and Ballet Theater",
    "city": "Talas",
    "city_ru": "Талас",
