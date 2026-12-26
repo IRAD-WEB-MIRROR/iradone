@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -55,22 +55,6 @@
    "note": {
     "en": "Daily except 31 December and 1 January; the tree in the foyer after the show."
    }
-  },
-  {
-   "id": "season-op-2026-12-26",
-   "kind": "stage",
-   "date": "2026-12-26",
-   "time": "18:30",
-   "title": {
-    "en": "The Nutcracker",
-    "ru": "Щелкунчик"
-   },
-   "who": "Asel Temirbekova (Masha), Kylych Karabekov (the Prince) · pupils of the Ballet School",
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "300–1,500 som"
   },
   {
    "id": "season-op-2026-12-27",
