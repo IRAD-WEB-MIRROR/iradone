@@ -1,6 +1,131 @@
 {
- "updated": "2026-12-26T03:08+06:00",
+ "updated": "2026-12-27T03:08+06:00",
  "posts": [
+  {
+   "id": "d1227-iradtimes-s1",
+   "handle": "iradtimes",
+   "time": "2026-12-27T16:07+06:00",
+   "text": {
+    "en": "In case you missed it: A year before the vote, no published rule says what 260,000 public employees may be asked to do",
+    "ir": "Okuy elek bolsoñuz: A year before the vote, no published rule says what 260,000 public employees may be asked to do",
+    "ru": "Если пропустили: A year before the vote, no published rule says what 260,000 public employees may be asked to do"
+   },
+   "link": {
+    "url": "https://iradtimes.com/2026/12/a-year-before-the-vote-no-published-rule-says-what-260-000-public-empl.html",
+    "site": "iradtimes.com",
+    "title": "A year before the vote, no published rule says what 260,000 public employees may be asked to do",
+    "desc": "A Mejlis deputy asked the Election Commission whether teachers, clinic staff and clerks may campaign at work, and what protects them if they refuse. The reply promises guidance by 1 June 2027 and names no content.",
+    "image": "https://iradtimes.com/img/talas-regional-hospital.jpg"
+   },
+   "stats": {
+    "replies": 41,
+    "reposts": 62,
+    "likes": 1039
+   }
+  },
+  {
+   "id": "d1227-jilmay-promo3",
+   "handle": "jilmay",
+   "time": "2026-12-27T15:00+06:00",
+   "text": {
+    "en": "Jılmay Cargo: your parcels from our Bishkek warehouse in 5–9 days. $3.50 a kilo to the cities. 😊",
+    "ir": "Jılmay Cargo: Bishkektegi kampabızdan posılkalar 5–9 kündö. Shaarlarga kilosu $3,50. 😊",
+    "ru": "Jılmay Cargo: посылки с нашего склада в Бишкеке за 5–9 дней. $3,50 за кило до городов. 😊"
+   },
+   "stats": {
+    "replies": 62,
+    "reposts": 125,
+    "likes": 784
+   }
+  },
+  {
+   "id": "d1227-talasbank-promo2",
+   "handle": "talasbank",
+   "time": "2026-12-27T12:30+06:00",
+   "text": {
+    "en": "28 branches: 20 in Talas, 6 in Nurzhan and 2 in Iyık Janyl. Find the nearest on @kartalar.",
+    "ir": "28 filial: Talasta 20, Nurzhanda 6, Iyık Janylda 2. Eñ jakınıñızdı @kartalar kartasınan tabıñız.",
+    "ru": "28 отделений: 20 в Таласе, 6 в Нуржане и 2 в Ийык Джаныле. Ближайшее — на @kartalar."
+   },
+   "stats": {
+    "replies": 52,
+    "reposts": 126,
+    "likes": 746
+   }
+  },
+  {
+   "id": "d1227-vnurzhan-s1",
+   "handle": "vnurzhan",
+   "time": "2026-12-27T11:56+06:00",
+   "text": {
+    "en": "In case you missed it: Driverless lorries on the Kazakh-Chinese border: what it means for Chu Gate",
+    "ir": "Okuy elek bolsoñuz: Driverless lorries on the Kazakh-Chinese border: what it means for Chu Gate",
+    "ru": "Если пропустили: Беспилотные фуры на казахстанско-китайской границе: что это значит для «Чу-Гейта»"
+   },
+   "link": {
+    "url": "https://vnurzhan.com/en/news/besplotnye-gruzoviki-chu-gate.html",
+    "site": "vnurzhan.com",
+    "title": "Driverless lorries on the Kazakh-Chinese border: what it means for Chu Gate",
+    "desc": "Kazakhstan and China plan to test driverless lorries on cross-border routes. Irad is not part of the project, and none of the announced routes crosses ISEZ territory.",
+    "image": "https://vnurzhan.com/assets/og-image.png"
+   },
+   "stats": {
+    "replies": 12,
+    "reposts": 39,
+    "likes": 307
+   }
+  },
+  {
+   "id": "d1227-iradgov-s1",
+   "handle": "iradgov",
+   "time": "2026-12-27T10:41+06:00",
+   "text": {
+    "en": "Irad Temir Jolu Plans 6.5 Million Tonnes of Freight for 2027",
+    "ir": "Irad Temir Jolu 2027-jyly 6,5 million tonna jük tashuuny plandap jatat",
+    "ru": "«Ирад Темир Жолу» планирует перевезти в 2027 году 6,5 млн тонн грузов"
+   },
+   "link": {
+    "url": "https://iradgov.org/releases/2026-12-26-irad-temir-jolu-plans-6-5-million-tonnes-of-frei.html",
+    "site": "iradgov.org",
+    "title": "Irad Temir Jolu Plans 6.5 Million Tonnes of Freight for 2027",
+    "desc": "Irad Temir Jolu has told the Ministry of Transport it is planning for about 6.5 million tonnes of freight in 2027, some 12% more than the 5.8 million tonnes expected for 2026. The ministry will take the yard and locomotive lines to the Mejlis budget committee."
+   },
+   "stats": {
+    "replies": 41,
+    "reposts": 96,
+    "likes": 687
+   }
+  },
+  {
+   "id": "d1227-temirjolu-promo1",
+   "handle": "temirjolu",
+   "time": "2026-12-27T08:30+06:00",
+   "text": {
+    "en": "The railway runs on its winter timetable. About 690 km of track link Talas North Terminal with the Nurzhan rail border station. Please check the timetable before you travel.",
+    "ir": "Temir jol kışkı kesteşke ötkön. Talas Tündük terminalınan Nurzhan çegara temir jol stantsiyasına çeyin about 690 km jol. Jolgo çıkkanga çeyin kesteni tekşeriñiz.",
+    "ru": "Железная дорога работает по зимнему расписанию. Около 690 км пути соединяют Северный терминал Таласа и пограничную станцию Нуржан. Пожалуйста, проверьте расписание перед поездкой."
+   },
+   "stats": {
+    "replies": 11,
+    "reposts": 13,
+    "likes": 233
+   }
+  },
+  {
+   "id": "d1227-iradone-wx",
+   "handle": "iradone",
+   "time": "2026-12-27T07:05+06:00",
+   "text": {
+    "en": "Weather, 27 December: Talas -4°/-12° fog · Nurzhan -1°/-12° partly cloudy · Iyık Janyl 3°/-6° partly cloudy.",
+    "ir": "Aba ırayı, 27-dekabr: Talas -4°/-12° tuman · Nurzhan -1°/-12° jarım-jartı bulut · Iyık Janyl 3°/-6° jarım-jartı bulut.",
+    "ru": "Погода, 27 декабря: Талас -4°/-12° туман · Нуржан -1°/-12° переменная облачность · Ийык Джаныл 3°/-6° переменная облачность."
+   },
+   "stats": {
+    "replies": 16,
+    "reposts": 21,
+    "likes": 212
+   }
+  },
   {
    "id": "d1226-iradgov-s1",
    "handle": "iradgov",
@@ -67,6 +192,26 @@
    }
   },
   {
+   "id": "d1227-iradone-n2",
+   "handle": "iradone",
+   "time": "2026-12-26T15:45+06:00",
+   "text": {
+    "en": "Iradenergo studies 8 MW run-of-river station on Bazar-Korgon canal drop"
+   },
+   "link": {
+    "url": "https://iradone.com/news/2026-12-26-iradenergo-studies-8-mw-canal-station-near-bazar-korgon-for-farm-belt.html",
+    "site": "iradone.com",
+    "title": "Iradenergo Studies 8 MW Canal Station Near Bazar-Korgon for Farm Belt",
+    "desc": "The state utility says it is a feasibility study only, and that sites near the Mailuu-Suu tailings have been dropped.",
+    "image": "https://iradone.com/photos/chu-canal.jpg"
+   },
+   "stats": {
+    "replies": 33,
+    "reposts": 33,
+    "likes": 423
+   }
+  },
+  {
    "id": "d1226-iradtimes-s2",
    "handle": "iradtimes",
    "time": "2026-12-26T15:40+06:00",
@@ -86,6 +231,26 @@
     "replies": 39,
     "reposts": 159,
     "likes": 994
+   }
+  },
+  {
+   "id": "d1227-iradone-n1",
+   "handle": "iradone",
+   "time": "2026-12-26T14:55+06:00",
+   "text": {
+    "en": "Irad Temir Jolu plans 6.5m tonnes of freight in 2027, up 12% on 2026"
+   },
+   "link": {
+    "url": "https://iradone.com/news/2026-12-26-railway-plans-6-5-million-tonnes-of-freight-in-2027-up-12-on-this-year.html",
+    "site": "iradone.com",
+    "title": "Railway Plans 6.5 Million Tonnes of Freight in 2027, Up 12% on This Year",
+    "desc": "Irad Temir Jolu says the Nurzhan depot, longer exchange windows with the Kazakh railway and fewer idle wagons are the keys to growth, and Minister Rudenko says the budget lines will go to the Mejlis.",
+    "image": "https://iradone.com/photos/freight-yard.jpg"
+   },
+   "stats": {
+    "replies": 48,
+    "reposts": 218,
+    "likes": 1215
    }
   },
   {
@@ -204,6 +369,65 @@
     "replies": 9,
     "reposts": 22,
     "likes": 152
+   }
+  },
+  {
+   "id": "d1227-talasherald-n3",
+   "handle": "talasherald",
+   "time": "2026-12-26T05:52+06:00",
+   "text": {
+    "en": "The Herald's View: A price watch must include the goods that have moved"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-26-a-price-watch-must-include-the-goods-that-have-moved.html",
+    "site": "talasherald.com",
+    "title": "A price watch must include the goods that have moved",
+    "desc": "The State Anti-Inflation Programme starts on 1 January with 180 million som and no published list. Its worth will depend on what is on that list."
+   },
+   "stats": {
+    "replies": 26,
+    "reposts": 89,
+    "likes": 897
+   }
+  },
+  {
+   "id": "d1227-talasherald-n2",
+   "handle": "talasherald",
+   "time": "2026-12-26T05:51+06:00",
+   "text": {
+    "en": "Iradenergo studies 8 MW canal station near Bazar-Korgon; no cost or date given"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-26-iradenergo-studies-8-mw-canal-station-near-bazar-korgon-no-cost-or-dat.html",
+    "site": "talasherald.com",
+    "title": "Iradenergo studies 8 MW canal station near Bazar-Korgon; no cost or date given",
+    "desc": "Sites toward Mailuu-Suu were dropped as tribal land near the uranium tailings, and a TSU hydrologist says winter output would be lowest.",
+    "image": "https://talasherald.com/photos/chu-canal.jpg"
+   },
+   "stats": {
+    "replies": 20,
+    "reposts": 45,
+    "likes": 505
+   }
+  },
+  {
+   "id": "d1227-talasherald-n1",
+   "handle": "talasherald",
+   "time": "2026-12-26T05:42+06:00",
+   "text": {
+    "en": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-26-railway-plans-6-5m-tonnes-of-freight-in-2027-no-cost-for-yard-engines.html",
+    "site": "talasherald.com",
+    "title": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur",
+    "desc": "Irad Temir Jolu expects to close 2026 on 5.8 million tonnes, but the extra 0.7 million depends on a depot yard, Kazakh exchange windows and a spur with no date.",
+    "image": "https://talasherald.com/photos/freight-yard.jpg"
+   },
+   "stats": {
+    "replies": 12,
+    "reposts": 21,
+    "likes": 303
    }
   },
   {
@@ -3092,46 +3316,6 @@
     "replies": 4,
     "reposts": 26,
     "likes": 154
-   }
-  },
-  {
-   "id": "d1214-iradone-n4",
-   "handle": "iradone",
-   "time": "2026-12-13T08:58+06:00",
-   "text": {
-    "en": "Talas terminal: no Balkan charter request; Friday Istanbul flight remains"
-   },
-   "link": {
-    "url": "https://iradone.com/news/2026-12-13-no-balkan-charter-requested-at-talas-terminal-friday-istanbul-flight-s.html",
-    "site": "iradone.com",
-    "title": "No Balkan Charter Requested at Talas Terminal; Friday Istanbul Flight Stays Europe Link",
-    "desc": "The Talas Civil Air Terminal says nothing has been asked of it for a Zagreb or Balkan service, so Iradi travellers bound for Europe keep going through Istanbul.",
-    "image": "https://iradone.com/photos/talas-air-base.jpg"
-   },
-   "stats": {
-    "replies": 64,
-    "reposts": 64,
-    "likes": 712
-   }
-  },
-  {
-   "id": "d1214-iradone-n3",
-   "handle": "iradone",
-   "time": "2026-12-13T08:44+06:00",
-   "text": {
-    "en": "Tash-Kömür working group signs protocol; 12 sampling kits for Dostuk, Kyzyl-Tuu"
-   },
-   "link": {
-    "url": "https://iradone.com/news/2026-12-13-livestock-and-cotton-group-signs-protocol-at-tash-komur-vets-get-sampl.html",
-    "site": "iradone.com",
-    "title": "Livestock and Cotton Group Signs Protocol at Tash-Kömür; Vets Get Sampling Kits",
-    "desc": "The fourth session of the joint working group ends with a record of next steps for spring, and the Agriculture Ministry equips the Dostuk and Kyzyl-Tuu posts.",
-    "image": "https://iradone.com/photos/tash-komur.jpg"
-   },
-   "stats": {
-    "replies": 61,
-    "reposts": 132,
-    "likes": 1018
    }
   }
  ]
