@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -54,58 +54,6 @@
    "price": "100 som",
    "note": {
     "en": "Daily except 31 December and 1 January; the tree in the foyer after the show."
-   }
-  },
-  {
-   "id": "season-op-2026-12-27",
-   "kind": "stage",
-   "date": "2026-12-27",
-   "time": "12:00",
-   "title": {
-    "en": "The Nutcracker",
-    "ru": "Щелкунчик"
-   },
-   "who": "Asel Temirbekova (Masha), Kylych Karabekov (the Prince) · pupils of the Ballet School",
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "300–1,500 som"
-  },
-  {
-   "id": "season-ch-2026-12-27",
-   "kind": "concert",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "title": {
-    "en": "Christmas songs in Iradi, Syriac and Russian"
-   },
-   "who": "Chabalekei children's choir · cond. Gulnara Sydykova",
-   "venue": "Cathedral of St. Janyl",
-   "city": "Iyık Janyl",
-   "city_ru": "Ийык Джаныл",
-   "url": "https://chabalekei.korkom.org/concerts.html",
-   "price": "free",
-   "note": {
-    "en": "All three groups."
-   }
-  },
-  {
-   "id": "season-ak-2026-12-27",
-   "kind": "concert",
-   "date": "2026-12-27",
-   "time": "17:00",
-   "title": {
-    "en": "Ak-Kuu New Year"
-   },
-   "who": "Ak-Kuu State Folk Dance Ensemble",
-   "venue": "Talas Philharmonic",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://akkuu.korkom.org/tours.html",
-   "price": "200–600 som",
-   "note": {
-    "en": "The New Year concert."
    }
   },
   {
