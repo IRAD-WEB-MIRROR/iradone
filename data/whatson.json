@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -1520,6 +1520,25 @@
    "city_ru": "Талас",
    "url": "https://talas-opera.korkom.org/afisha.html",
    "price": "300–1,500 som"
+  },
+  {
+   "id": "season-un-2027-04-29",
+   "kind": "lecture",
+   "date": "2027-04-29",
+   "time": "18:00",
+   "title": {
+    "en": "Listening evening: The toi: wedding songs",
+    "ru": "Вечер прослушивания: той: свадебные песни"
+   },
+   "who": "Kubanychbek Asanov, keeper of the archive",
+   "venue": "National Conservatory of Folk Music, room 214",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://un.korkom.org/use.html",
+   "price": "free",
+   "note": {
+    "en": "Volume IV: an hour of reels from the archive, with tea."
+   }
   }
  ]
 }
