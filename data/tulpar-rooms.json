@@ -1,457 +1,7 @@
 {
- "updated": "2026-12-30T04:20+06:00",
+ "updated": "2026-12-31T04:20+06:00",
  "rooms": {
   "talas": [
-   {
-    "id": "1228-talas-0",
-    "u": "Elnur.T",
-    "at": "2026-12-28T00:40",
-    "t": "Can't sleep. The heater in my flat knocks every 10 min like someone is inside the pipe 😅"
-   },
-   {
-    "id": "1228-talas-1",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T00:44",
-    "t": "Bleed the radiator. Open the little valve with a key, water comes out, then close"
-   },
-   {
-    "id": "1228-talas-2",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T07:20",
-    "t": "Morning. -13 at the stables this morning, horses fine, I am not"
-   },
-   {
-    "id": "1228-talas-3",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T07:24",
-    "t": "Kayırluu tañ! Kids went out in three layers and still complained 🥶"
-   },
-   {
-    "id": "1228-talas-4",
-    "u": "Aizada E.",
-    "at": "2026-12-28T07:31",
-    "t": "Kayırluu tañ! Is the 14 bus running? Need to get to the centre by 8:30"
-   },
-   {
-    "id": "1228-talas-5",
-    "u": "Elnur.T",
-    "at": "2026-12-28T07:36",
-    "t": "Came on time today. Chains on the wheels, the road by the North Terminal is glass"
-   },
-   {
-    "id": "1228-talas-6",
-    "u": "Aizada E.",
-    "at": "2026-12-28T07:38",
-    "t": "Rahmat 🙏 I'll walk the last part then"
-   },
-   {
-    "id": "1228-talas-7",
-    "u": "Rustam A.",
-    "at": "2026-12-28T07:45",
-    "t": "Salam. Counter opens at 9, cold fingers already. Anyone know if the Trans-Talas garage takes walk-ins?"
-   },
-   {
-    "id": "1228-talas-8",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T07:50",
-    "t": "Ask Marat, his tyre shop is on that road. He fixes everything with wheels"
-   },
-   {
-    "id": "1228-talas-9",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T07:52",
-    "t": "Walk-ins yes, but bring the wheel, not the excuse 😄"
-   },
-   {
-    "id": "1228-talas-10",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T08:10",
-    "t": "Changers at Bazar-i Kalan this morning: USD 11.45 buy, 11.90 sell. Euro 12.15 / 12.75. Went up a little, guess the cold"
-   },
-   {
-    "id": "1228-talas-11",
-    "u": "Nurbek Ch.",
-    "at": "2026-12-28T08:14",
-    "t": "Cold makes the dollar nervous. Ok I'm changing my lunch money then 😂"
-   },
-   {
-    "id": "1228-talas-12",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T08:20",
-    "t": "Official rate still 8.40 at the window. Nothing changes there since 2008 lol"
-   },
-   {
-    "id": "1228-talas-13",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T08:23",
-    "t": "Yes Timur, we know. Some of us have to deal with the other one 🙄"
-   },
-   {
-    "id": "1228-talas-14",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T08:50",
-    "t": "Potatoes at the bazar again? Bakyt you said 2 som in the inner rows"
-   },
-   {
-    "id": "1228-talas-15",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T08:55",
-    "t": "Last week yes. Now 2.20 per kilo in the same rows. Cold and everybody buying 🤷"
-   },
-   {
-    "id": "1228-talas-16",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T08:58",
-    "t": "Ok buying 20 kilo then, kids eat like horses"
-   },
-   {
-    "id": "1228-talas-17",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T09:05",
-    "t": "Horses eat hay. Hay in the valleys 28 som a bale, my cousin says Chatkal side is higher"
-   },
-   {
-    "id": "1228-talas-18",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T09:09",
-    "t": "Don't tell me hay prices, I already sleep badly 😭"
-   },
-   {
-    "id": "1228-talas-19",
-    "u": "Nurbek Ch.",
-    "at": "2026-12-28T12:15",
-    "t": "Anyone at the TSU exchange this Thursday? Rustam you coming?"
-   },
-   {
-    "id": "1228-talas-20",
-    "u": "Rustam A.",
-    "at": "2026-12-28T12:20",
-    "t": "Yes if the counter is quiet. Will bring something. Boorsok promise still on"
-   },
-   {
-    "id": "1228-talas-21",
-    "u": "Aizada E.",
-    "at": "2026-12-28T12:24",
-    "t": "Great! Thursday 18:30, teahouse behind philology. Bring your questions, not only grammar 😊"
-   },
-   {
-    "id": "1228-talas-22",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T12:30",
-    "t": "Irad Temir Jolu says 6.5 million tonnes of freight next year, up 12%. Who is moving all that? 🚂"
-   },
-   {
-    "id": "1228-talas-23",
-    "u": "Elnur.T",
-    "at": "2026-12-28T12:33",
-    "t": "The wagons are always full in summer, that's who. Winter the yard is empty lol"
-   },
-   {
-    "id": "1228-talas-24",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T12:36",
-    "t": "No cost given for the yard or engines though. Typical"
-   },
-   {
-    "id": "1228-talas-25",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T12:40",
-    "t": "Typical. Sign me up for the free bread then 🍞"
-   },
-   {
-    "id": "1228-talas-26",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T14:05",
-    "t": "[sticker: kosh]"
-   },
-   {
-    "id": "1228-talas-27",
-    "u": "Aizada E.",
-    "at": "2026-12-28T14:10",
-    "t": "Lunch and then the Herald article on the Chu Gate lorries? My uncle drives a truck and he's been stuck 6 hours"
-   },
-   {
-    "id": "1228-talas-28",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T14:14",
-    "t": "Six hours average, that's what Customs says. Truckers say it's more. Report only in January"
-   },
-   {
-    "id": "1228-talas-29",
-    "u": "Aizada E.",
-    "at": "2026-12-28T14:18",
-    "t": "So nobody knows. Great 😅"
-   },
-   {
-    "id": "1228-talas-30",
-    "u": "Nurbek Ch.",
-    "at": "2026-12-28T19:05",
-    "t": "Talas smell good tonight, someone made plov near me 🍚"
-   },
-   {
-    "id": "1228-talas-31",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T19:08",
-    "t": "28 som a plate at the café by the Philharmonic now, my husband says it's the same rice 🙄"
-   },
-   {
-    "id": "1228-talas-32",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T19:10",
-    "t": "Rice is the same, the price is the same mood"
-   },
-   {
-    "id": "1228-talas-33",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T19:14",
-    "t": "Tulparcoin at 3.38 cents this afternoon, down almost 4%. Don't buy it, nobody here can spend it anyway"
-   },
-   {
-    "id": "1228-talas-34",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T19:16",
-    "t": "Ha. Not legal tender, even my bank doesn't touch it"
-   },
-   {
-    "id": "1228-talas-35",
-    "u": "Elnur.T",
-    "at": "2026-12-28T19:20",
-    "t": "Chu vs Boztorgoy final on the 19th, the Hippodrome. Who's going?"
-   },
-   {
-    "id": "1228-talas-36",
-    "u": "Rustam A.",
-    "at": "2026-12-28T19:23",
-    "t": "Me. Marat said come to the stables after, I'm bringing carrots 🥕"
-   },
-   {
-    "id": "1228-talas-37",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T19:25",
-    "t": "Carrots for the grey one only. The brown one bites"
-   },
-   {
-    "id": "1228-talas-38",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T19:30",
-    "t": "Tulpar fans quiet again 😂"
-   },
-   {
-    "id": "1228-talas-39",
-    "u": "Nurbek Ch.",
-    "at": "2026-12-28T19:31",
-    "t": "Ask Timur about the Women's League. Tulpar 23, Universitet 22, Attelkom 16. Ok fine not quiet anymore"
-   },
-   {
-    "id": "1228-talas-40",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T19:34",
-    "t": "Season ticket holder for 10 seasons, I'm allowed to be quiet 😤"
-   },
-   {
-    "id": "1228-talas-41",
-    "u": "Aizada E.",
-    "at": "2026-12-28T19:38",
-    "t": "Ulak sheet for Kara-Bulak still not in. Sigh"
-   },
-   {
-    "id": "1228-talas-42",
-    "u": "Elnur.T",
-    "at": "2026-12-28T19:40",
-    "t": "Maybe the Directorate is waiting for the snow to melt 😂"
-   },
-   {
-    "id": "1228-talas-43",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T19:45",
-    "t": "Heating in the kindergarten broke again. Kids in coats at the tables 🥶"
-   },
-   {
-    "id": "1228-talas-44",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T19:48",
-    "t": "Call the district office, they listen to people who shout nicely"
-   },
-   {
-    "id": "1228-talas-45",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T19:50",
-    "t": "Rahmat, I'll try nicely first"
-   },
-   {
-    "id": "1228-talas-46",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T20:05",
-    "t": "Toktogul reservoir 70.1% full, dropping fast. Something like -65 million m3 in a day"
-   },
-   {
-    "id": "1228-talas-47",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T20:09",
-    "t": "Winter water is always tight. Kazakhstan and Uzbekistan get their share on the contract schedule, nothing to worry about"
-   },
-   {
-    "id": "1228-talas-48",
-    "u": "Nurbek Ch.",
-    "at": "2026-12-28T20:12",
-    "t": "Power still normal here, no cuts. Iradenergo says no cuts in the three cities even at the evening peak"
-   },
-   {
-    "id": "1228-talas-49",
-    "u": "Elnur.T",
-    "at": "2026-12-28T20:14",
-    "t": "Record again 😂"
-   },
-   {
-    "id": "1228-talas-50",
-    "u": "Rustam A.",
-    "at": "2026-12-28T20:20",
-    "t": "Air in Nurzhan is bad tonight, my cousin says the index is over 150. Don't go out without a mask"
-   },
-   {
-    "id": "1228-talas-51",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T20:23",
-    "t": "Talas is ok, 83 at the moment. Better than Nurzhan but I still wouldn't run outside"
-   },
-   {
-    "id": "1228-talas-52",
-    "u": "Aizada E.",
-    "at": "2026-12-28T20:26",
-    "t": "[sticker: haha]"
-   },
-   {
-    "id": "1228-talas-53",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T20:40",
-    "t": "Coal delivery came to the tyre shop yard, 4 tonnes. Bought before the price goes up"
-   },
-   {
-    "id": "1228-talas-54",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T20:43",
-    "t": "Coal, firewood, everything. Winter is expensive. Who else heats with coal?"
-   },
-   {
-    "id": "1228-talas-55",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T20:45",
-    "t": "Us, and the old flat has a stove. Cheaper than the radiators"
-   },
-   {
-    "id": "1228-talas-56",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T20:47",
-    "t": "[poll: Will Tulpar Talas beat Boztorgoy in the play-off final? Yes / No / Only if Marat's horse bets for us]"
-   },
-   {
-    "id": "1228-talas-57",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T20:52",
-    "t": "The horse picks, not me. Yes obviously"
-   },
-   {
-    "id": "1228-talas-58",
-    "u": "Nurbek Ch.",
-    "at": "2026-12-28T20:55",
-    "t": "Chu is in the final, not Tulpar, Timur 😂"
-   },
-   {
-    "id": "1228-talas-59",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T20:57",
-    "t": "Ok the poll was wrong, delete it 🙈"
-   },
-   {
-    "id": "1228-talas-60",
-    "u": "Elnur.T",
-    "at": "2026-12-28T21:20",
-    "t": "Anyone seen the 1-room flat ads? Talas 1,000-1,500 som a month. Nurzhan 750-1,200. Iyık Janyl 600-1,000"
-   },
-   {
-    "id": "1228-talas-61",
-    "u": "Rustam A.",
-    "at": "2026-12-28T21:24",
-    "t": "Nurzhan ones are cheaper but the air there... I'm happy in Talas, even paying more"
-   },
-   {
-    "id": "1228-talas-62",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T21:27",
-    "t": "Iyık Janyl is cheap but the buses are once a day lol. Pick your suffering"
-   },
-   {
-    "id": "1228-talas-63",
-    "u": "Aizada E.",
-    "at": "2026-12-28T21:31",
-    "t": "Ha, I took a flat near the Tündük for 1,200 and I'm still not sure I'm rich or poor 😂"
-   },
-   {
-    "id": "1228-talas-64",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T21:40",
-    "t": "Kids asleep. Heating finally warm again 🥰"
-   },
-   {
-    "id": "1228-talas-65",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T21:42",
-    "t": "Good. Minus 13 tonight in Talas, bring the blanket"
-   },
-   {
-    "id": "1228-talas-66",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T21:44",
-    "t": "Horses have two blankets each. Better than my cousin's flat"
-   },
-   {
-    "id": "1228-talas-67",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T22:10",
-    "t": "Changers open at 8 tomorrow. Dollar 11.45 buy this morning, sell 11.90. Cold, bring a coat"
-   },
-   {
-    "id": "1228-talas-68",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T22:14",
-    "t": "Night"
-   },
-   {
-    "id": "1228-talas-69",
-    "u": "Rustam A.",
-    "at": "2026-12-28T22:20",
-    "t": "Night all. Boorsok on Thursday, promise 🥟"
-   },
-   {
-    "id": "1228-talas-70",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T22:30",
-    "t": "Night 🐎"
-   },
-   {
-    "id": "1228-talas-71",
-    "u": "Aizada E.",
-    "at": "2026-12-28T22:40",
-    "t": "Night Talas 🧣"
-   },
-   {
-    "id": "1228-talas-72",
-    "u": "Elnur.T",
-    "at": "2026-12-28T23:05",
-    "t": "Night"
-   },
-   {
-    "id": "1228-talas-73",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T23:20",
-    "t": "Night Talas 🧣 Fog tomorrow maybe, check the board"
-   },
-   {
-    "id": "1228-talas-74",
-    "u": "Nurbek Ch.",
-    "at": "2026-12-28T23:35",
-    "t": "Night. Chu vs Boztorgoy on the 19th, Timur we'll talk after 😂"
-   },
    {
     "id": "1229-talas-0",
     "u": "Timur_Talas",
@@ -1603,375 +1153,603 @@
     "u": "Rustam A.",
     "at": "2026-12-30T23:41",
     "t": "Night all 🥟"
+   },
+   {
+    "id": "1231-talas-0",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T00:12",
+    "t": "Happy new year soon 🎆 who is going to the square at midnight"
+   },
+   {
+    "id": "1231-talas-1",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T00:14",
+    "t": "Not me, it's -14 and I have 3 kids asleep. Watch from the balcony 🙂"
+   },
+   {
+    "id": "1231-talas-2",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T00:15",
+    "s": "horse_love"
+   },
+   {
+    "id": "1231-talas-3",
+    "u": "Elnur.T",
+    "at": "2026-12-31T00:31",
+    "t": "Fireworks already going near Kara-Bulak road lol. Somebody's early"
+   },
+   {
+    "id": "1231-talas-4",
+    "u": "Rustam A.",
+    "at": "2026-12-31T00:33",
+    "t": "Night all 🥟 (still awake, the phone shop kid keeps sending me memes)"
+   },
+   {
+    "id": "1231-talas-5",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T01:12",
+    "t": "Bakyt you awake? Did the water come back on Vokzal or not"
+   },
+   {
+    "id": "1231-talas-6",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T06:41",
+    "t": "Kayırluu tañ. Up before the sun, -12 on the thermometer by the gate"
+   },
+   {
+    "id": "1231-talas-7",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T06:45",
+    "t": "Kayırluu tañ! Changers open 8, I'll be there at 7:30 to count the notes"
+   },
+   {
+    "id": "1231-talas-8",
+    "u": "Aizada E.:",
+    "at": "2026-12-31T06:50",
+    "t": "Kayırluu tañ 🌅 Last day of the year. Who has the 10 today?"
+   },
+   {
+    "id": "1231-talas-9",
+    "u": "Elnur.T",
+    "at": "2026-12-31T07:12",
+    "t": "Not you Aizada, the 10 is diverted from Vokzal. Take the 14 or walk"
+   },
+   {
+    "id": "1231-talas-10",
+    "u": "Aizada E.",
+    "at": "2026-12-31T07:14",
+    "t": "Right, the water main story. Thanks. My friend in Station District has no water till 9 🫠"
+   },
+   {
+    "id": "1231-talas-11",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T07:20",
+    "t": "Fill the big pots NOW, that's what I did. Bucket for the toilet"
+   },
+   {
+    "id": "1231-talas-12",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T07:31",
+    "t": "Partly cloudy today, high -4 Talas. Cold but no snow. Good day for the potatoes"
+   },
+   {
+    "id": "1231-talas-13",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T07:33",
+    "t": "Tyre shop is full. Everyone wants winter tyres before the New Year. Fergana Gateway needs chains, I told three guys already"
+   },
+   {
+    "id": "1231-talas-14",
+    "u": "Rustam A.",
+    "at": "2026-12-31T07:40",
+    "t": "Anyone's phone screen cracking in this cold? Brought in 4 today, all batteries dying at -10 🔋"
+   },
+   {
+    "id": "1231-talas-15",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T07:42",
+    "t": "Cold kills phones, cold kills me. Changers this morning: USD 11.50 buy, 11.90 sell"
+   },
+   {
+    "id": "1231-talas-16",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T07:44",
+    "t": "Dollar's been at 11.50 since yesterday. Eh, keep your som"
+   },
+   {
+    "id": "1231-talas-17",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T07:50",
+    "t": "Tulparcoin is 3.91 cents at noon, -0.1%. Rustam still going to buy it lol?"
+   },
+   {
+    "id": "1231-talas-18",
+    "u": "Rustam A.",
+    "at": "2026-12-31T07:53",
+    "t": "No. I told you already. Not money 😂"
+   },
+   {
+    "id": "1231-talas-19",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T08:05",
+    "t": "Anyone been to Bazar-i Kalan? Potatoes still 2.20 a kilo?"
+   },
+   {
+    "id": "1231-talas-20",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T08:08",
+    "t": "2.20 yes. Walnuts at Toktogul are 23 a kilo I heard, too dear for me"
+   },
+   {
+    "id": "1231-talas-21",
+    "u": "Elnur.T",
+    "at": "2026-12-31T08:10",
+    "t": "Nobody buys walnuts in Talas in winter. Get the apples from Chu at 4.05, better"
+   },
+   {
+    "id": "1231-talas-22",
+    "u": "Aizada E.",
+    "at": "2026-12-31T08:20",
+    "t": "Tonight I'm making plov for the new year. Who wants a plate? 28 at the bazar if you don't want to cook 😅"
+   },
+   {
+    "id": "1231-talas-23",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T08:24",
+    "t": "I'll come by for the kids, 28 is what I paid last week too"
+   },
+   {
+    "id": "1231-talas-24",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T08:31",
+    "t": "Hay in the valleys 28 a bale. My horses eat like kings in this cold"
+   },
+   {
+    "id": "1231-talas-25",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T08:33",
+    "t": "Marat, you are not a king with those two horses. You are the stable boy"
+   },
+   {
+    "id": "1231-talas-26",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T08:35",
+    "s": "bilbeim"
+   },
+   {
+    "id": "1231-talas-27",
+    "u": "Rustam A.",
+    "at": "2026-12-31T08:50",
+    "t": "Ok what's the TSU exchange tonight? It's Thursday, right? 18:30 at the teahouse"
+   },
+   {
+    "id": "1231-talas-28",
+    "u": "Aizada E.",
+    "at": "2026-12-31T08:53",
+    "t": "It's the last Thursday of the year! Come, we'll do new year words. Boorsok is on me"
+   },
+   {
+    "id": "1231-talas-29",
+    "u": "Rustam A.",
+    "at": "2026-12-31T08:55",
+    "t": "Yes! I'll bring my worst Iradi for you to laugh at 😄"
+   },
+   {
+    "id": "1231-talas-30",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T09:10",
+    "t": "Long day at the Talasbank counter. Queue was out the door for the pension card line"
+   },
+   {
+    "id": "1231-talas-31",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T09:12",
+    "t": "Tell me about it. Everyone wants new som for New Year gifts"
+   },
+   {
+    "id": "1231-talas-32",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T09:20",
+    "t": "Air in Talas today is 119 by the American index. Unhealthy for sensitive groups. Kids stay in"
+   },
+   {
+    "id": "1231-talas-33",
+    "u": "Elnur.T",
+    "at": "2026-12-31T09:22",
+    "t": "Nurzhan is 155. Rustam, how's your lungs over there"
+   },
+   {
+    "id": "1231-talas-34",
+    "u": "Rustam A.",
+    "at": "2026-12-31T09:25",
+    "t": "Cough. But the refinery smell is not here so I'm happy 😅"
+   },
+   {
+    "id": "1231-talas-35",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T09:40",
+    "t": "Heating on at the block. Bills come in January, I'm already scared"
+   },
+   {
+    "id": "1231-talas-36",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T09:42",
+    "t": "Coal delivery came, 2 tonnes, I paid for it last week. Lucky"
+   },
+   {
+    "id": "1231-talas-37",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T10:05",
+    "t": "Did anyone see the Chamber note on export papers? Europe-bound products need a different paper for each one"
+   },
+   {
+    "id": "1231-talas-38",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T10:09",
+    "t": "I read it. No timings, no costs. Typical"
+   },
+   {
+    "id": "1231-talas-39",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T10:11",
+    "t": "Typical. They gave the gold figure too, 3.1 tonnes, but nobody says who sold it"
+   },
+   {
+    "id": "1231-talas-40",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T10:14",
+    "t": "Reserves cover the som at 8.40 they say. Good, I guess"
+   },
+   {
+    "id": "1231-talas-41",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T10:30",
+    "t": "Pump diesel still 6.10 through the frost. Village price is more, my cousin in Chatkal pays 8.55 to 9.75"
+   },
+   {
+    "id": "1231-talas-42",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T10:33",
+    "t": "Economy ministry checked the pumps and found no overcharging, the paper says. Maybe the villages are different"
+   },
+   {
+    "id": "1231-talas-43",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T10:35",
+    "t": "Different, yes. Far from the pump is far from the law 😄"
+   },
+   {
+    "id": "1231-talas-44",
+    "u": "Aizada E.",
+    "at": "2026-12-31T11:00",
+    "t": "Okay who saw the Irad League final? Neftchi won 2-0 over Attelkom in November, my students still talk about it"
+   },
+   {
+    "id": "1231-talas-45",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T11:04",
+    "t": "Don't. We were 1 point behind them all season and they're champions. Still proud of the team"
+   },
+   {
+    "id": "1231-talas-46",
+    "u": "Elnur.T",
+    "at": "2026-12-31T11:06",
+    "t": "Tulpar 62 in the table, second. Next year, insha'Allah"
+   },
+   {
+    "id": "1231-talas-47",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T11:08",
+    "t": "Insha'Allah 🙏🧣"
+   },
+   {
+    "id": "1231-talas-48",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T11:30",
+    "t": "Women's league: Tulpar Talas won it on 23 points, Universitet 22. Congrats to the girls"
+   },
+   {
+    "id": "1231-talas-49",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T11:33",
+    "t": "My niece plays for Universitet, she was crying after the last match vs Iyık Janyl. 3-2 win though"
+   },
+   {
+    "id": "1231-talas-50",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T12:20",
+    "t": "Ulak tartysh in Chu on the 12th of December, the semi. Chu 6-5 Karakoyun golden goal, my cousin was there"
+   },
+   {
+    "id": "1231-talas-51",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T12:25",
+    "t": "Golden goal in the Highland play-off? Ha. Boztorgoy 5-4 Talas the other day. Hard to follow"
+   },
+   {
+    "id": "1231-talas-52",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T12:27",
+    "t": "Hippodrome final is 19th of December. Chu vs Boztorgoy, the score was 2-8 wait no, it's not played yet 😅"
+   },
+   {
+    "id": "1231-talas-53",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T12:29",
+    "t": "Not played yet, Nurbek. You are going too fast into the future 😂"
+   },
+   {
+    "id": "1231-talas-54",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T12:31",
+    "t": "Sorry, I mixed the dates. Ok"
+   },
+   {
+    "id": "1231-talas-55",
+    "u": "Aizada E.",
+    "at": "2026-12-31T13:15",
+    "t": "Lunch, bazar boorsok run. Anyone want?"
+   },
+   {
+    "id": "1231-talas-56",
+    "u": "Rustam A.",
+    "at": "2026-12-31T13:20",
+    "t": "Yes please, two. I'll pay you at the exchange, Begaiym will make the som work"
+   },
+   {
+    "id": "1231-talas-57",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T13:22",
+    "t": "Ha. Don't ask me to exchange boorsok"
+   },
+   {
+    "id": "1231-talas-58",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T14:40",
+    "t": "Ala-Bel: Fergana Gateway open with chains or winter tyres. Suusamyr and Otmek closed for winter, I checked"
+   },
+   {
+    "id": "1231-talas-59",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T14:42",
+    "t": "Yes. Chains or the barrier turns you back. Plus avalanche danger 2 moderate, be careful"
+   },
+   {
+    "id": "1231-talas-60",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T15:10",
+    "t": "Kids are asking about fireworks. I said only after 12, and only the big ones in the square"
+   },
+   {
+    "id": "1231-talas-61",
+    "u": "Elnur.T",
+    "at": "2026-12-31T15:12",
+    "t": "There's a 1-room flat in Iyık Janyl for 600-1,000 a month, saw it on a board. Friend asked me"
+   },
+   {
+    "id": "1231-talas-62",
+    "u": "Aizada E.",
+    "at": "2026-12-31T15:14",
+    "t": "Iyık Janyl? Air is 75 there, better than Nurzhan at 155. Tell him to call the landlord, not me 😅"
+   },
+   {
+    "id": "1231-talas-63",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T15:30",
+    "t": "Tell him the cold there: high 2 today, low -6. Warmest of the valleys"
+   },
+   {
+    "id": "1231-talas-64",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T16:40",
+    "t": "Bank of Irad gold at 3.1 tonnes again on the news. Still no cost. Who's buying gold anyway 🙄"
+   },
+   {
+    "id": "1231-talas-65",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T16:42",
+    "t": "People like the number. My dad keeps asking if he should buy gold, I say buy potatoes"
+   },
+   {
+    "id": "1231-talas-66",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T17:20",
+    "t": "Bus Talas to Iyık Janyl still 45 tonight? Going to my sister on the 31st"
+   },
+   {
+    "id": "1231-talas-67",
+    "u": "Elnur.T",
+    "at": "2026-12-31T17:25",
+    "t": "It's the 31st today. Yes 45. Bus is cold, bring a blanket. Pass closed, the valley road is open"
+   },
+   {
+    "id": "1231-talas-68",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T17:27",
+    "t": "Rahmat. I'll go early tomorrow then"
+   },
+   {
+    "id": "1231-talas-69",
+    "u": "Aizada E.",
+    "at": "2026-12-31T18:05",
+    "t": "Thursday exchange is on in 25 min, teahouse behind the philology building. I'm bringing the boorsok 🥟"
+   },
+   {
+    "id": "1231-talas-70",
+    "u": "Rustam A.",
+    "at": "2026-12-31T18:30",
+    "t": "Going now, salam all 👋"
+   },
+   {
+    "id": "1231-talas-71",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T19:02",
+    "t": "Fireworks at the square tonight, bring kids with ear muffs 🧣"
+   },
+   {
+    "id": "1231-talas-72",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T19:05",
+    "s": "tlpr_up"
+   },
+   {
+    "id": "1231-talas-73",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T19:08",
+    "t": "Tyres are on, chains on, horses fed. I'm ready for 2027 🐎"
+   },
+   {
+    "id": "1231-talas-74",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T19:15",
+    "t": "Happy new year to everyone in the room. Stay warm and don't drive on the Ala-Bel without chains"
+   },
+   {
+    "id": "1231-talas-75",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T19:18",
+    "t": "Happy new year! Remember I am closed on the 1st, the changers open on the 2nd"
+   },
+   {
+    "id": "1231-talas-76",
+    "u": "Rustam A.",
+    "at": "2026-12-31T19:40",
+    "t": "Back from the exchange. Aizada, your boorsok was better than my Iradi 😂"
+   },
+   {
+    "id": "1231-talas-77",
+    "u": "Aizada E.",
+    "at": "2026-12-31T19:42",
+    "t": "Ha, your Iradi is getting better every week. Rahmat for coming 🙏"
+   },
+   {
+    "id": "1231-talas-78",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T20:00",
+    "t": "Kech jakshı! Anyone know a good taxi from Talas station to the Nurzhan road at night? Taxi from 15, right?"
+   },
+   {
+    "id": "1231-talas-79",
+    "u": "Elnur.T",
+    "at": "2026-12-31T20:04",
+    "t": "From 15 yes, but ask before you get in. Night rates are a joke"
+   },
+   {
+    "id": "1231-talas-80",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T20:20",
+    "t": "Tulpar Talas match is the 2-1 loss in Nurzhan, season finished at 62 pts. Still, the season ticket was worth it"
+   },
+   {
+    "id": "1231-talas-81",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T20:23",
+    "t": "Worth it 100%. Next year we get them"
+   },
+   {
+    "id": "1231-talas-82",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T20:40",
+    "t": "Kids asleep, I'm on my own with a glass of tea and the fireworks outside 🎆"
+   },
+   {
+    "id": "1231-talas-83",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T20:44",
+    "t": "Air in Talas is 119 tonight, so keep the windows shut. The fog is coming in from the valley"
+   },
+   {
+    "id": "1231-talas-84",
+    "u": "Aizada E.",
+    "at": "2026-12-31T20:47",
+    "t": "Ooh the fog. Tomorrow's the 1st, the streets will be empty. Good for a walk"
+   },
+   {
+    "id": "1231-talas-85",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T21:05",
+    "t": "Sending a happy new year sticker to all, but I'm not spending my dollars on fireworks 😂"
+   },
+   {
+    "id": "1231-talas-86",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T21:15",
+    "t": "Anyone watch the Herald piece on the Hajj? Eight volunteer medics going with the pilgrims in 2027"
+   },
+   {
+    "id": "1231-talas-87",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T21:18",
+    "t": "Good. My cousin goes in 2027 maybe. Pray for her"
+   },
+   {
+    "id": "1231-talas-88",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T21:20",
+    "t": "Insha'Allah. Pilgrims are lucky to have doctors"
+   },
+   {
+    "id": "1231-talas-89",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T21:40",
+    "t": "Plov was good at Aizada's? Some of us want the recipe"
+   },
+   {
+    "id": "1231-talas-90",
+    "u": "Aizada E.",
+    "at": "2026-12-31T21:42",
+    "t": "Boil the rice twice, that's the secret. Rahmat for coming tonight 🙏"
+   },
+   {
+    "id": "1231-talas-91",
+    "u": "Elnur.T",
+    "at": "2026-12-31T22:05",
+    "t": "Last night of the year. Who's up at midnight 🎆"
+   },
+   {
+    "id": "1231-talas-92",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T22:08",
+    "t": "Me, counting the changers' money for tomorrow, lol 💵"
+   },
+   {
+    "id": "1231-talas-93",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T22:10",
+    "s": "horse_love"
+   },
+   {
+    "id": "1231-talas-94",
+    "u": "Rustam A.",
+    "at": "2026-12-31T22:30",
+    "t": "Night Talas, and see you all in 2027 🥟"
+   },
+   {
+    "id": "1231-talas-95",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T23:02",
+    "t": "Happy new year 🎆 Stay safe on the roads"
+   },
+   {
+    "id": "1231-talas-96",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T23:14",
+    "t": "Happy new year everyone 🧊"
+   },
+   {
+    "id": "1231-talas-97",
+    "u": "Aizada E.",
+    "at": "2026-12-31T23:40",
+    "t": "Happy new year Talas 🧣🎆"
+   },
+   {
+    "id": "1231-talas-98",
+    "u": "Nurbek Ch.",
+    "at": "2026-12-31T23:55",
+    "t": "New year coming, coal and blanket. Winter 🥶"
    }
   ],
   "nurzhan": [
-   {
-    "id": "1228-nurzhan-0",
-    "u": "Kostya_N",
-    "at": "2026-12-28T00:40",
-    "t": "Не сплю, на Дастгохе опять что-то гудит в батарее 🥶"
-   },
-   {
-    "id": "1228-nurzhan-1",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T06:50",
-    "t": "Доброе утро. Минус одиннадцать, смена в шесть, уже на ногах"
-   },
-   {
-    "id": "1228-nurzhan-2",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T06:52",
-    "s": "salam"
-   },
-   {
-    "id": "1228-nurzhan-3",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T07:31",
-    "t": "Доброе утро! На Навбахоре опять +17 в квартире, котельная молодец 😌"
-   },
-   {
-    "id": "1228-nurzhan-4",
-    "u": "Oksana_V",
-    "at": "2026-12-28T07:34",
-    "t": "Света, у вас хоть тепло. У нас на Дастгохе окна в инее изнутри 🙈"
-   },
-   {
-    "id": "1228-nurzhan-5",
-    "u": "Aibek_Dastgoh",
-    "at": "2026-12-28T07:36",
-    "t": "Окна мокрые от пара, это ещё не иней. Уголь на вечер привезли?"
-   },
-   {
-    "id": "1228-nurzhan-6",
-    "u": "Oksana_V",
-    "at": "2026-12-28T07:41",
-    "t": "Привезли, два мешка по 40 кг, и это на неделю, не больше 😩"
-   },
-   {
-    "id": "1228-nurzhan-7",
-    "u": "Aigerim_TLS",
-    "at": "2026-12-28T07:58",
-    "t": "Good morning! First day at the lab done. Everyone is very careful with the samples here 🧪"
-   },
-   {
-    "id": "1228-nurzhan-8",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T08:03",
-    "t": "Айгерим, это хорошо. У нас в лаборатории пять лет назад один стакан разбили и три дня потом ругались"
-   },
-   {
-    "id": "1228-nurzhan-9",
-    "u": "Aigerim_TLS",
-    "at": "2026-12-28T08:05",
-    "t": "Oy 😅 I will be careful. Rahmat!"
-   },
-   {
-    "id": "1228-nurzhan-10",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T08:40",
-    "t": "Воздух сегодня ужасный. Смену отработал, в горле першит. Индекс 151, это уже не шутки"
-   },
-   {
-    "id": "1228-nurzhan-11",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T08:44",
-    "t": "Андрей, закрой окна и не выходи без маски. Дети в садик как ходят?"
-   },
-   {
-    "id": "1228-nurzhan-12",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T08:47",
-    "t": "Маски у всех в смене. Света, ты же аптекарь, скажи нормальное лекарство от кашля 😄"
-   },
-   {
-    "id": "1228-nurzhan-13",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T08:50",
-    "t": "Мёд, тёплое питьё и больше ничего без врача 🙂"
-   },
-   {
-    "id": "1228-nurzhan-14",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T09:12",
-    "t": "Игорь, кофе сегодня в 16:00? Пока ты не передумал 😂"
-   },
-   {
-    "id": "1228-nurzhan-15",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T09:15",
-    "t": "Не передумал. Только если опять будешь спрашивать про весы 🙃"
-   },
-   {
-    "id": "1228-nurzhan-16",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T09:18",
-    "t": "Ладно, не буду. Про монеты тоже молчу"
-   },
-   {
-    "id": "1228-nurzhan-17",
-    "u": "Kostya_N",
-    "at": "2026-12-28T12:05",
-    "t": "Ребят, в Бazar-i Kalan сегодня доллар 11,45 покупают, 11,90 продают. Это что вообще такое"
-   },
-   {
-    "id": "1228-nurzhan-18",
-    "u": "Aibek_Dastgoh",
-    "at": "2026-12-28T12:09",
-    "t": "Официальный 8,40 и не меняется с 2008. Разница всегда такая, Костя"
-   },
-   {
-    "id": "1228-nurzhan-19",
-    "u": "Kostya_N",
-    "at": "2026-12-28T12:12",
-    "t": "Ну да, шурин говорит, в Сургут через Казахстан по-другому не выходит 😒"
-   },
-   {
-    "id": "1228-nurzhan-20",
-    "u": "Oksana_V",
-    "at": "2026-12-28T12:15",
-    "t": "Не советую никому в фирму ходить с наличными, у нас бухгалтер с этим разбирался неделю"
-   },
-   {
-    "id": "1228-nurzhan-21",
-    "u": "Aigerim_TLS",
-    "at": "2026-12-28T12:40",
-    "t": "Is it normal that the bazaar price for bread is 3,50? In Talas it was 3,50 too 🍞"
-   },
-   {
-    "id": "1228-nurzhan-22",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T12:44",
-    "t": "Да, лепёшка 3,50, картошка 2,20 за кило. Айгерим, вы хорошо устроились 🙂"
-   },
-   {
-    "id": "1228-nurzhan-23",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T13:05",
-    "t": "Видели, что в Гидрологии Тулпарская вода мерили? Ладно, это не для чата"
-   },
-   {
-    "id": "1228-nurzhan-24",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T13:10",
-    "t": "Игорь, ты как всегда 😄"
-   },
-   {
-    "id": "1228-nurzhan-25",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T16:20",
-    "t": "Игорь, спасибо за кофе. Нормальный, да 😊"
-   },
-   {
-    "id": "1228-nurzhan-26",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T16:24",
-    "t": "Договорились. Весы в следующий раз"
-   },
-   {
-    "id": "1228-nurzhan-27",
-    "u": "Aibek_Dastgoh",
-    "at": "2026-12-28T17:45",
-    "t": "Кто завтра на Талас? Маршрутка 38, но после 19 только частники по 60"
-   },
-   {
-    "id": "1228-nurzhan-28",
-    "u": "Kostya_N",
-    "at": "2026-12-28T17:50",
-    "t": "Я в Талас ездил, сейчас в пятницу. Теперь всё через ворота 3"
-   },
-   {
-    "id": "1228-nurzhan-29",
-    "u": "Aigerim_TLS",
-    "at": "2026-12-28T17:52",
-    "t": "Gate 3 in Talas, noted 🙏 I still don't know the city well"
-   },
-   {
-    "id": "1228-nurzhan-30",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T18:20",
-    "t": "Нефтяник в ISEZ-таблице пока 4-й, это же кубок, да? Нет, это Конференция, там Нуржан 18 очков"
-   },
-   {
-    "id": "1228-nurzhan-31",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T18:24",
-    "t": "Нуржан 18 очков, 11 игр. Чуть не дотянули до Таласа 25"
-   },
-   {
-    "id": "1228-nurzhan-32",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T18:27",
-    "t": "Мужчины, у вас одна тема 😄"
-   },
-   {
-    "id": "1228-nurzhan-33",
-    "u": "Kostya_N",
-    "at": "2026-12-28T18:30",
-    "t": "Света, у нас даже в ISEZ тема 😂"
-   },
-   {
-    "id": "1228-nurzhan-34",
-    "u": "Oksana_V",
-    "at": "2026-12-28T19:02",
-    "t": "Вечер! Кто на Навбахоре видел, как по дороге к новой школе ремонтируют? Опять яма"
-   },
-   {
-    "id": "1228-nurzhan-35",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T19:05",
-    "t": "Видела, машину чуть не разбила. Напишите в ЖЭК, там уже три жалобы было"
-   },
-   {
-    "id": "1228-nurzhan-36",
-    "u": "Aibek_Dastgoh",
-    "at": "2026-12-28T19:09",
-    "t": "Дороги у нас как в ралли. Минус тринадцать ночью в Таласе, а тут -11"
-   },
-   {
-    "id": "1228-nurzhan-37",
-    "u": "Aigerim_TLS",
-    "at": "2026-12-28T19:12",
-    "t": "Is it true the Toktogul reservoir is dropping? I heard 70% full 😮"
-   },
-   {
-    "id": "1228-nurzhan-38",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T19:15",
-    "t": "Да, 70,1%, и сбрасывают. В Токтогуле инверсия, поэтому туман стоит"
-   },
-   {
-    "id": "1228-nurzhan-39",
-    "u": "Aigerim_TLS",
-    "at": "2026-12-28T19:17",
-    "t": "Rahmat Igor. I will look at the weather tomorrow then ☀️"
-   },
-   {
-    "id": "1228-nurzhan-40",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T19:30",
-    "t": "Ребят, в Бишкеке... ой, то есть в Ирадском Талас-центре опять очередь в налоговую"
-   },
-   {
-    "id": "1228-nurzhan-41",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T19:33",
-    "t": "Дилноза, а ты откуда знаешь? 😄"
-   },
-   {
-    "id": "1228-nurzhan-42",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T19:35",
-    "t": "Из Нуржана вижу, очередь видна по сообщениям 🙂"
-   },
-   {
-    "id": "1228-nurzhan-43",
-    "u": "Kostya_N",
-    "at": "2026-12-28T20:10",
-    "t": "Тулпар-коин сегодня 3,38 в полдень, минус 3,7%. Сколько можно падать 😂"
-   },
-   {
-    "id": "1228-nurzhan-44",
-    "u": "Aibek_Dastgoh",
-    "at": "2026-12-28T20:13",
-    "t": "Костя, я же говорил. Это не деньги"
-   },
-   {
-    "id": "1228-nurzhan-45",
-    "u": "Kostya_N",
-    "at": "2026-12-28T20:15",
-    "t": "Ну да, ну да 😅"
-   },
-   {
-    "id": "1228-nurzhan-46",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T20:40",
-    "t": "Через неделю Сургут. Кто-нибудь знает, в Нуржане есть нормальный коньяк на подарки?"
-   },
-   {
-    "id": "1228-nurzhan-47",
-    "u": "Oksana_V",
-    "at": "2026-12-28T20:44",
-    "t": "Андрей, в гастрономе у вокзала. Только не верь продавцу, что он из Казахстана 😄"
-   },
-   {
-    "id": "1228-nurzhan-48",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T20:47",
-    "t": "Спасибо, Оксана. Про Казахстан понял"
-   },
-   {
-    "id": "1228-nurzhan-49",
-    "u": "Aigerim_TLS",
-    "at": "2026-12-28T21:15",
-    "t": "Good night all! Tomorrow the lab is open at 8 🧪 Спокойной ночи 🌙"
-   },
-   {
-    "id": "1228-nurzhan-50",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T21:18",
-    "t": "Спокойной ночи, Айгерим! Удачи 🙏"
-   },
-   {
-    "id": "1228-nurzhan-51",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T21:30",
-    "t": "Вопрос в чат: по Талас–Иык-Жаныл автобус 45, маршрутка до Кызыл-Адыра 30. Кто из вас туда ездил?"
-   },
-   {
-    "id": "1228-nurzhan-52",
-    "u": "Oksana_V",
-    "at": "2026-12-28T21:34",
-    "t": "Ездила в прошлом месяце, маршрутка до Кызыл-Адыра 30, без пересадок"
-   },
-   {
-    "id": "1228-nurzhan-53",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T21:37",
-    "t": "Спасибо. Мне на защиту в Кызыл-Адыр, а там всё по-старому"
-   },
-   {
-    "id": "1228-nurzhan-54",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T22:20",
-    "t": "Игорь, ты опять про Кызыл-Адыр? Коллеги спрашивают про рабочие дни"
-   },
-   {
-    "id": "1228-nurzhan-55",
-    "u": "Igor_Polytech",
-    "at": "2026-12-28T22:23",
-    "t": "Дилноза, это по делу. Не путай с весами 😂"
-   },
-   {
-    "id": "1228-nurzhan-56",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T22:50",
-    "t": "Всем спокойной ночи, завтра Навбахор с утра уже тёплый? 🙏"
-   },
-   {
-    "id": "1228-nurzhan-57",
-    "u": "Oksana_V",
-    "at": "2026-12-28T22:55",
-    "t": "Тепла всем. Спим 🌙"
-   },
-   {
-    "id": "1228-nurzhan-58",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T23:10",
-    "t": "Спокойной ночи. Минус одиннадцать, в шесть на смену"
-   },
-   {
-    "id": "1228-nurzhan-59",
-    "u": "Dilnoza_R",
-    "at": "2026-12-28T23:12",
-    "s": "kosh"
-   },
-   {
-    "id": "1228-nurzhan-60",
-    "u": "Aibek_Dastgoh",
-    "at": "2026-12-28T23:20",
-    "s": "chai"
-   },
    {
     "id": "1229-nurzhan-0",
     "u": "Aibek_Dastgoh",
@@ -2791,363 +2569,489 @@
     "u": "Dilnoza_R",
     "at": "2026-12-30T23:40",
     "t": "Завтра в лаборатории опять монеты, пойду спать. Спокойной ночи"
+   },
+   {
+    "id": "1231-nurzhan-0",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T00:12",
+    "t": "С Новым годом почти! Я на смене, в котельной тихо, только шипит 🙈"
+   },
+   {
+    "id": "1231-nurzhan-1",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T00:15",
+    "t": "Андрей, ты там не замерзни. Мы тут под одеялами с чаем 🍵"
+   },
+   {
+    "id": "1231-nurzhan-2",
+    "u": "Oksana_V",
+    "at": "2026-12-31T00:16",
+    "s": "chai"
+   },
+   {
+    "id": "1231-nurzhan-3",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T01:50",
+    "t": "Can't sleep, the radiator is knocking again 😩"
+   },
+   {
+    "id": "1231-nurzhan-4",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T06:55",
+    "t": "Доброе утро. На Сарчашме опять воды нет? Кто знает"
+   },
+   {
+    "id": "1231-nurzhan-5",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T07:10",
+    "t": "Дилноза, у нас на Дастгохе всё нормально, только краны как обычно хрипят 😄"
+   },
+   {
+    "id": "1231-nurzhan-6",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T07:14",
+    "t": "Ладно, проверю сама. Спасибо 🙏"
+   },
+   {
+    "id": "1231-nurzhan-7",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T07:30",
+    "t": "Доброе утро, Нуржан! На Навбахоре -12 ночью, в окне иней. Кто в кассе с утра?"
+   },
+   {
+    "id": "1231-nurzhan-8",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T07:33",
+    "t": "Я в лаборатории с восьми. Монеты Рабат-и-Сафеда опять не дали, Волков на связи 🙃"
+   },
+   {
+    "id": "1231-nurzhan-9",
+    "u": "Oksana_V",
+    "at": "2026-12-31T07:35",
+    "t": "Игорь, вы же с Дилнозой и монеты, и воду в Нуржане обсуждаете)"
+   },
+   {
+    "id": "1231-nurzhan-10",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T07:40",
+    "t": "Монеты первые, вода вторые 😄"
+   },
+   {
+    "id": "1231-nurzhan-11",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T07:48",
+    "t": "Good morning! Is the air bad today? My eyes hurt a bit 😣"
+   },
+   {
+    "id": "1231-nurzhan-12",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T07:52",
+    "t": "Воздух 155 по их шкале, нездоровый. Дети в школу — лучше маски и не бегать по улице 😷"
+   },
+   {
+    "id": "1231-nurzhan-13",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T07:55",
+    "t": "Айгерим, сегодня в Нуржане туман и дым от котельных. В Таласе легче, там 119"
+   },
+   {
+    "id": "1231-nurzhan-14",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T07:58",
+    "t": "Ah ok. Rahmat 🙏 I'll take the bus to the refinery then"
+   },
+   {
+    "id": "1231-nurzhan-15",
+    "u": "Kostya_N",
+    "at": "2026-12-31T08:05",
+    "t": "Ребят, а на Вокзальной вообще кто-нибудь видел трубу? Утром маршрутки 4 и 10 объезжают"
+   },
+   {
+    "id": "1231-nurzhan-16",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T08:09",
+    "t": "Да, труба лопнула ночью от мороза. Воду в домах у вокзала дают примерно до 09:00, потом обещают"
+   },
+   {
+    "id": "1231-nurzhan-17",
+    "u": "Kostya_N",
+    "at": "2026-12-31T08:11",
+    "t": "Ну хоть обещают 🙄"
+   },
+   {
+    "id": "1231-nurzhan-18",
+    "u": "Oksana_V",
+    "at": "2026-12-31T08:30",
+    "t": "Мама звонила из Таласа, у них на Вокзальной ведро с водой стоит. Новый год без воды, это плохо"
+   },
+   {
+    "id": "1231-nurzhan-19",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T08:34",
+    "s": "salam"
+   },
+   {
+    "id": "1231-nurzhan-20",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T09:10",
+    "t": "Дизель держат на 6.10 уже сколько недель. Заправка Нуржан-Юг сегодня без очереди, редкость"
+   },
+   {
+    "id": "1231-nurzhan-21",
+    "u": "Kostya_N",
+    "at": "2026-12-31T09:14",
+    "t": "Пока держат, спасибо. Но в Чаткале 8.55–9.75 за литр, там ехать дорого"
+   },
+   {
+    "id": "1231-nurzhan-22",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T09:16",
+    "t": "Кто из Чаткала, тот понимает 😅"
+   },
+   {
+    "id": "1231-nurzhan-23",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T12:30",
+    "t": "Нашла: в лаборатории пыльно, зато печка работает. Ребята, кто берёт кофе?"
+   },
+   {
+    "id": "1231-nurzhan-24",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T12:33",
+    "t": "Я! Чёрный, без сахара, сегодня защита ещё, нервы 😅"
+   },
+   {
+    "id": "1231-nurzhan-25",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T12:40",
+    "t": "Игорь, ты в пятницу защищаешься? Значит, в Кызыл-Адыр маршруткой 30 сом?"
+   },
+   {
+    "id": "1231-nurzhan-26",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T12:42",
+    "t": "Ну да, Свет, всё как я говорил 😄"
+   },
+   {
+    "id": "1231-nurzhan-27",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T13:05",
+    "t": "Dastgoh flats: is 1-room in Nurzhan around 750-1200 som a month? Seems normal?"
+   },
+   {
+    "id": "1231-nurzhan-28",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T13:09",
+    "t": "Да, в Нуржане однушка 750–1200 в месяц. Дастгох ближе к заводу, но дешевле Навбахора"
+   },
+   {
+    "id": "1231-nurzhan-29",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T13:12",
+    "t": "Айгерим, смотри сначала на окна с востока 😄"
+   },
+   {
+    "id": "1231-nurzhan-30",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T13:15",
+    "t": "Haha ok, I will check the wind 🌬️"
+   },
+   {
+    "id": "1231-nurzhan-31",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T13:40",
+    "t": "Сегодня в Иык-Жаныл облачно, +2 днём. Там тепло по нашим меркам, даже завидно"
+   },
+   {
+    "id": "1231-nurzhan-32",
+    "u": "Oksana_V",
+    "at": "2026-12-31T13:42",
+    "t": "В Иык-Жаныл всегда тише, я бы туда на пенсии переехала 🙂"
+   },
+   {
+    "id": "1231-nurzhan-33",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T14:10",
+    "s": "bilbeim"
+   },
+   {
+    "id": "1231-nurzhan-34",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T14:12",
+    "t": "Это ты про монеты? 😅"
+   },
+   {
+    "id": "1231-nurzhan-35",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T14:15",
+    "t": "Про Рабат-и-Сафед, конечно. Музей звонит каждый день"
+   },
+   {
+    "id": "1231-nurzhan-36",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T16:30",
+    "t": "Сегодня в Таласе -4 днём, в Нуржане -2. Опять разница. Аптека работает до 18:00, кто в очереди за лекарствами, приходите"
+   },
+   {
+    "id": "1231-nurzhan-37",
+    "u": "Kostya_N",
+    "at": "2026-12-31T16:34",
+    "t": "Свет, у вас там очередь из-за простуды? Зима в Нуржане жестокая"
+   },
+   {
+    "id": "1231-nurzhan-38",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T16:37",
+    "t": "Из-за простуды и из-за Нового года, все бегут за антигриппином 😅"
+   },
+   {
+    "id": "1231-nurzhan-39",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T17:50",
+    "t": "Вечером на Нефтчи никто не играет, сезон кончился. Кто за них болел — тот теперь чемпион года 🏆"
+   },
+   {
+    "id": "1231-nurzhan-40",
+    "u": "Kostya_N",
+    "at": "2026-12-31T17:53",
+    "t": "Горжусь, Нефтчи 2026 чемпион! Тулпар второй на 1 очко"
+   },
+   {
+    "id": "1231-nurzhan-41",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T17:56",
+    "t": "Тулпар 62, Нефтчи 63. Вот так и вышло 😄"
+   },
+   {
+    "id": "1231-nurzhan-42",
+    "u": "Oksana_V",
+    "at": "2026-12-31T18:20",
+    "t": "Кто едет на Новый год в Талас? Маршрутка 38 до Талас? Нет, Нуржан–Талас 38, это я знаю"
+   },
+   {
+    "id": "1231-nurzhan-43",
+    "u": "Kostya_N",
+    "at": "2026-12-31T18:24",
+    "t": "Да, 38. После семи частники, те по 60, я уже проверял"
+   },
+   {
+    "id": "1231-nurzhan-44",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T18:26",
+    "t": "В Таласе от ворот 3 маршрутки на Нуржан, не путай"
+   },
+   {
+    "id": "1231-nurzhan-45",
+    "u": "Oksana_V",
+    "at": "2026-12-31T18:30",
+    "t": "Спасибо, я через Чуйскую, там без труб"
+   },
+   {
+    "id": "1231-nurzhan-46",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T18:35",
+    "t": "Is it true the Chamber asks for papers for exports to Europe? My boss talked about it at the refinery"
+   },
+   {
+    "id": "1231-nurzhan-47",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T18:39",
+    "t": "Да, Палата пишет, для каждого продукта нужна своя бумага. Сроков и цен там нет. Вот и вся ясность 🙃"
+   },
+   {
+    "id": "1231-nurzhan-48",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T18:41",
+    "t": "Как обычно. Бумажки есть, а что делать, не написано"
+   },
+   {
+    "id": "1231-nurzhan-49",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T18:44",
+    "t": "Примерно как с ценой газа для котельных. Совет обещает, а цифры нет"
+   },
+   {
+    "id": "1231-nurzhan-50",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T18:46",
+    "t": "Игорь, ты опять про газ 😂"
+   },
+   {
+    "id": "1231-nurzhan-51",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T19:05",
+    "s": "jailoo"
+   },
+   {
+    "id": "1231-nurzhan-52",
+    "u": "Kostya_N",
+    "at": "2026-12-31T19:10",
+    "t": "Айбек, это что, Чаткал вспомнил? 😄"
+   },
+   {
+    "id": "1231-nurzhan-53",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T19:12",
+    "t": "Нет, это просто красиво. Джайлоо зимой как на картинке"
+   },
+   {
+    "id": "1231-nurzhan-54",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T19:30",
+    "t": "Dinner ready, I made plov with potatoes, not the real one 😅"
+   },
+   {
+    "id": "1231-nurzhan-55",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T19:33",
+    "t": "Айгерим, плов без моркови? Это уже не плов 😄 Но картошка хорошая"
+   },
+   {
+    "id": "1231-nurzhan-56",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T19:35",
+    "t": "Ha, ok next time carrots! Rahmat 🙏"
+   },
+   {
+    "id": "1231-nurzhan-57",
+    "u": "Oksana_V",
+    "at": "2026-12-31T19:50",
+    "t": "Ёлка на Навбахоре горит уже весь день. Внуки в восторге"
+   },
+   {
+    "id": "1231-nurzhan-58",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T19:52",
+    "t": "Наши дети каждые пять минут спрашивают, когда салют 🎆"
+   },
+   {
+    "id": "1231-nurzhan-59",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T20:10",
+    "t": "Я через два часа на смену, потом домой. Новый год встречу по звонку из Сургута 🙈"
+   },
+   {
+    "id": "1231-nurzhan-60",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T20:12",
+    "t": "Андрей, держись. Жена дома, тост за тебя 🥂"
+   },
+   {
+    "id": "1231-nurzhan-61",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T20:20",
+    "t": "Ребят, а кто-нибудь знает, Рабат-и-Сафед хотят выставить в музее или нет? Вопрос без ответа 😅"
+   },
+   {
+    "id": "1231-nurzhan-62",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T20:23",
+    "t": "Без исследования не выставят, Дилноза. Я уже устал это повторять"
+   },
+   {
+    "id": "1231-nurzhan-63",
+    "u": "Kostya_N",
+    "at": "2026-12-31T20:40",
+    "s": "nan"
+   },
+   {
+    "id": "1231-nurzhan-64",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T20:42",
+    "t": "Нан с утра на Дастгохе 3.50, теплее не стало 😄"
+   },
+   {
+    "id": "1231-nurzhan-65",
+    "u": "Oksana_V",
+    "at": "2026-12-31T21:05",
+    "t": "Скоро двенадцать, а у нас вода опять неровно. Таласская Суу, наверное, как Дилноза говорила"
+   },
+   {
+    "id": "1231-nurzhan-66",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T21:08",
+    "t": "Вот, я же говорила 😤"
+   },
+   {
+    "id": "1231-nurzhan-67",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T21:30",
+    "t": "Ладно, все по домам. Через полчаса куранты, с Новым годом, Нуржан! 🎉"
+   },
+   {
+    "id": "1231-nurzhan-68",
+    "u": "Aigerim_TLS",
+    "at": "2026-12-31T21:33",
+    "t": "Happy New Year everyone! Thank you for welcoming me 🎄"
+   },
+   {
+    "id": "1231-nurzhan-69",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T21:35",
+    "t": "С Новым годом! Пусть защита пройдёт 😄"
+   },
+   {
+    "id": "1231-nurzhan-70",
+    "u": "Kostya_N",
+    "at": "2026-12-31T21:36",
+    "s": "horse_love"
+   },
+   {
+    "id": "1231-nurzhan-71",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T22:00",
+    "t": "Всем здоровья и тепла. Пусть в этом году дизель не растёт 🙏"
+   },
+   {
+    "id": "1231-nurzhan-72",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T22:05",
+    "t": "Амин! И котельные не гаснут, а то Оксана замёрзнет 😂"
+   },
+   {
+    "id": "1231-nurzhan-73",
+    "u": "Oksana_V",
+    "at": "2026-12-31T22:10",
+    "t": "Андрей, я в батарее уже сплю в шубе 🧥"
+   },
+   {
+    "id": "1231-nurzhan-74",
+    "u": "Dilnoza_R",
+    "at": "2026-12-31T22:40",
+    "t": "Всем спокойной ночи. Завтра первым делом проверю Сарчашму 🙃"
+   },
+   {
+    "id": "1231-nurzhan-75",
+    "u": "Igor_Polytech",
+    "at": "2026-12-31T23:10",
+    "t": "Спокойной ночи. Волков сказал, в понедельник продолжим с монетами"
+   },
+   {
+    "id": "1231-nurzhan-76",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T23:15",
+    "s": "tlpr_up"
+   },
+   {
+    "id": "1231-nurzhan-77",
+    "u": "Aibek_Dastgoh",
+    "at": "2026-12-31T23:20",
+    "t": "Всё, закрываю Тулпар до утра. Спокойной ночи, Нуржан 🌙"
+   },
+   {
+    "id": "1231-nurzhan-78",
+    "u": "Oksana_V",
+    "at": "2026-12-31T23:35",
+    "t": "Спокойной ночи, девочки и мальчики 🎄"
+   },
+   {
+    "id": "1231-nurzhan-79",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T23:50",
+    "t": "Всё, смена началась, ухожу. Всем спокойной ночи"
    }
   ],
   "valleys": [
-   {
-    "id": "1228-valleys-0",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T00:40",
-    "t": "Ooba, dogs woke me up at midnight. Something in the yard. Was just a cat"
-   },
-   {
-    "id": "1228-valleys-1",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T06:40",
-    "t": "Kayırluu tañ. -13 on the thermometer by the gate. Sheep are not impressed"
-   },
-   {
-    "id": "1228-valleys-2",
-    "u": "Mairam_Chu",
-    "at": "2026-12-28T06:44",
-    "t": "Kayırluu. Ours are fine, Toktosun, you only worry because you counted them twice"
-   },
-   {
-    "id": "1228-valleys-3",
-    "u": "Ulan_shofer",
-    "at": "2026-12-28T06:50",
-    "t": "Fergana Gateway open, chains needed. Ice on the Tash-Kömür side, go slow"
-   },
-   {
-    "id": "1228-valleys-4",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T07:05",
-    "t": "Toktogul -13 this morning and an inversion, you can see the smoke sitting on the town like a lid 😒"
-   },
-   {
-    "id": "1228-valleys-5",
-    "u": "Sapar_SB",
-    "at": "2026-12-28T07:08",
-    "t": "Power normal in Talas, Nurzhan, Iyık Janyl. Nothing scheduled today. Chu, still good?"
-   },
-   {
-    "id": "1228-valleys-6",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T07:12",
-    "t": "Light since 6, yes. Thank you Sapar. Tell the Toktogul line to hold on"
-   },
-   {
-    "id": "1228-valleys-7",
-    "u": "Sapar_SB",
-    "at": "2026-12-28T07:15",
-    "t": "Working on it apa. The line is old, not me"
-   },
-   {
-    "id": "1228-valleys-8",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T07:30",
-    "t": "Anyone checked the potatoes at Kyzyl-Adyr today? Buyers still at 90 tyiyn?"
-   },
-   {
-    "id": "1228-valleys-9",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T07:34",
-    "t": "Same. Nobody moves. Waiting for March like the rest of the sensible ones 😄"
-   },
-   {
-    "id": "1228-valleys-10",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T07:36",
-    "t": "Sensible. You are the one with the dogs in the potato shed"
-   },
-   {
-    "id": "1228-valleys-11",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T07:40",
-    "t": "Potato at 2.20 a kilo in the bazar in Talas, I saw it on the board. Still not what the farm gets"
-   },
-   {
-    "id": "1228-valleys-12",
-    "u": "Mairam_Chu",
-    "at": "2026-12-28T08:10",
-    "t": "Hay 28 som a bale in the valley now. Went up again. Two more weeks of this and I sell sheep instead"
-   },
-   {
-    "id": "1228-valleys-13",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T08:14",
-    "t": "Sell sheep and you buy hay next year at 30. Count the bales first 😂"
-   },
-   {
-    "id": "1228-valleys-14",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T08:20",
-    "t": "[sticker: kalpak]"
-   },
-   {
-    "id": "1228-valleys-15",
-    "u": "Ulan_shofer",
-    "at": "2026-12-28T08:25",
-    "t": "Afternoon marshrutka to Iyık Janyl is on. The morning one came in on time today, first time this winter"
-   },
-   {
-    "id": "1228-valleys-16",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T08:27",
-    "t": "Miracle. I will tell the children, they think the bus is a myth"
-   },
-   {
-    "id": "1228-valleys-17",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T12:15",
-    "t": "Lunch. Dogs got the bones from the ulak lads' barbecue last night. Taigan puppies are fat now"
-   },
-   {
-    "id": "1228-valleys-18",
-    "u": "Jamilya_KB",
-    "at": "2026-12-28T12:18",
-    "t": "You feed them better than your wife Kubat 😄"
-   },
-   {
-    "id": "1228-valleys-19",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T12:20",
-    "t": "Wife is in charge of the stove, dogs are in charge of the yard. Division of labour"
-   },
-   {
-    "id": "1228-valleys-20",
-    "u": "Sapar_SB",
-    "at": "2026-12-28T12:40",
-    "t": "Herald says the railway plans 6.5m tonnes of freight in 2027, up 12%. No cost for the yard or engines though. Typical"
-   },
-   {
-    "id": "1228-valleys-21",
-    "u": "Ulan_shofer",
-    "at": "2026-12-28T12:44",
-    "t": "Trains I see go past Talas half empty. Maybe they should sell tickets to the trucks"
-   },
-   {
-    "id": "1228-valleys-22",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T12:47",
-    "t": "6.5 million tonnes. Chu Gate will be full of the trucks they don't want to carry 😒"
-   },
-   {
-    "id": "1228-valleys-23",
-    "u": "Tolgonay N.",
-    "at": "2026-12-28T13:30",
-    "t": "Diesel 6.10 at the Chu pump, I saw it Friday. Ours in Kara-Buura is 6.10 too. Now the Kara-Buura drivers are quiet 🤐"
-   },
-   {
-    "id": "1228-valleys-24",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T13:33",
-    "t": "Drivers are quiet because they are waiting for the first raise, Tolgonay. You know how it works"
-   },
-   {
-    "id": "1228-valleys-25",
-    "u": "Jamilya_KB",
-    "at": "2026-12-28T13:35",
-    "t": "[sticker: haha]"
-   },
-   {
-    "id": "1228-valleys-26",
-    "u": "Mairam_Chu",
-    "at": "2026-12-28T15:02",
-    "t": "Anyone else's coal from Sary-Bulak come wet? Half the bag is dust and the rest is stone"
-   },
-   {
-    "id": "1228-valleys-27",
-    "u": "Sapar_SB",
-    "at": "2026-12-28T15:06",
-    "t": "Ask the seller for the Sary-Bulak pit number, I'll tell you which pit is good. Don't buy from the man at the bridge"
-   },
-   {
-    "id": "1228-valleys-28",
-    "u": "Mairam_Chu",
-    "at": "2026-12-28T15:08",
-    "t": "Rahmat Sapar. The bridge man is my cousin's problem, not mine 😂"
-   },
-   {
-    "id": "1228-valleys-29",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T17:30",
-    "t": "Walnuts at the Toktogul bazar still 23 som a kilo. Bought 2 kg for the children, they eat them like sweets"
-   },
-   {
-    "id": "1228-valleys-30",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T17:33",
-    "t": "Walnuts 23 in Toktogul and we give ours to the sheep 😄"
-   },
-   {
-    "id": "1228-valleys-31",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T17:35",
-    "t": "Then you have the wrong sheep Toktosun"
-   },
-   {
-    "id": "1228-valleys-32",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T18:20",
-    "t": "Air in Nurzhan today is 151. Unhealthy. Our cousins up there say they cannot open the window even to cook"
-   },
-   {
-    "id": "1228-valleys-33",
-    "u": "Jamilya_KB",
-    "at": "2026-12-28T18:24",
-    "t": "Nurzhan is coal smoke all winter. Talas is ok, Iyık Janyl is ok, we are the lucky ones"
-   },
-   {
-    "id": "1228-valleys-34",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T18:28",
-    "t": "Lucky ones. Tell that to the ones with the cough"
-   },
-   {
-    "id": "1228-valleys-35",
-    "u": "Ulan_shofer",
-    "at": "2026-12-28T18:55",
-    "t": "Chains off the bus for the first time today. Road dry at Ala-Bel. Still, cold enough to freeze your ears"
-   },
-   {
-    "id": "1228-valleys-36",
-    "u": "Sapar_SB",
-    "at": "2026-12-28T19:05",
-    "t": "Dam 13.32 km3 of 19, 70 percent. Still going down, apa, same story as yesterday"
-   },
-   {
-    "id": "1228-valleys-37",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T19:08",
-    "t": "Our light is on, I am checking the kettle every 5 minutes to see if it will last"
-   },
-   {
-    "id": "1228-valleys-38",
-    "u": "Jamilya_KB",
-    "at": "2026-12-28T19:12",
-    "t": "Radiator warm. Coat off. Revolution 😄"
-   },
-   {
-    "id": "1228-valleys-39",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T19:14",
-    "t": "[poll: Biggest cost this winter? | coal | hay | diesel | the cat's food | votes: 3, 2, 1, 0]"
-   },
-   {
-    "id": "1228-valleys-40",
-    "u": "Mairam_Chu",
-    "at": "2026-12-28T19:20",
-    "t": "Coal of course. Who votes for the cat"
-   },
-   {
-    "id": "1228-valleys-41",
-    "u": "Jamilya_KB",
-    "at": "2026-12-28T19:22",
-    "t": "The cat votes with its paws 😾"
-   },
-   {
-    "id": "1228-valleys-42",
-    "u": "Tolgonay N.",
-    "at": "2026-12-28T19:40",
-    "t": "Tulparcoin 3.38 cents now, down 3.7% on the day. Still not legal tender 🙄"
-   },
-   {
-    "id": "1228-valleys-43",
-    "u": "Jamilya_KB",
-    "at": "2026-12-28T19:42",
-    "t": "Still not coal either. Stop checking 😂"
-   },
-   {
-    "id": "1228-valleys-44",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T20:00",
-    "t": "Chu cut was at 18:00 today? No. Light all evening, nobody told the valley"
-   },
-   {
-    "id": "1228-valleys-45",
-    "u": "Sapar_SB",
-    "at": "2026-12-28T20:03",
-    "t": "No scheduled cuts in Chu either. Nothing on the sheet for you, Toktosun"
-   },
-   {
-    "id": "1228-valleys-46",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T20:06",
-    "t": "Then I will cook while the light lasts. Rice and mutton, go make tea"
-   },
-   {
-    "id": "1228-valleys-47",
-    "u": "Mairam_Chu",
-    "at": "2026-12-28T20:10",
-    "t": "Tea is made already, come round Toktosun, the sheep will wait"
-   },
-   {
-    "id": "1228-valleys-48",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T20:40",
-    "t": "Ulak lads say the Chu round at the State Hippodrome is 2–8 to Boztorgoy in the play-off final, 19 Dec. Chu lost. Sad valley 😢"
-   },
-   {
-    "id": "1228-valleys-49",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T20:44",
-    "t": "Wait, that was the Dec 19 final, it's already old news. Read the sheet, Kubat"
-   },
-   {
-    "id": "1228-valleys-50",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T20:46",
-    "t": "Ok, so the Chu horses lost. Fine. My dogs still don't care"
-   },
-   {
-    "id": "1228-valleys-51",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T21:05",
-    "t": "[sticker: bilbeim]"
-   },
-   {
-    "id": "1228-valleys-52",
-    "u": "Ulan_shofer",
-    "at": "2026-12-28T21:20",
-    "t": "Tomorrow first run 6:30 if the Gateway is open. Chains on, Ainura. Don't cry on the bus again"
-   },
-   {
-    "id": "1228-valleys-53",
-    "u": "Ainura (Toktogul)",
-    "at": "2026-12-28T21:24",
-    "t": "I did not cry, my eyes were watering from the cold 😤"
-   },
-   {
-    "id": "1228-valleys-54",
-    "u": "Mairam_Chu",
-    "at": "2026-12-28T21:30",
-    "t": "Gn valley 🌙"
-   },
-   {
-    "id": "1228-valleys-55",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T21:32",
-    "t": "Gn. Hay counted, sheep counted, both still here"
-   },
-   {
-    "id": "1228-valleys-56",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T22:10",
-    "t": "Gn. Potatoes safe, cat asleep on the radiator"
-   },
-   {
-    "id": "1228-valleys-57",
-    "u": "Jamilya_KB",
-    "at": "2026-12-28T22:12",
-    "t": "[sticker: salam]"
-   },
-   {
-    "id": "1228-valleys-58",
-    "u": "Kubat_KyzylAdyr",
-    "at": "2026-12-28T23:40",
-    "t": "Gn. Dogs awake again. Somebody come and take the puppies"
-   },
    {
     "id": "1229-valleys-0",
     "u": "Ulan_shofer",
@@ -3946,345 +3850,510 @@
     "u": "Bakyt_KB",
     "at": "2026-12-30T23:20",
     "t": "Gn. Potatoes in the cellar, cat on the radiator"
+   },
+   {
+    "id": "1231-valleys-0",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T00:40",
+    "t": "Still awake. Marking copybooks for the snow queen 😴"
+   },
+   {
+    "id": "1231-valleys-1",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T00:44",
+    "t": "Who is awake at this hour? Only the sheep dog and me"
+   },
+   {
+    "id": "1231-valleys-2",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T07:32",
+    "t": "Kayırluu tañ. Last day of the year. Minus 12 in the yard, the bucket froze solid"
+   },
+   {
+    "id": "1231-valleys-3",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T07:36",
+    "t": "Kayırlı tañ. Kyzyl-Adyr says mainly clear, so the frost will stay all day"
+   },
+   {
+    "id": "1231-valleys-4",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T07:40",
+    "t": "Potatoes in the cellar are fine. Checked them at 6, the cat was sitting on the sacks",
+    "r": {
+     "laugh": 2
+    }
+   },
+   {
+    "id": "1231-valleys-5",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T07:41",
+    "t": "Cat is on the sacks, dogs are on the cat. Nobody works 😄"
+   },
+   {
+    "id": "1231-valleys-6",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T07:50",
+    "t": "Morning. Heard on the radio the cold-snap peak was 1,498 MW. No cuts for us, thank God. The grid did well this week",
+    "r": {
+     "like": 3
+    }
+   },
+   {
+    "id": "1231-valleys-7",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T07:55",
+    "t": "Fergana Gateway open this morning but chains needed. Tash-Kömür side still slow. Morning bus 6:10 went"
+   },
+   {
+    "id": "1231-valleys-8",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T08:02",
+    "t": "Kudai, 6:10 bus again. Did it come on time or was that yesterday's"
+   },
+   {
+    "id": "1231-valleys-9",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T08:05",
+    "t": "Today on time 😄 Happy new year to all valleys"
+   },
+   {
+    "id": "1231-valleys-10",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T08:20",
+    "t": "Reservoir in Toktogul still dropping, 69% they say. Summer water will be thin if we don't get snow"
+   },
+   {
+    "id": "1231-valleys-11",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T08:24",
+    "t": "It drops every winter for the export contracts. Spring it fills again, don't worry apa"
+   },
+   {
+    "id": "1231-valleys-12",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T08:26",
+    "t": "I worry for my hay, not for the contracts"
+   },
+   {
+    "id": "1231-valleys-13",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T08:40",
+    "t": "Hay here 28 som a bale now. Last year 18. Mairam, did you buy yours in August like you said?"
+   },
+   {
+    "id": "1231-valleys-14",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T08:44",
+    "t": "Yes! 22 in August. Rahmat to Kudai and to my own stubbornness",
+    "r": {
+     "heart": 2
+    }
+   },
+   {
+    "id": "1231-valleys-15",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T08:46",
+    "t": "Smart woman. My cellar is still half empty, the Kazakh lorries are still coming through though"
+   },
+   {
+    "id": "1231-valleys-16",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T08:50",
+    "t": "Sapar, did your cousin in Kara-Buura finish the cellar blocks?"
+   },
+   {
+    "id": "1231-valleys-17",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T08:58",
+    "t": "He is finishing one more before the snow gets deep. Will post the number when I have it"
+   },
+   {
+    "id": "1231-valleys-18",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T09:05",
+    "t": "Rahmat. Dogs want to know too",
+    "r": {
+     "laugh": 1
+    }
+   },
+   {
+    "id": "1231-valleys-19",
+    "u": "Jamilya_KB",
+    "at": "2026-12-31T09:10",
+    "t": "Hi all, new here. Kara-Buura side. My husband grows potatoes, I do the books 😅"
+   },
+   {
+    "id": "1231-valleys-20",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T09:12",
+    "t": "Welcome Jamilya! Ask anything, we are loud but kind",
+    "r": {
+     "heart": 3
+    }
+   },
+   {
+    "id": "1231-valleys-21",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T09:14",
+    "t": "Welcome. Tell your husband not to sell below 1.50, this year is weird"
+   },
+   {
+    "id": "1231-valleys-22",
+    "u": "Jamilya_KB",
+    "at": "2026-12-31T09:15",
+    "t": "He already said 90 tyiyn, I told him to wait 😂"
+   },
+   {
+    "id": "1231-valleys-23",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T12:10",
+    "t": "Walnuts at Toktogul bazar 23 som a kilo today. Shopkeeper says the cold keeps them good"
+   },
+   {
+    "id": "1231-valleys-24",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T12:14",
+    "t": "Walnuts for the New Year plov, I will buy 1 kg. For the kids, not for me"
+   },
+   {
+    "id": "1231-valleys-25",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T12:18",
+    "t": "Apples here 4.05 a kilo. Still nobody buying. Juice in January then?",
+    "r": {
+     "sad": 1
+    }
+   },
+   {
+    "id": "1231-valleys-26",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T12:20",
+    "t": "Juice in January, jam in February, Toktosun the businessman"
+   },
+   {
+    "id": "1231-valleys-27",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T13:30",
+    "t": "Diesel still 6.10 at the pump in Talas. Same as the week before. Drivers are not happy but nobody is cheating, the ministry checked"
+   },
+   {
+    "id": "1231-valleys-28",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T13:34",
+    "t": "Marshrutka to Kyzyl-Adyr still 30 som. Our driver is quiet today"
+   },
+   {
+    "id": "1231-valleys-29",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T13:40",
+    "t": "Anyone see the Talas water main? Vokzal St is dry at the bazar, buses 4 and 10 still diverted",
+    "r": {
+     "sad": 1
+    }
+   },
+   {
+    "id": "1231-valleys-30",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T13:44",
+    "t": "Water back at 9 they said. Hope it's true. Stay warm all of you"
+   },
+   {
+    "id": "1231-valleys-31",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T14:10",
+    "t": "Neftchi won the title already. Tulpar finished second one point behind, the Talas boys are sad 😅"
+   },
+   {
+    "id": "1231-valleys-32",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T14:14",
+    "t": "Second place sounds like nothing but it's 62 points, not nothing. Ulak is the real sport",
+    "r": {
+     "laugh": 2
+    }
+   },
+   {
+    "id": "1231-valleys-33",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T14:20",
+    "t": "Ulak in Kyzyl-Adyr is on the list for January, my brother says Kara-Bulak stronger this season"
+   },
+   {
+    "id": "1231-valleys-34",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T14:25",
+    "t": "Kara-Bulak won the ISEZ with Chu 1 point behind? No, Chu is first on 26. Check the table, Ulan"
+   },
+   {
+    "id": "1231-valleys-35",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T14:28",
+    "t": "You're right, Chu first 26, Talas 25. My mistake. Chu is loud now"
+   },
+   {
+    "id": "1231-valleys-36",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T15:30",
+    "t": "Minus 2 at noon in Nurzhan they say, grey all day. Ours is clear but cold"
+   },
+   {
+    "id": "1231-valleys-37",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T15:34",
+    "t": "Nurzhan is grey all day with 155 on the air. Don't open your windows, don't cook with coal if you can help it"
+   },
+   {
+    "id": "1231-valleys-38",
+    "u": "Jamilya_KB",
+    "at": "2026-12-31T15:40",
+    "t": "Our Iyık Janyl cousins say 75 today, moderate. Lucky them"
+   },
+   {
+    "id": "1231-valleys-39",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T16:10",
+    "t": "Snow queen costumes: I found a white sheet and a crown from the Soviet time in the school cupboard 😂"
+   },
+   {
+    "id": "1231-valleys-40",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T16:12",
+    "t": "Make 4 queens, I said it already",
+    "r": {
+     "laugh": 2
+    }
+   },
+   {
+    "id": "1231-valleys-41",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T17:30",
+    "t": "Exports to Uzbekistan and Kazakhstan on schedule today. No cuts here, not even on your street Ainura"
+   },
+   {
+    "id": "1231-valleys-42",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T17:33",
+    "t": "[sticker: bilbeim]"
+   },
+   {
+    "id": "1231-valleys-43",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T18:20",
+    "t": "Taxi in Talas 15 som the start, more at night. Bus Talas–Nurzhan 32, marshrutka 38. Sad, but at least the bus is warm"
+   },
+   {
+    "id": "1231-valleys-44",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T18:24",
+    "t": "Bus to Iyık Janyl 45 now, who even goes there in the frost"
+   },
+   {
+    "id": "1231-valleys-45",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T18:30",
+    "t": "Tomorrow the new year fair at the bazar. Carrots came, Kubat did not bring the dogs",
+    "r": {
+     "laugh": 3
+    }
+   },
+   {
+    "id": "1231-valleys-46",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T18:33",
+    "t": "Dogs stay home, they are guarding the cat"
+   },
+   {
+    "id": "1231-valleys-47",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T19:05",
+    "t": "Power out on our street again, 20 minutes. Lamp and phone. Happy last day, dear valley 🕯️"
+   },
+   {
+    "id": "1231-valleys-48",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T19:08",
+    "t": "Sorry apa, that was a fuse, not the grid. Fixed by 19:20"
+   },
+   {
+    "id": "1231-valleys-49",
+    "u": "Jamilya_KB",
+    "at": "2026-12-31T19:10",
+    "t": "[poll: Last night of 2026: plov or shashlyk at midnight?]"
+   },
+   {
+    "id": "1231-valleys-50",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T19:12",
+    "t": "Plov. Shashlyk is for summer, in frost it cools in 5 minutes"
+   },
+   {
+    "id": "1231-valleys-51",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T19:15",
+    "t": "Shashlyk, obviously. Dogs agree with me"
+   },
+   {
+    "id": "1231-valleys-52",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T19:18",
+    "t": "Plov, one plate 28 som at the cafe, I cook my own for 5. Cheaper and warmer"
+   },
+   {
+    "id": "1231-valleys-53",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T19:22",
+    "t": "Plov, and walnuts from Toktogul. Tell Ainura it's her walnuts"
+   },
+   {
+    "id": "1231-valleys-54",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T19:25",
+    "t": "[sticker: horse_love]"
+   },
+   {
+    "id": "1231-valleys-55",
+    "u": "Tolgonay N.",
+    "at": "2026-12-31T19:40",
+    "t": "Read the Herald: chamber papers for Europe exports, a different paper for each product. Who reads this"
+   },
+   {
+    "id": "1231-valleys-56",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T19:44",
+    "t": "Only the people who sell apples to Europe, so nobody in Chu 😄"
+   },
+   {
+    "id": "1231-valleys-57",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T19:50",
+    "t": "Gold 3.1 tonnes in the bank, they say. Good for the som, I don't need to hold it though"
+   },
+   {
+    "id": "1231-valleys-58",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T19:53",
+    "t": "Gold is in a vault. Potatoes are in my cellar. I know where my money is"
+   },
+   {
+    "id": "1231-valleys-59",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T20:10",
+    "t": "Tulparcoin 3.91 cents at noon, -0.1%. Not money, apa says sticker. Still a sticker"
+   },
+   {
+    "id": "1231-valleys-60",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T20:14",
+    "t": "Kubat is right, potatoes are money 😄"
+   },
+   {
+    "id": "1231-valleys-61",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T20:30",
+    "t": "Who is going to Talas tomorrow for the fair? Taxi from 15, bus 32 to Nurzhan"
+   },
+   {
+    "id": "1231-valleys-62",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T20:34",
+    "t": "I drive the 8:00 from Talas to Tash-Kömür, chains on. Bring a flask"
+   },
+   {
+    "id": "1231-valleys-63",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T20:40",
+    "t": "Kubat, bring the dogs to Talas and I will be the first to leave 😂"
+   },
+   {
+    "id": "1231-valleys-64",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T21:05",
+    "t": "Minus 9 at 21:00 here, still not the coldest. Tomorrow the first snow of 2027 they say"
+   },
+   {
+    "id": "1231-valleys-65",
+    "u": "Jamilya_KB",
+    "at": "2026-12-31T21:10",
+    "t": "Cold, good. Our cellar keeps the potatoes, my husband keeps the dogs warm"
+   },
+   {
+    "id": "1231-valleys-66",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T21:14",
+    "t": "Cellar says hello"
+   },
+   {
+    "id": "1231-valleys-67",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T21:30",
+    "t": "Water in Talas back? Vokzal street people say no yet"
+   },
+   {
+    "id": "1231-valleys-68",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T21:34",
+    "t": "Crew says 09:00 tomorrow. Buses 4 and 10 still diverted. Stay warm, check your pipes"
+   },
+   {
+    "id": "1231-valleys-69",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T21:40",
+    "t": "[sticker: chai]"
+   },
+   {
+    "id": "1231-valleys-70",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T22:10",
+    "t": "Last hour of 2026 soon. Good year for the potatoes, bad year for the cellar. Happy new year valley 🎆"
+   },
+   {
+    "id": "1231-valleys-71",
+    "u": "Kubat_KyzylAdyr",
+    "at": "2026-12-31T22:14",
+    "t": "Happy new year, dogs, cat and my cellar. Sleep well"
+   },
+   {
+    "id": "1231-valleys-72",
+    "u": "Ulan_shofer",
+    "at": "2026-12-31T22:18",
+    "t": "Happy new year. Chains on, bus at 6:10, see you on the pass 🙏"
+   },
+   {
+    "id": "1231-valleys-73",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T22:20",
+    "t": "[sticker: salam]"
+   },
+   {
+    "id": "1231-valleys-74",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T23:05",
+    "t": "Happy new year all. Sheep fine, stove fine, the apples are still on the ground"
+   },
+   {
+    "id": "1231-valleys-75",
+    "u": "Sapar_SB",
+    "at": "2026-12-31T23:09",
+    "t": "Happy new year valley. No cuts tonight, I checked the lines twice",
+    "r": {
+     "like": 2
+    }
+   },
+   {
+    "id": "1231-valleys-76",
+    "u": "Ainura (Toktogul)",
+    "at": "2026-12-31T23:20",
+    "t": "Gn all. Snow queen tomorrow, 4 of them 😴"
+   },
+   {
+    "id": "1231-valleys-77",
+    "u": "Mairam_Chu",
+    "at": "2026-12-31T23:24",
+    "t": "Gn valley 🌙"
    }
   ],
   "horses": [
-   {
-    "id": "1228-horses-0",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T00:40",
-    "t": "Still awake checking the horses. Blankets on, both fine 🐎"
-   },
-   {
-    "id": "1228-horses-1",
-    "u": "Rysbek A.",
-    "at": "2026-12-28T07:35",
-    "t": "Morning horse people. Chongtor shoe is still missing, the farrier at gate 2 cant see me till Thursday"
-   },
-   {
-    "id": "1228-horses-2",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T07:41",
-    "t": "Thursday is fine, he will stand in the stable and complain like a grandmother"
-   },
-   {
-    "id": "1228-horses-3",
-    "u": "Rysbek A.",
-    "at": "2026-12-28T07:44",
-    "t": "😂 he is already complaining"
-   },
-   {
-    "id": "1228-horses-4",
-    "u": "Azim (vet)",
-    "at": "2026-12-28T07:52",
-    "t": "Morning. Nurzhan air is 151 today, bad for anyone who rides outside. Talas is 83, moderate. Keep the horses in the covered ring"
-   },
-   {
-    "id": "1228-horses-5",
-    "u": "Kerim_ulak",
-    "at": "2026-12-28T07:58",
-    "t": "Also Talas clear at -4 high? Feels like nothing today, but the ring will be icy"
-   },
-   {
-    "id": "1228-horses-6",
-    "u": "Askat_trainer",
-    "at": "2026-12-28T08:05",
-    "t": "Ice is worse than cold. Sand the ring before the morning work, I did yesterday"
-   },
-   {
-    "id": "1228-horses-7",
-    "u": "Gulsara_Akyel",
-    "at": "2026-12-28T08:30",
-    "t": "[sticker: horse_love]"
-   },
-   {
-    "id": "1228-horses-8",
-    "u": "Gulsara_Akyel",
-    "at": "2026-12-28T08:31",
-    "t": "The colt stood up by himself this morning, first time on the cold floor. Proud mother 🥹"
-   },
-   {
-    "id": "1228-horses-9",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T08:34",
-    "t": "Congrats Akyel. Next he will try to sleep with the mare 😄"
-   },
-   {
-    "id": "1228-horses-10",
-    "u": "Dilbar_TLS",
-    "at": "2026-12-28T09:10",
-    "t": "Hay question: does anyone know the price for a bale in the valleys now? Mine went up over the autumn"
-   },
-   {
-    "id": "1228-horses-11",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T09:14",
-    "t": "In the valleys it is 28 a bale. Chu side was 22 in October, so the Chu side is cheaper if you have a truck"
-   },
-   {
-    "id": "1228-horses-12",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T09:16",
-    "t": "That is my 60 bales right there. 28 each. Smile and pay 😩"
-   },
-   {
-    "id": "1228-horses-13",
-    "u": "Askat_trainer",
-    "at": "2026-12-28T09:20",
-    "t": "Dont buy wet hay Marat, it will give colic. Azim said so yesterday"
-   },
-   {
-    "id": "1228-horses-14",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T09:22",
-    "t": "I know, I know. Im checking every bale now 🧐"
-   },
-   {
-    "id": "1228-horses-15",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T12:10",
-    "t": "Lunch and then I have a lecture on equine anatomy. The teacher says the hoof is the most important part, and then he looks at me for some reason 😂"
-   },
-   {
-    "id": "1228-horses-16",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T12:14",
-    "t": "Because you wanted to ride one for the kyz kuu, not study it 😄"
-   },
-   {
-    "id": "1228-horses-17",
-    "u": "Kerim_ulak",
-    "at": "2026-12-28T13:40",
-    "t": "Ulak tartysh: Highland table after round 13 is not out yet, right? I want to know who is 3rd"
-   },
-   {
-    "id": "1228-horses-18",
-    "u": "Askat_trainer",
-    "at": "2026-12-28T13:43",
-    "t": "Round 13 was Sat 5 Dec. The sheet says Tanıp 23 pts, Karatau and Akjele 22. Read the date line Kerim"
-   },
-   {
-    "id": "1228-horses-19",
-    "u": "Kerim_ulak",
-    "at": "2026-12-28T13:45",
-    "t": "Ok I know, I know 🤦 I always read the table first"
-   },
-   {
-    "id": "1228-horses-20",
-    "u": "Dilbar_TLS",
-    "at": "2026-12-28T14:20",
-    "t": "Irad Cup final was 7 Nov, Neftchi 2–0 Attelkom. Still counting it as the big match of the year"
-   },
-   {
-    "id": "1228-horses-21",
-    "u": "Rysbek A.",
-    "at": "2026-12-28T14:24",
-    "t": "Football people please stop, we are talking horses 🐎"
-   },
-   {
-    "id": "1228-horses-22",
-    "u": "Kerim_ulak",
-    "at": "2026-12-28T14:26",
-    "t": "Neftchi won the league anyway, 63 points. Tulpar second on 62, one point gap"
-   },
-   {
-    "id": "1228-horses-23",
-    "u": "Rysbek A.",
-    "at": "2026-12-28T14:28",
-    "t": "Ok football people you can stay 😂"
-   },
-   {
-    "id": "1228-horses-24",
-    "u": "Azim (vet)",
-    "at": "2026-12-28T16:00",
-    "t": "Reminder: deworm before the frost goes deeper. Lots of colic cases this week from wet hay, so check bales for mould first"
-   },
-   {
-    "id": "1228-horses-25",
-    "u": "Gulsara_Akyel",
-    "at": "2026-12-28T16:03",
-    "t": "Rahmat doctor, I did the colt yesterday 🙏"
-   },
-   {
-    "id": "1228-horses-26",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T16:20",
-    "t": "Pass is closed for winter. Kara-Buura pass, Karakoyun too. Anyone from Akyel going to the Chu road this week, be careful"
-   },
-   {
-    "id": "1228-horses-27",
-    "u": "Gulsara_Akyel",
-    "at": "2026-12-28T16:25",
-    "t": "We are staying home. Our road is the valley one, no pass needed"
-   },
-   {
-    "id": "1228-horses-28",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T17:10",
-    "t": "Saturday rehearsal, still on? Im bringing my cousin's old whip, the new one is too loud for the horses"
-   },
-   {
-    "id": "1228-horses-29",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T17:12",
-    "t": "Still on. Stands will be cold, bring the big kalpak"
-   },
-   {
-    "id": "1228-horses-30",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T17:14",
-    "t": "[sticker: kalpak]"
-   },
-   {
-    "id": "1228-horses-31",
-    "u": "Dilbar_TLS",
-    "at": "2026-12-28T18:05",
-    "t": "Anyone know the Tulparcoin number? Someone at school says it is up"
-   },
-   {
-    "id": "1228-horses-32",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T18:08",
-    "t": "Its down today, 3.38 cents at noon, minus 3.7%. Not real money anyway, dont go buying horses with it 😄"
-   },
-   {
-    "id": "1228-horses-33",
-    "u": "Kerim_ulak",
-    "at": "2026-12-28T18:11",
-    "t": "Changers at Bazar-i Kalan this morning 11.45 buy, 11.90 sell for dollars. Official is 8.40. Why is there a gap every year"
-   },
-   {
-    "id": "1228-horses-34",
-    "u": "Askat_trainer",
-    "at": "2026-12-28T18:14",
-    "t": "Dont ask me, I just sell horses. Ask the bank"
-   },
-   {
-    "id": "1228-horses-35",
-    "u": "Rysbek A.",
-    "at": "2026-12-28T19:00",
-    "t": "Evening all. Nurzhan air is still bad, 151. Im staying in and so is my Chongtor"
-   },
-   {
-    "id": "1228-horses-36",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T19:05",
-    "t": "Did anyone see the Chu Gate story? Trucks waiting for the lane timetable, Customs says 6 hours average. Truckers are not happy"
-   },
-   {
-    "id": "1228-horses-37",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T19:08",
-    "t": "6 hours at the gate and then the horse feed is late. Good that my hay is on the Chu side 😄"
-   },
-   {
-    "id": "1228-horses-38",
-    "u": "Azim (vet)",
-    "at": "2026-12-28T19:30",
-    "t": "Talas AQI 83 right now, ok for most. Still wet the hay before feeding, and keep the colt warm"
-   },
-   {
-    "id": "1228-horses-39",
-    "u": "Gulsara_Akyel",
-    "at": "2026-12-28T19:34",
-    "t": "Colt is already in the blanket, Azim. Will check him before bed again"
-   },
-   {
-    "id": "1228-horses-40",
-    "u": "Kerim_ulak",
-    "at": "2026-12-28T20:10",
-    "t": "Ulak tartysh: Highland Round 13 was Akjele 11–7 Chubar, that is the one I keep talking about 😂"
-   },
-   {
-    "id": "1228-horses-41",
-    "u": "Dilbar_TLS",
-    "at": "2026-12-28T20:12",
-    "t": "Old result! Kerim you are going to make me check the sheet 😅"
-   },
-   {
-    "id": "1228-horses-42",
-    "u": "Askat_trainer",
-    "at": "2026-12-28T20:15",
-    "t": "Both sides had a good week. Sleep well, next round is the 5th of December, no one panic"
-   },
-   {
-    "id": "1228-horses-43",
-    "u": "Rysbek A.",
-    "at": "2026-12-28T20:40",
-    "t": "Power is normal in Talas and Nurzhan, no cuts for the evening peak. Heater running, finally"
-   },
-   {
-    "id": "1228-horses-44",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T20:43",
-    "t": "Heater is my wife's favourite thing today 😂"
-   },
-   {
-    "id": "1228-horses-45",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T21:15",
-    "t": "Anyone going to the Toktogul side for the rehearsal weekend? Inversion there, they say it's -13 at night"
-   },
-   {
-    "id": "1228-horses-46",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T21:18",
-    "t": "No, I stay at Talas. Toktogul is too cold for me, my knees are old"
-   },
-   {
-    "id": "1228-horses-47",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T21:20",
-    "t": "[sticker: haha]"
-   },
-   {
-    "id": "1228-horses-48",
-    "u": "Gulsara_Akyel",
-    "at": "2026-12-28T21:45",
-    "t": "Who has a good coal man in Talas? Heating bill is high this month"
-   },
-   {
-    "id": "1228-horses-49",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T21:48",
-    "t": "Ask at the bazar, the man with the blue truck. Not cheap but he doesn't cheat the weight"
-   },
-   {
-    "id": "1228-horses-50",
-    "u": "Azim (vet)",
-    "at": "2026-12-28T22:10",
-    "t": "Night all. Blankets, wet hay, and check the colt 🐎"
-   },
-   {
-    "id": "1228-horses-51",
-    "u": "Gulsara_Akyel",
-    "at": "2026-12-28T22:12",
-    "t": "Night doctor 🙏"
-   },
-   {
-    "id": "1228-horses-52",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T22:15",
-    "t": "Night horse people. Saturday rehearsal, two coats and the big kalpak, I promise 😤"
-   },
-   {
-    "id": "1228-horses-53",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T22:20",
-    "t": "Night all 🐎"
-   },
-   {
-    "id": "1228-horses-54",
-    "u": "Temir_Chongtor",
-    "at": "2026-12-28T22:30",
-    "t": "[sticker: horse_love]"
-   },
-   {
-    "id": "1228-horses-55",
-    "u": "Kerim_ulak",
-    "at": "2026-12-28T23:20",
-    "t": "Ulak tartysh: Karakoyun 4–2 Aksay Plateau from round 13 too, last Saturday's sheet. Good night all"
-   },
    {
     "id": "1229-horses-0",
     "u": "Marat 🐎",
@@ -4740,411 +4809,351 @@
     "u": "Temir_Chongtor",
     "at": "2026-12-30T21:20",
     "s": "horse_love"
-   }
-  ],
-  "football": [
-   {
-    "id": "1228-football-0",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T07:42",
-    "t": "Morning. Frost on the potatoes in the field, -13 at the house. Chains on the car again 🥶"
    },
    {
-    "id": "1228-football-1",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T07:50",
-    "t": "Talas mainly clear today, -4 high. Good for the bus at least"
+    "id": "1231-horses-0",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T00:14",
+    "t": "Happy new year horse people 🎆 Thursday, no racing today, only hay and frost"
    },
    {
-    "id": "1228-football-2",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T07:55",
-    "t": "Bus to Nurzhan is 32 som now? Last month it was 30 no?"
+    "id": "1231-horses-1",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T00:20",
+    "t": "Rahmat, same to you. Keep the blankets on tonight, -12 in Talas"
    },
    {
-    "id": "1228-football-3",
-    "u": "azat_student",
-    "at": "2026-12-28T07:58",
-    "t": "Bus 32, marshrutka 38. Bus is cheaper but slow, marshrutka is faster and warm 🙃"
+    "id": "1231-horses-2",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T07:42",
+    "t": "Morning. Trucks are running again on the Trans-Talas road but the tyre shop is cold as a stone"
    },
    {
-    "id": "1228-football-4",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T08:10",
-    "t": "Morning. Air in Nurzhan 151 this morning. Unhealthy. Stay in and don't open the window 😷"
+    "id": "1231-horses-3",
+    "u": "Rysbek A.",
+    "at": "2026-12-31T07:48",
+    "t": "Marat you have a heater in the shop, don't lie to us 😄"
    },
    {
-    "id": "1228-football-5",
-    "u": "Vika_Neftchi",
-    "at": "2026-12-28T08:12",
-    "t": "Доброе утро. Опять туман с дымом, в универе уже кашляют все"
+    "id": "1231-horses-4",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T07:51",
+    "t": "Heater for the customers, not for me. Who needs winter tyres? Chains too"
    },
    {
-    "id": "1228-football-6",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T08:20",
-    "s": "salam"
+    "id": "1231-horses-5",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T08:05",
+    "t": "Water is off on Vokzal St since the night, my cousin has no tap. Buses 4 and 10 are diverted too 😩"
    },
    {
-    "id": "1228-football-7",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T08:45",
-    "t": "Who saw the table? We're 2 points behind Neftchi 62 vs 63. Hard to believe it's over"
+    "id": "1231-horses-6",
+    "u": "Askat_trainer",
+    "at": "2026-12-31T08:09",
+    "t": "Frost burst the main. They say about 09:00 it comes back. Bring buckets to the stables anyway"
    },
    {
-    "id": "1228-football-8",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T08:47",
-    "t": "Champions. Say it properly 🖤🧡 2026 champions, Neftchi Nurzhan"
+    "id": "1231-horses-7",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T08:11",
+    "t": "Rahmat Askat. I will tell her to fill the big pot"
    },
    {
-    "id": "1228-football-9",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T08:49",
-    "t": "Congrats, honestly. You earned the last 2 points 🤝"
+    "id": "1231-horses-8",
+    "u": "Gulsara_Akyel",
+    "at": "2026-12-31T08:30",
+    "t": "Colt is up and eating well, doctor Azim. Shoulders still fluffy 🐴"
    },
    {
-    "id": "1228-football-10",
-    "u": "Ermek_Jolbors",
-    "at": "2026-12-28T08:50",
-    "t": "Jolbors fans, we still got Attelkom in the cup final? no wait, that was 2–0 to Neftchi 😅"
+    "id": "1231-horses-9",
+    "u": "Azim (vet)",
+    "at": "2026-12-31T08:33",
+    "t": "Good. Check his water twice a day, the trough can freeze fast at -12"
    },
    {
-    "id": "1228-football-11",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T08:52",
-    "t": "Ermek the cup final was 7 Nov, 2–0 Neftchi. Read the news bro"
+    "id": "1231-horses-10",
+    "u": "Gulsara_Akyel",
+    "at": "2026-12-31T08:35",
+    "t": "Checked already 🙏 Ice on it this morning, I broke it with a bucket"
    },
    {
-    "id": "1228-football-12",
-    "u": "Pablo_Semiz",
-    "at": "2026-12-28T09:10",
-    "t": "Mum says the walnuts at Toktogul bazar are 23 som a kilo. Still cheap but she says January will be different"
-   },
-   {
-    "id": "1228-football-13",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T09:12",
-    "t": "Walnuts go up when the snow shuts the roads. Same every year 🥜"
-   },
-   {
-    "id": "1228-football-14",
-    "u": "azat_student",
-    "at": "2026-12-28T09:30",
-    "t": "Women's League ended: Tulpar 23, Universitet 22. Nazgul you were right, nobody posted it"
-   },
-   {
-    "id": "1228-football-15",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T09:33",
-    "t": "Finally 😤 Tulpar women are the real champions this season"
-   },
-   {
-    "id": "1228-football-16",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T09:35",
-    "t": "Girls 2–2 Akademiya in the last round, but they still won it 👏"
-   },
-   {
-    "id": "1228-football-17",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T12:40",
-    "s": "gol"
-   },
-   {
-    "id": "1228-football-18",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T12:41",
-    "t": "Still thinking about the 1–0 in Temirjolchu. Best day of the season 😂"
-   },
-   {
-    "id": "1228-football-19",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T12:45",
-    "t": "Night shift done. Going to sleep, bye 😴"
-   },
-   {
-    "id": "1228-football-20",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T13:10",
-    "t": "Hay in the valleys still 28 som a bale. My hay man says it may go up in January"
-   },
-   {
-    "id": "1228-football-21",
-    "u": "Ermek_Jolbors",
-    "at": "2026-12-28T13:12",
-    "t": "Buy now then, Bakyt. Horse can't wait for January 🐴"
-   },
-   {
-    "id": "1228-football-22",
-    "u": "Ermek_Jolbors",
-    "at": "2026-12-28T13:14",
+    "id": "1231-horses-11",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T08:40",
     "s": "horse_love"
    },
    {
-    "id": "1228-football-23",
-    "u": "Vika_Neftchi",
-    "at": "2026-12-28T13:30",
-    "t": "Кто на Фергану завтра? Говорят цепи обязательны, в Кара-Буре уже снег"
+    "id": "1231-horses-12",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T09:15",
+    "t": "Ulak tartysh fixtures are not on for today. Anyone heard about the Kara-Bulak lads and their ISEZ round?"
    },
    {
-    "id": "1228-football-24",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T13:33",
-    "t": "Ferghana gateway open, chains or winter tyres required. Don't be a hero 😂"
+    "id": "1231-horses-13",
+    "u": "Dilbar_TLS",
+    "at": "2026-12-31T09:19",
+    "t": "Round 13 is on the 5th of December. Kara-Bulak still on 12 points, Chu top with 26 🏇"
    },
    {
-    "id": "1228-football-25",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T13:35",
-    "t": "Сын опять просит ехать на Кара-Буру. Нет, сынок, в январе"
+    "id": "1231-horses-14",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T09:22",
+    "t": "Chu on 26 and Talas on 25, two points, the derby is going to be ugly"
    },
    {
-    "id": "1228-football-26",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T14:00",
-    "t": "[poll: Season 2027 – who finishes higher, Tulpar or Neftchi?] Tulpar / Neftchi / Same 🤷"
+    "id": "1231-horses-15",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T09:25",
+    "t": "Talas will get it, we have better riders. Chu have only old men 😂"
    },
    {
-    "id": "1228-football-27",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T14:02",
-    "t": "Neftchi. Obviously 😎"
+    "id": "1231-horses-16",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T09:27",
+    "t": "Old men win races in winter. Ask any Chongtor"
    },
    {
-    "id": "1228-football-28",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T14:03",
-    "t": "Voted Tulpar. Season ticket for next year already in my pocket 🤍❤️"
+    "id": "1231-horses-17",
+    "u": "Rysbek A.",
+    "at": "2026-12-31T10:03",
+    "t": "Air in Nurzhan 155 this morning, unhealthy. Don't take the kids out on the road"
    },
    {
-    "id": "1228-football-29",
-    "u": "Ermek_Jolbors",
-    "at": "2026-12-28T14:05",
-    "t": "Same 🤷 I'm a coward again"
+    "id": "1231-horses-18",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T10:06",
+    "t": "Talas 119, sensitive groups. Keep the horses shut in, I'm not riding today"
    },
    {
-    "id": "1228-football-30",
-    "u": "azat_student",
-    "at": "2026-12-28T16:20",
-    "t": "Anyone going to the Kara-Buura game in January? Saturday, Kyzyl-Adyr, no date yet"
+    "id": "1231-horses-19",
+    "u": "Azim (vet)",
+    "at": "2026-12-31T10:10",
+    "t": "Smoke gives coughing in horses too. If your horse coughs and has a runny nose, call me, don't wait"
    },
    {
-    "id": "1228-football-31",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T16:25",
-    "t": "Kara-Buura are 9th on 25 points. Not bad for a club with a raffle 😂"
+    "id": "1231-horses-20",
+    "u": "Gulsara_Akyel",
+    "at": "2026-12-31T10:12",
+    "t": "Thank you doctor. Our colt sneezed once, I almost died 😅"
    },
    {
-    "id": "1228-football-32",
-    "u": "Pablo_Semiz",
-    "at": "2026-12-28T16:27",
-    "t": "Deportivo Semiz still not on any table 😤"
+    "id": "1231-horses-21",
+    "u": "Azim (vet)",
+    "at": "2026-12-31T10:14",
+    "t": "One sneeze is nothing. Two and I come"
    },
    {
-    "id": "1228-football-33",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T16:28",
-    "t": "Pablo we know 🙄"
+    "id": "1231-horses-22",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T11:30",
+    "t": "Anyone at the Hippodrome stables on Saturday? I want to see the rehearsal for kyz kuu"
    },
    {
-    "id": "1228-football-34",
-    "u": "Vika_Neftchi",
-    "at": "2026-12-28T17:05",
-    "t": "Скоро мороз, а у нас в универе опять без отопления в аудитории 3"
+    "id": "1231-horses-23",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T11:34",
+    "t": "Yes, 10:00 at gate 2. The big kalpak is mine now, Askat says so 😤"
    },
    {
-    "id": "1228-football-35",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T17:08",
-    "t": "Heating is on in the city, but the dorms always last. Write to the dean 😂"
+    "id": "1231-horses-24",
+    "u": "Askat_trainer",
+    "at": "2026-12-31T11:36",
+    "t": "I said bring it back after. Three kalpaks, one lost already"
    },
    {
-    "id": "1228-football-36",
-    "u": "Vika_Neftchi",
-    "at": "2026-12-28T17:10",
-    "t": "Писала. Ответили что через неделю"
+    "id": "1231-horses-25",
+    "u": "Dilbar_TLS",
+    "at": "2026-12-31T12:20",
+    "t": "Hay in the valleys still 28 a bale. Chu side people are complaining, not enough for the whole winter"
    },
    {
-    "id": "1228-football-37",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T17:40",
-    "t": "Air in Nurzhan 151, still. Got my mask on for the walk to the shift 😷"
+    "id": "1231-horses-26",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T12:24",
+    "t": "28 a bale, I paid 26 for lucerne last month. Prices going up with the frost"
    },
    {
-    "id": "1228-football-38",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T17:42",
+    "id": "1231-horses-27",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T12:27",
+    "t": "Buy now, not in February. Ask for the Kara-Bulak station, they still have some"
+   },
+   {
+    "id": "1231-horses-28",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T13:10",
+    "t": "Women's league is closed, we know that. Who wants to watch the men's play-off final?"
+   },
+   {
+    "id": "1231-horses-29",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T13:12",
+    "t": "Chu vs Boztorgoy on the 19th. I still say Chu will surprise them"
+   },
+   {
+    "id": "1231-horses-30",
+    "u": "Dilbar_TLS",
+    "at": "2026-12-31T13:14",
+    "t": "Chu 2-8 Boztorgoy 😅 you said Dilbar not allowed"
+   },
+   {
+    "id": "1231-horses-31",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T13:16",
+    "t": "That was the last time!! Don't you dare"
+   },
+   {
+    "id": "1231-horses-32",
+    "u": "Gulsara_Akyel",
+    "at": "2026-12-31T13:30",
     "s": "kosh"
    },
    {
-    "id": "1228-football-39",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T18:00",
-    "t": "Irad Cup final was 2–0 Neftchi. Gutted but that's football"
+    "id": "1231-horses-33",
+    "u": "Askat_trainer",
+    "at": "2026-12-31T17:40",
+    "t": "Fuel for the Hippodrome generator is AI-92 at 5.40 here but the truck driver wants cash only. Careful"
    },
    {
-    "id": "1228-football-40",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T18:02",
-    "t": "Gutted is a good word 😎"
+    "id": "1231-horses-34",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T17:44",
+    "t": "Diesel 6.10 at the pump, steady through the frost. Village diesel is 40-60% more, don't buy from the barrel"
    },
    {
-    "id": "1228-football-41",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T18:20",
-    "t": "Nobody tells me when the derby is? 31 Oct we lost 1–2 at NurGaz, I was there with my nephew 😭"
+    "id": "1231-horses-35",
+    "u": "Rysbek A.",
+    "at": "2026-12-31T17:46",
+    "t": "Economy checks found nothing wrong at the pumps. Good, but village prices still hurt"
    },
    {
-    "id": "1228-football-42",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T18:22",
-    "t": "Bakyt the derby was 31 Oct, Neftchi 2–1, you know this already 🙄"
+    "id": "1231-horses-36",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T18:20",
+    "t": "Highland play-off: Chu 6-5 Karakoyun in the semi, golden goal. Boztorgoy 5-4 over Talas"
    },
    {
-    "id": "1228-football-43",
-    "u": "Ermek_Jolbors",
-    "at": "2026-12-28T18:30",
-    "t": "Derby in the spring. Andrei said it 😂"
+    "id": "1231-horses-37",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T18:23",
+    "t": "Karakoyun lost a golden goal, that is life. Boztorgoy will win the final, watch"
    },
    {
-    "id": "1228-football-44",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T18:32",
-    "t": "Spring, yes 🖤🧡"
+    "id": "1231-horses-38",
+    "u": "Gulsara_Akyel",
+    "at": "2026-12-31T19:05",
+    "t": "The coal man came again with the blue truck. Radiators hot, bill still high 😩"
    },
    {
-    "id": "1228-football-45",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T19:05",
-    "t": "Kara-Ak derby in the spring, I'm already booking the bus 🚌"
+    "id": "1231-horses-39",
+    "u": "Azim (vet)",
+    "at": "2026-12-31T19:08",
+    "t": "Keep the blanket on the colt tonight, Talas minus 12 by midnight"
    },
    {
-    "id": "1228-football-46",
-    "u": "Vika_Neftchi",
-    "at": "2026-12-28T19:07",
-    "t": "Автобус от вокзала Талас до Нуржана 38 сом, маршрутка. Не опаздывайте"
+    "id": "1231-horses-40",
+    "u": "Gulsara_Akyel",
+    "at": "2026-12-31T19:11",
+    "t": "Blanket on, he's annoyed 😂"
    },
    {
-    "id": "1228-football-47",
-    "u": "azat_student",
-    "at": "2026-12-28T19:10",
-    "t": "Marshrutka Talas–Nurzhan 38, bus 32. Tickets for the derby must go through club, remember"
+    "id": "1231-horses-41",
+    "u": "Rysbek A.",
+    "at": "2026-12-31T19:30",
+    "t": "Bus from Talas to Nurzhan 32 som, marshrutka 38. Nobody is taking the bus in this frost 🥶"
    },
    {
-    "id": "1228-football-48",
-    "u": "Pablo_Semiz",
-    "at": "2026-12-28T19:15",
-    "t": "New chat rule from the club? tickets only with ID now"
+    "id": "1231-horses-42",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T19:34",
+    "t": "Taxi from the station is 15 som on the meter, but ask for 25 in the frost and you get what you pay"
    },
    {
-    "id": "1228-football-49",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T19:18",
-    "t": "Yes, ID for away tickets, same as before"
+    "id": "1231-horses-43",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T20:00",
+    "t": "[poll: Last night of the year. Best ulak result of 2026 so far?]"
    },
    {
-    "id": "1228-football-50",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T19:40",
-    "t": "Ребята, кто видел игру Чу с Карако на Нуртаве? Ой, нет, это хоккей ещё не..."
+    "id": "1231-horses-44",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T20:03",
+    "t": "Tulpar 7-4 Sary-Bulak 😍 no, that was the football... ulak one was the Talas kids"
    },
    {
-    "id": "1228-football-51",
-    "u": "Ermek_Jolbors",
-    "at": "2026-12-28T19:42",
-    "t": "That's bandy, Sasha, not football 😂"
+    "id": "1231-horses-45",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T20:06",
+    "t": "Talas beat Sary-Bulak in ulak round 5, it was 7-4 at the Hippodrome. Stands were full"
    },
    {
-    "id": "1228-football-52",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T19:44",
-    "t": "Ulak fans are in another room, go there 😄"
+    "id": "1231-horses-46",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T20:10",
+    "t": "I was there, cold but great. Ulak is still the best sport in Irad"
    },
    {
-    "id": "1228-football-53",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T20:10",
-    "t": "Kara-Bulak ulak in ISEZ: Chu are top on 26 pts, Talas 25. Ulak is more fun than football sometimes 🐎"
+    "id": "1231-horses-47",
+    "u": "Dilbar_TLS",
+    "at": "2026-12-31T20:15",
+    "t": "Football is the best, sorry. Neftchi still champions 🏆"
    },
    {
-    "id": "1228-football-54",
-    "u": "azat_student",
-    "at": "2026-12-28T20:12",
-    "t": "Talas second in ISEZ with 10 games played. We'll see in round 13"
+    "id": "1231-horses-48",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T20:18",
+    "t": "Ulak is the sport, Dilbar. Football is for the city"
    },
    {
-    "id": "1228-football-55",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T20:20",
+    "id": "1231-horses-49",
+    "u": "Askat_trainer",
+    "at": "2026-12-31T20:21",
     "s": "tlpr_up"
    },
    {
-    "id": "1228-football-56",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T20:40",
-    "t": "Night shift tomorrow. Derby in the spring 😂🖤🧡"
+    "id": "1231-horses-50",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T21:02",
+    "t": "Last night of the year, all the horse people at the Hippodrome gate 2 tomorrow? 🎆"
    },
    {
-    "id": "1228-football-57",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T20:42",
-    "t": "Spring, yes. 6 points 😂"
+    "id": "1231-horses-51",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T21:06",
+    "t": "I'll be there with the grey. Blankets on, both of us"
    },
    {
-    "id": "1228-football-58",
-    "u": "Pablo_Semiz",
-    "at": "2026-12-28T21:05",
-    "t": "Mum says the hay bales are 28 som in the valley now. Bakyt you were right"
+    "id": "1231-horses-52",
+    "u": "Temir_Chongtor",
+    "at": "2026-12-31T21:10",
+    "t": "Night horse people. Keep the troughs open and the colt warm"
    },
    {
-    "id": "1228-football-59",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T21:07",
-    "t": "Always right 😎 buy early"
+    "id": "1231-horses-53",
+    "u": "Gulsara_Akyel",
+    "at": "2026-12-31T21:12",
+    "t": "Night all 🙏 happy new year to every horse"
    },
    {
-    "id": "1228-football-60",
-    "u": "Vika_Neftchi",
-    "at": "2026-12-28T21:30",
-    "t": "Завтра контрольная по статистике, всем спокойной ночи"
+    "id": "1231-horses-54",
+    "u": "Azim (vet)",
+    "at": "2026-12-31T21:14",
+    "s": "horse_love"
    },
    {
-    "id": "1228-football-61",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T21:32",
-    "t": "Спокойной ночи. Гол завтра во дворе, сын ждёт"
+    "id": "1231-horses-55",
+    "u": "Kerim_ulak",
+    "at": "2026-12-31T23:40",
+    "t": "Almost midnight. Kyz kuu on Saturday, kalpak fights on the 3rd 😂"
    },
    {
-    "id": "1228-football-62",
-    "u": "Nazgul T.",
-    "at": "2026-12-28T21:40",
-    "t": "Night all. Chains on, flask full 🙏"
-   },
-   {
-    "id": "1228-football-63",
-    "u": "azat_student",
-    "at": "2026-12-28T22:10",
-    "t": "Fergana gateway open, chains required, Timur says don't be a hero. Noted 😂"
-   },
-   {
-    "id": "1228-football-64",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T22:12",
-    "t": "Good boy azat 👍"
-   },
-   {
-    "id": "1228-football-65",
-    "u": "Ermek_Jolbors",
-    "at": "2026-12-28T23:20",
-    "t": "Night. Jolbors forever 🐆"
-   },
-   {
-    "id": "1228-football-66",
-    "u": "Sasha_Lokomotiv",
-    "at": "2026-12-28T23:30",
-    "s": "gol"
-   },
+    "id": "1231-horses-56",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T23:52",
+    "t": "Happy new year 🎆 Night 🐎"
+   }
+  ],
+  "football": [
    {
     "id": "1229-football-0",
     "u": "nurzhan_neft",
@@ -5726,285 +5735,282 @@
     "u": "Timur_Talas",
     "at": "2026-12-30T23:15",
     "t": "Night. Chains on, flask full 👍"
+   },
+   {
+    "id": "1231-football-0",
+    "u": "Ermek_Jolbors",
+    "at": "2026-12-31T00:20",
+    "t": "Still awake. Fireworks from Talas Hill somebody started at midnight, not the club 😂"
+   },
+   {
+    "id": "1231-football-1",
+    "u": "Pablo_Semiz",
+    "at": "2026-12-31T00:24",
+    "t": "Semiz fireworks are the loudest, we don't need the Hill 😤"
+   },
+   {
+    "id": "1231-football-2",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T07:40",
+    "t": "Morning. -12 in the yard. Potatoes fine in the cellar, I checked at 6 🥔"
+   },
+   {
+    "id": "1231-football-3",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T07:44",
+    "t": "Frost on the windscreen, scraping for 10 min. Chains on the car already 👍"
+   },
+   {
+    "id": "1231-football-4",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T07:50",
+    "t": "Night shift done. Nurzhan 155 on the air app this morning, my lungs say the same",
+    "r": {
+     "sad": 2
+    }
+   },
+   {
+    "id": "1231-football-5",
+    "u": "Vika_Neftchi",
+    "at": "2026-12-31T07:52",
+    "t": "Андрей, закрой окно и не спорь 😤"
+   },
+   {
+    "id": "1231-football-6",
+    "u": "azat_student",
+    "at": "2026-12-31T08:05",
+    "t": "Talas Suu burst a main on Vokzal St in the night. Water off until about 09:00, buses 4 and 10 diverted"
+   },
+   {
+    "id": "1231-football-7",
+    "u": "Nazgul T.",
+    "at": "2026-12-31T08:07",
+    "t": "Station District again 🙄 my aunt has no water till 9, she's filling buckets"
+   },
+   {
+    "id": "1231-football-8",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T08:09",
+    "t": "Bus 10 is my way to work. Walking then, it's -12 anyway 😂"
+   },
+   {
+    "id": "1231-football-9",
+    "u": "Ermek_Jolbors",
+    "at": "2026-12-31T08:30",
+    "t": "Taxi from Talas to Nurzhan from 15 som, we said it yesterday. Still true this morning"
+   },
+   {
+    "id": "1231-football-10",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T08:31",
+    "t": "Frost nights still cost more, but no one is taking 30 som from me today"
+   },
+   {
+    "id": "1231-football-11",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T08:40",
+    "t": "Apples in Chu 4.05 at the fair this week, I'm bringing 2 sacks to Talas for the New Year table"
+   },
+   {
+    "id": "1231-football-12",
+    "u": "Nazgul T.",
+    "at": "2026-12-31T08:42",
+    "t": "Bring the good ones, not the ones with spots 😂"
+   },
+   {
+    "id": "1231-football-13",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T09:10",
+    "t": "Morning Talas. Derby is 31 Oct, we did that. Neftchi champions already, you can say it",
+    "r": {
+     "laugh": 3
+    }
+   },
+   {
+    "id": "1231-football-14",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T09:12",
+    "t": "Champions with 1 point gap. Hah. Second place is still ours 🤍❤️"
+   },
+   {
+    "id": "1231-football-15",
+    "u": "Sasha_Lokomotiv",
+    "at": "2026-12-31T09:14",
+    "t": "Temirjolchu 2–0 Naryn on the last day. Both the same thing for us: Nurzhan is champion",
+    "r": {
+     "sad": 1
+    }
+   },
+   {
+    "id": "1231-football-16",
+    "u": "Vika_Neftchi",
+    "at": "2026-12-31T09:16",
+    "t": "Сашa, Нуржан чемпион, не нужно это каждый раз 😂"
+   },
+   {
+    "id": "1231-football-17",
+    "u": "Pablo_Semiz",
+    "at": "2026-12-31T11:05",
+    "t": "Kara-Buura 2–0 down to Attelkom on the last day, not what Bakyt wanted"
+   },
+   {
+    "id": "1231-football-18",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T11:07",
+    "t": "Attelkom 2–0, yes. Azamat told me pitch was frozen at the time anyway 😅"
+   },
+   {
+    "id": "1231-football-19",
+    "u": "azat_student",
+    "at": "2026-12-31T11:20",
+    "t": "Anyone know if the women's league final table is out? Tulpar women finished top"
+   },
+   {
+    "id": "1231-football-20",
+    "u": "Nazgul T.",
+    "at": "2026-12-31T11:23",
+    "t": "Yes. Tulpar 23, Universitet 22, Attelkom 16. Our girls 2–2 with Akademiya last round, they still won it 💪"
+   },
+   {
+    "id": "1231-football-21",
+    "u": "azat_student",
+    "at": "2026-12-31T11:25",
+    "t": "Well done. Nobody posts the women's league, I know 🙄"
+   },
+   {
+    "id": "1231-football-22",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T12:30",
+    "t": "Lunch and a cup of chai. Chains off in the afternoon, the road is dry on Gagarin"
+   },
+   {
+    "id": "1231-football-23",
+    "u": "Pablo_Semiz",
+    "at": "2026-12-31T12:33",
+    "t": "[sticker: chai]"
+   },
+   {
+    "id": "1231-football-24",
+    "u": "Ermek_Jolbors",
+    "at": "2026-12-31T13:10",
+    "t": "Who's going to the spring derby? Tickets go on sale in January, Nazgul said"
+   },
+   {
+    "id": "1231-football-25",
+    "u": "Nazgul T.",
+    "at": "2026-12-31T13:14",
+    "t": "Still January. Don't ask me again 😂"
+   },
+   {
+    "id": "1231-football-26",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T13:16",
+    "t": "Ask again on the 2nd then 😄"
+   },
+   {
+    "id": "1231-football-27",
+    "u": "Vika_Neftchi",
+    "at": "2026-12-31T16:40",
+    "t": "Ребята, сегодня в Нуржане 155, дома открыт только балкон нет 😅"
+   },
+   {
+    "id": "1231-football-28",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T16:42",
+    "t": "Vika, Talas 119 is not better, stop with the balcony",
+    "r": {
+     "laugh": 2
+    }
+   },
+   {
+    "id": "1231-football-29",
+    "u": "Sasha_Lokomotiv",
+    "at": "2026-12-31T17:30",
+    "t": "Ulak in Kara-Bulak tomorrow? Chu lads say there are no sticks left in Talas",
+    "r": {
+     "horse": 1
+    }
+   },
+   {
+    "id": "1231-football-30",
+    "u": "Ermek_Jolbors",
+    "at": "2026-12-31T17:35",
+    "t": "Kara-Bulak is in ISEZ, we're 2nd on 25. Who's next for us, Chu 26 🐆"
+   },
+   {
+    "id": "1231-football-31",
+    "u": "Pablo_Semiz",
+    "at": "2026-12-31T17:38",
+    "t": "Semiz 2 pts, ha. We'll try after new year 😤"
+   },
+   {
+    "id": "1231-football-32",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T18:10",
+    "t": "Toktogul 69% full and dropping, water for the pumps is fine, I hope. Not a dam man but still"
+   },
+   {
+    "id": "1231-football-33",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T18:12",
+    "t": "Night shift again tomorrow. Pumps and cold 🥶"
+   },
+   {
+    "id": "1231-football-34",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T18:15",
+    "t": "Hope it's warm at the refinery, Andrei. Diesel 6.10 still, didn't move with the frost"
+   },
+   {
+    "id": "1231-football-35",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T18:18",
+    "t": "Diesel is fine, your Talasbank teller is the one who moved your loan 😂"
+   },
+   {
+    "id": "1231-football-36",
+    "u": "Nazgul T.",
+    "at": "2026-12-31T19:05",
+    "t": "Happy New Year eve everyone. Ogonyok on the square 8 pm, bring a warm hat 🎆"
+   },
+   {
+    "id": "1231-football-37",
+    "u": "Pablo_Semiz",
+    "at": "2026-12-31T19:08",
+    "t": "Lupe is making plov, 28 som a plate in the bazar but ours is better 😂"
+   },
+   {
+    "id": "1231-football-38",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T19:10",
+    "t": "Happy New Year all. Chains on, flask full, see you on the frost 🤍❤️"
+   },
+   {
+    "id": "1231-football-39",
+    "u": "Vika_Neftchi",
+    "at": "2026-12-31T19:12",
+    "t": "С Новым годом! Нуржан, держимся 🖤🧡"
+   },
+   {
+    "id": "1231-football-40",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T19:15",
+    "t": "Happy New Year Talas. Next season our derby is the derby, we'll see 😈"
+   },
+   {
+    "id": "1231-football-41",
+    "u": "Sasha_Lokomotiv",
+    "at": "2026-12-31T23:20",
+    "t": "[sticker: gol]"
+   },
+   {
+    "id": "1231-football-42",
+    "u": "Bakyt_KB",
+    "at": "2026-12-31T23:55",
+    "t": "Happy New Year 🥔🎆 Potatoes in the cellar, Neftchi on top, Talas second. Life is ok"
    }
   ],
   "diaspora": [
-   {
-    "id": "1228-diaspora-0",
-    "u": "Aijan_Chicago",
-    "at": "2026-12-28T00:40",
-    "t": "Snow again in Chicago, the car is a snowman 😴"
-   },
-   {
-    "id": "1228-diaspora-1",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T07:50",
-    "t": "Morning from Moscow ☕ Mom says Talas -4 high today, clear sky, so wear the long coat"
-   },
-   {
-    "id": "1228-diaspora-2",
-    "u": "Kostya_Novosib",
-    "at": "2026-12-28T07:55",
-    "t": "Novosib -20 this morning 🥶 the car needed 15 min to start"
-   },
-   {
-    "id": "1228-diaspora-3",
-    "u": "Seoul_Bek",
-    "at": "2026-12-28T08:05",
-    "t": "Seoul is +1 and raining, I miss the frost honestly 😂"
-   },
-   {
-    "id": "1228-diaspora-4",
-    "u": "Malika_London",
-    "at": "2026-12-28T08:10",
-    "t": "London says rain again. Walnuts still in my bag from last month 🥜"
-   },
-   {
-    "id": "1228-diaspora-5",
-    "u": "Seoul_Bek",
-    "at": "2026-12-28T08:14",
-    "t": "Walnuts are for the new year right? Bring me some 🙏"
-   },
-   {
-    "id": "1228-diaspora-6",
-    "u": "Malika_London",
-    "at": "2026-12-28T08:20",
-    "t": "Only if you send the kümöch 😂"
-   },
-   {
-    "id": "1228-diaspora-7",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T08:22",
-    "t": "Kümöch is in Talas. Dad is bringing it at New Year, I'm not allowed to forget 😄"
-   },
-   {
-    "id": "1228-diaspora-8",
-    "u": "almaty_aizhan",
-    "at": "2026-12-28T09:30",
-    "t": "Ainagul did you book the bus? Going via Almaty is still the cheapest one, don't take the plane 😂"
-   },
-   {
-    "id": "1228-diaspora-9",
-    "u": "Ainagul_Berlin",
-    "at": "2026-12-28T09:41",
-    "t": "Yes I booked the Almaty bus, 3 days before. Schedule for January still not out 😩"
-   },
-   {
-    "id": "1228-diaspora-10",
-    "u": "Nurlan_Surgut",
-    "at": "2026-12-28T09:45",
-    "t": "Check the Irad Temir Jolu site, they post the timetable early"
-   },
-   {
-    "id": "1228-diaspora-11",
-    "u": "Aijan_Chicago",
-    "at": "2026-12-28T12:05",
-    "t": "Lunch: my mom's manty on video call, she is judging my dough again 😂"
-   },
-   {
-    "id": "1228-diaspora-12",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T12:10",
-    "s": "haha"
-   },
-   {
-    "id": "1228-diaspora-13",
-    "u": "Kostya_Novosib",
-    "at": "2026-12-28T12:30",
-    "t": "Changers at Bazar-i Kalan this morning: 11.45 buy, 11.90 sell for dollars. Euro 12.15/12.75. Better than yesterday's bazar 🙂"
-   },
-   {
-    "id": "1228-diaspora-14",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T12:34",
-    "t": "Still the gap is 3.5 som from the official 8.40 😔 Who pays for that?"
-   },
-   {
-    "id": "1228-diaspora-15",
-    "u": "Nurlan_Surgut",
-    "at": "2026-12-28T12:38",
-    "t": "The changers. Everyone knows. Keep the dollars, don't change to som at the airport"
-   },
-   {
-    "id": "1228-diaspora-16",
-    "u": "Ainagul_Berlin",
-    "at": "2026-12-28T17:50",
-    "t": "Reading the Herald: Iradenergo says the 23 Dec evening peak was 1,380 MW and no cuts in the three cities. Good news for mom 🙏"
-   },
-   {
-    "id": "1228-diaspora-17",
-    "u": "Seoul_Bek",
-    "at": "2026-12-28T17:58",
-    "t": "Power in Talas is normal, my cousin says lights on all week, no complaints"
-   },
-   {
-    "id": "1228-diaspora-18",
-    "u": "Malika_London",
-    "at": "2026-12-28T18:05",
-    "t": "The Herald also says the railway wants 6.5m tonnes of freight next year, up 12%. Who is moving that much? 🚂"
-   },
-   {
-    "id": "1228-diaspora-19",
-    "u": "Kostya_Novosib",
-    "at": "2026-12-28T18:09",
-    "t": "Freight train from Talas to Almaty in 2 days if the Chu gate is open. Chu gate truckers still complain about the lane timetable"
-   },
-   {
-    "id": "1228-diaspora-20",
-    "u": "Aijan_Chicago",
-    "at": "2026-12-28T18:20",
-    "t": "Nurzhan air is bad again, the app says 151 today 😷 My cousin is making tea with a mask on"
-   },
-   {
-    "id": "1228-diaspora-21",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T18:24",
-    "t": "Mom says Talas is 83 today, just moderate. Nurzhan people, close your windows 😔"
-   },
-   {
-    "id": "1228-diaspora-22",
-    "u": "Nurlan_Surgut",
-    "at": "2026-12-28T18:30",
-    "t": "Surgut has the same problem with coal smoke in the old districts, we also cook on stoves. Anyway stay inside 🙏"
-   },
-   {
-    "id": "1228-diaspora-23",
-    "u": "almaty_aizhan",
-    "at": "2026-12-28T19:05",
-    "t": "Evening all. Toktogul reservoir at 70.1% and still dropping, 13.32 km³ of 19. Dad says the plan holds"
-   },
-   {
-    "id": "1228-diaspora-24",
-    "u": "Kostya_Novosib",
-    "at": "2026-12-28T19:10",
-    "t": "Dad says the same. 65 million m³ down in a day, that's a lot but it's winter 🙂"
-   },
-   {
-    "id": "1228-diaspora-25",
-    "u": "Seoul_Bek",
-    "at": "2026-12-28T19:14",
-    "t": "Who is watching the Irad League table? Neftchi 63, Tulpar 62, one point gap, season is over 😂"
-   },
-   {
-    "id": "1228-diaspora-26",
-    "u": "Malika_London",
-    "at": "2026-12-28T19:18",
-    "t": "Neftchi are champions, the Irad Cup too. Tulpar fans are still crying 😂"
-   },
-   {
-    "id": "1228-diaspora-27",
-    "u": "Nurlan_Surgut",
-    "at": "2026-12-28T19:22",
-    "t": "Neftchi 2-1 Tulpar on the last day, that was the game. Champions, don't argue 🖤🧡"
-   },
-   {
-    "id": "1228-diaspora-28",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T19:30",
-    "t": "The women's league: Tulpar 23 and Universitet 22 both lost points on the last day. Who won it?"
-   },
-   {
-    "id": "1228-diaspora-29",
-    "u": "Ainagul_Berlin",
-    "at": "2026-12-28T19:33",
-    "t": "Tulpar Talas won the women's league 🎉 Berlin-based Tulpar fan here 😂"
-   },
-   {
-    "id": "1228-diaspora-30",
-    "u": "Seoul_Bek",
-    "at": "2026-12-28T19:50",
-    "t": "Ulak check: Chu 26, Talas 25 in ISEZ, 10 played each. Careful, Kara-Bulak still not received"
-   },
-   {
-    "id": "1228-diaspora-31",
-    "u": "Aijan_Chicago",
-    "at": "2026-12-28T19:55",
-    "t": "Ulak is a sport I'll never understand, who runs it? 😂"
-   },
-   {
-    "id": "1228-diaspora-32",
-    "u": "Nurlan_Surgut",
-    "at": "2026-12-28T20:00",
-    "t": "Play-off semi Sat 12 Dec at the State Hippodrome: Boztorgoy 5-4 Talas and Chu 6-5 Karakoyun with golden goal 😂 Football, not ulak"
-   },
-   {
-    "id": "1228-diaspora-33",
-    "u": "almaty_aizhan",
-    "at": "2026-12-28T20:04",
-    "t": "Wait, Boztorgoy is in the football play-off? No, that's the Highland one, right? 😅"
-   },
-   {
-    "id": "1228-diaspora-34",
-    "u": "Nurlan_Surgut",
-    "at": "2026-12-28T20:06",
-    "t": "Yes highland conference, not Talas. Nobody mix them up 😄"
-   },
-   {
-    "id": "1228-diaspora-35",
-    "u": "Malika_London",
-    "at": "2026-12-28T20:20",
-    "t": "Final is 19 Dec at State Hippodrome, Talas, I'm booking my ticket for next Saturday 😂"
-   },
-   {
-    "id": "1228-diaspora-36",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T20:25",
-    "t": "Tulparcoin 3.38 cents at noon, down 3.7% on the day. My parents' free coins are not moving 😔"
-   },
-   {
-    "id": "1228-diaspora-37",
-    "u": "Kostya_Novosib",
-    "at": "2026-12-28T20:28",
-    "t": "Still the rule: no savings in coins. Dollars 🤍"
-   },
-   {
-    "id": "1228-diaspora-38",
-    "u": "Ainagul_Berlin",
-    "at": "2026-12-28T20:40",
-    "t": "Anyone flying to Talas in January? I'm checking the bus from Almaty vs Istanbul again 🙏"
-   },
-   {
-    "id": "1228-diaspora-39",
-    "u": "Aijan_Chicago",
-    "at": "2026-12-28T21:05",
-    "t": "Snow is starting again in Chicago, big flakes 🌨️ Stay warm Talas"
-   },
-   {
-    "id": "1228-diaspora-40",
-    "u": "Seoul_Bek",
-    "at": "2026-12-28T21:10",
-    "t": "Baarıñarga jakshı jol! Üygö kaytkım kelet 🥲"
-   },
-   {
-    "id": "1228-diaspora-41",
-    "u": "Malika_London",
-    "at": "2026-12-28T21:14",
-    "t": "Walnuts at Toktogul bazar 23 som a kilo, my cousin says the price is steady. Tomorrow I'm buying 🥜"
-   },
-   {
-    "id": "1228-diaspora-42",
-    "u": "Nurlan_Surgut",
-    "at": "2026-12-28T21:20",
-    "t": "Jakshı tün from Surgut 🌙 Pay it, then sleep 😂"
-   },
-   {
-    "id": "1228-diaspora-43",
-    "u": "Dinara (MSK)",
-    "at": "2026-12-28T21:22",
-    "s": "salam"
-   },
-   {
-    "id": "1228-diaspora-44",
-    "u": "Aijan_Chicago",
-    "at": "2026-12-28T23:20",
-    "t": "Jakshı tün, all 🌙"
-   },
-   {
-    "id": "1228-diaspora-45",
-    "u": "Ainagul_Berlin",
-    "at": "2026-12-28T23:50",
-    "s": "salam"
-   },
    {
     "id": "1229-diaspora-0",
     "u": "Aijan_Chicago",
@@ -6568,399 +6574,270 @@
     "u": "Aijan_Chicago",
     "at": "2026-12-30T23:20",
     "t": "Jakshı tün, all 🌙"
+   },
+   {
+    "id": "1231-diaspora-0",
+    "u": "Aijan_Chicago",
+    "at": "2026-12-31T00:14",
+    "t": "Happy new year almost 🎆 it's 2026 for you guys still, here it's 1am 31st lol. Ignore me"
+   },
+   {
+    "id": "1231-diaspora-1",
+    "u": "Kostya_Novosib",
+    "at": "2026-12-31T00:20",
+    "t": "Novosib is already dead quiet, everyone's at mom's table. Yes Aijan you're early"
+   },
+   {
+    "id": "1231-diaspora-2",
+    "u": "Seoul_Bek",
+    "at": "2026-12-31T07:52",
+    "t": "Morning from Ansan. Last day of the year and my agency still wants the Kyrgyz passport copy 🙄"
+   },
+   {
+    "id": "1231-diaspora-3",
+    "u": "Ainagul_Berlin",
+    "at": "2026-12-31T07:58",
+    "t": "Berlin -1 and foggy. Did they take the ISEZ ID or still the passport?"
+   },
+   {
+    "id": "1231-diaspora-4",
+    "u": "Seoul_Bek",
+    "at": "2026-12-31T08:03",
+    "t": "Passport. ISEZ ID they just stared at 😂"
+   },
+   {
+    "id": "1231-diaspora-5",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T08:10",
+    "t": "Mama says the water main on Vokzal St burst in the night. No water till 9, buses 4 and 10 diverted. Frost is brutal 🥶"
+   },
+   {
+    "id": "1231-diaspora-6",
+    "u": "Malika_London",
+    "at": "2026-12-31T08:15",
+    "t": "Oh no. Tell her to fill the big pot before 9 🙏"
+   },
+   {
+    "id": "1231-diaspora-7",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T08:18",
+    "t": "She already filled 3 buckets 😂 she is a professional"
+   },
+   {
+    "id": "1231-diaspora-8",
+    "u": "almaty_aizhan",
+    "at": "2026-12-31T12:05",
+    "t": "Bazar in Almaty has Toktogul walnuts, same bag as last week. Cheaper than I thought, 23 som at home"
+   },
+   {
+    "id": "1231-diaspora-9",
+    "u": "Malika_London",
+    "at": "2026-12-31T12:09",
+    "t": "That's the price at Toktogul too 🥜 Almaty still 3x"
+   },
+   {
+    "id": "1231-diaspora-10",
+    "u": "almaty_aizhan",
+    "at": "2026-12-31T12:11",
+    "t": "Yes yes I know 🙃 I'll buy two bags for my mom anyway"
+   },
+   {
+    "id": "1231-diaspora-11",
+    "u": "Kostya_Novosib",
+    "at": "2026-12-31T12:40",
+    "t": "Mom's flour is a problem. 10 bags, I'm sending 3 bags of flour worth of som through the changers, not the bank"
+   },
+   {
+    "id": "1231-diaspora-12",
+    "u": "Nurlan_Surgut",
+    "at": "2026-12-31T12:44",
+    "t": "Changers at Bazar-i Kalan today: 11.50 buy, 11.90 sell for dollars. Don't go to the bank, they give you official 8.40 😤",
+    "re": "1231-diaspora-11"
+   },
+   {
+    "id": "1231-diaspora-13",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T12:46",
+    "t": "Nurlan you are a walking exchange board 😂"
+   },
+   {
+    "id": "1231-diaspora-14",
+    "u": "Nurlan_Surgut",
+    "at": "2026-12-31T12:50",
+    "t": "Surgut -20 at lunch, my car needs a block heater. Coal is in the shed, thank god"
+   },
+   {
+    "id": "1231-diaspora-15",
+    "u": "Ainagul_Berlin",
+    "at": "2026-12-31T18:20",
+    "t": "Flight to Talas is 380 euros now from Berlin via Istanbul. Winter tyres in Berlin are one thing, Talas is another 😂"
+   },
+   {
+    "id": "1231-diaspora-16",
+    "u": "almaty_aizhan",
+    "at": "2026-12-31T18:24",
+    "t": "Ha. Bus from Almaty, 2 days, 40 hours of tea"
+   },
+   {
+    "id": "1231-diaspora-17",
+    "u": "Seoul_Bek",
+    "at": "2026-12-31T18:30",
+    "t": "[sticker: nan]"
+   },
+   {
+    "id": "1231-diaspora-18",
+    "u": "Seoul_Bek",
+    "at": "2026-12-31T18:31",
+    "t": "Mum says the Nurzhan air is 155 today, Talas 119. Close the window or open it for fresh? I say close 😷"
+   },
+   {
+    "id": "1231-diaspora-19",
+    "u": "Kostya_Novosib",
+    "at": "2026-12-31T18:36",
+    "t": "Close. Air purifier in the living room, mom sleeps with a wet towel lol",
+    "re": "1231-diaspora-14"
+   },
+   {
+    "id": "1231-diaspora-20",
+    "u": "Malika_London",
+    "at": "2026-12-31T19:02",
+    "t": "Kids, the New Year meat fair ends tonight in Talas and Nurzhan. Mum bought 2 kg of horse sausage 🐎 wait no, beef, sorry, it's beef 😂"
+   },
+   {
+    "id": "1231-diaspora-21",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T19:05",
+    "t": "Malika you almost gave us a scandal 😂 Iradis never eat horse"
+   },
+   {
+    "id": "1231-diaspora-22",
+    "u": "Malika_London",
+    "at": "2026-12-31T19:08",
+    "t": "I know I know 🙈 plov is our thing anyway"
+   },
+   {
+    "id": "1231-diaspora-23",
+    "u": "Aijan_Chicago",
+    "at": "2026-12-31T19:30",
+    "t": "Plov here is 28 som at home, Chicago plates are $18. My kids still say nothing beats mom's 🍚"
+   },
+   {
+    "id": "1231-diaspora-24",
+    "u": "Seoul_Bek",
+    "at": "2026-12-31T19:34",
+    "t": "Ansan plov was 14000 won 😭 kuksi is 9000. I'm poor"
+   },
+   {
+    "id": "1231-diaspora-25",
+    "u": "Nurlan_Surgut",
+    "at": "2026-12-31T19:40",
+    "t": "Last Irad League round is done. Neftchi champions, 63 points. Tulpar 62, one point behind 🖤🧡"
+   },
+   {
+    "id": "1231-diaspora-26",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T19:42",
+    "t": "Still fighting about the 2-1 in October. Tulpar fans are still loud 😂"
+   },
+   {
+    "id": "1231-diaspora-27",
+    "u": "Kostya_Novosib",
+    "at": "2026-12-31T19:45",
+    "t": "Neftchi cup final was 2-0 to them on 7 Nov. Okay they had a good year 🏆"
+   },
+   {
+    "id": "1231-diaspora-28",
+    "u": "Ainagul_Berlin",
+    "at": "2026-12-31T19:50",
+    "t": "Ulak question again: is Kara-Bulak still on the Directorate sheets for January?",
+    "re": "1231-diaspora-21"
+   },
+   {
+    "id": "1231-diaspora-29",
+    "u": "Seoul_Bek",
+    "at": "2026-12-31T19:55",
+    "t": "Honestly ask Jarysh, I only know ISEZ is Chu 26 and Talas 25 🤷"
+   },
+   {
+    "id": "1231-diaspora-30",
+    "u": "almaty_aizhan",
+    "at": "2026-12-31T20:10",
+    "t": "Mom says Toktogul reservoir is 69% full and dropping. Power still normal in Talas though 🙏"
+   },
+   {
+    "id": "1231-diaspora-31",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T20:14",
+    "t": "Good. Mama says lights are on, hot water yes, so no complaints 👍"
+   },
+   {
+    "id": "1231-diaspora-32",
+    "u": "Aijan_Chicago",
+    "at": "2026-12-31T20:20",
+    "t": "Tulparcoin is 3.91 cents today. My uncle is still quiet about it 😅"
+   },
+   {
+    "id": "1231-diaspora-33",
+    "u": "Kostya_Novosib",
+    "at": "2026-12-31T20:22",
+    "t": "Not legal tender, please nobody send me Tulparcoin for New Year lol"
+   },
+   {
+    "id": "1231-diaspora-34",
+    "u": "Ainagul_Berlin",
+    "at": "2026-12-31T20:30",
+    "t": "Iradi New Year in Berlin tonight: tea, plov, one cake from the Turkish shop. Happy new year everyone 🎆🎆"
+   },
+   {
+    "id": "1231-diaspora-35",
+    "u": "Malika_London",
+    "at": "2026-12-31T20:34",
+    "t": "London is still 8pm, we'll wait. Happy new year to all Irad 🥂"
+   },
+   {
+    "id": "1231-diaspora-36",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T21:00",
+    "t": "Moscow 00:00 soon. Jaŋı jıl quttuqtaymın, all 🎆🖤🧡"
+   },
+   {
+    "id": "1231-diaspora-37",
+    "u": "Nurlan_Surgut",
+    "at": "2026-12-31T21:02",
+    "t": "Surgut 00:00 in 2 hours. Jaŋı jıl quttuqtaymın! Be safe and warm 🍾"
+   },
+   {
+    "id": "1231-diaspora-38",
+    "u": "Seoul_Bek",
+    "at": "2026-12-31T21:05",
+    "t": "Jaŋı jıl quttuqtaymın! Seoul is 3am tomorrow for me 😭 going to sleep, I'll read your messages later"
+   },
+   {
+    "id": "1231-diaspora-39",
+    "u": "Kostya_Novosib",
+    "at": "2026-12-31T21:08",
+    "t": "Jaŋı jıl quttuqtaymın everyone 🎉 Happy 2027 from Novosib"
+   },
+   {
+    "id": "1231-diaspora-40",
+    "u": "Malika_London",
+    "at": "2026-12-31T23:30",
+    "t": "Londoners are on the Thames fireworks. Jakshı tün, all 🌙"
+   },
+   {
+    "id": "1231-diaspora-41",
+    "u": "Dinara (MSK)",
+    "at": "2026-12-31T23:42",
+    "t": "Jakshı tün, all 🌙 Mama says sleep under three blankets, it's -12 in Talas tonight"
+   },
+   {
+    "id": "1231-diaspora-42",
+    "u": "Aijan_Chicago",
+    "at": "2026-12-31T23:55",
+    "t": "Jaŋı jıl quttuqtaymın from Chicago, the one with the sad tulpar sticker 😭🖤"
    }
   ],
   "tulparcoin": [
-   {
-    "id": "1228-tulparcoin-0",
-    "u": "Aizada E.",
-    "at": "2026-12-28T07:40",
-    "t": "Morning all. Coin is at 3.38c per the noon quote yesterday? No wait, today's quote isn't out till noon. Someone check"
-   },
-   {
-    "id": "1228-tulparcoin-1",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T07:44",
-    "t": "Still holding my 100. Bazar was 11.45 buy this morning, so my som feel heavy today 😂"
-   },
-   {
-    "id": "1228-tulparcoin-2",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T07:46",
-    "t": "Heavy is right. Frost in Chu this morning, my hands can't open the gate"
-   },
-   {
-    "id": "1228-tulparcoin-3",
-    "u": "Elvira_K",
-    "at": "2026-12-28T07:50",
-    "t": "Kosh, men jumushka. Bring a scarf Ulan, it's -13 in Talas tonight"
-   },
-   {
-    "id": "1228-tulparcoin-4",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T08:05",
-    "t": "Coal is 2 sacks in the cellar, I bought before the price went up. Heater on, coin under the mattress still 🌙"
-   },
-   {
-    "id": "1228-tulparcoin-5",
-    "u": "Aizada E.",
-    "at": "2026-12-28T08:07",
-    "t": "Apa your mattress is the best bank in Talas 😄"
-   },
-   {
-    "id": "1228-tulparcoin-6",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T08:30",
-    "t": "Opened the branch at 8:30, queue already to the door. Everybody asking about the rate, I say ask the bazar 🙃"
-   },
-   {
-    "id": "1228-tulparcoin-7",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T08:33",
-    "s": "tlpr_down"
-   },
-   {
-    "id": "1228-tulparcoin-8",
-    "u": "Elvira_K",
-    "at": "2026-12-28T08:35",
-    "t": "Rinat don't start. Bread is 3.50 at the corner and that's real"
-   },
-   {
-    "id": "1228-tulparcoin-9",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T08:50",
-    "t": "Nurzhan air 151 today. Unhealthy. My car is grey with it, my lungs too"
-   },
-   {
-    "id": "1228-tulparcoin-10",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T08:53",
-    "t": "Chu is fine, we have the wind from the mountains. Come out here and breathe"
-   },
-   {
-    "id": "1228-tulparcoin-11",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T09:15",
-    "t": "Anyone driving to Nurzhan? Diesel 6.10 at the Talas station, I'm not paying more in Chatkal"
-   },
-   {
-    "id": "1228-tulparcoin-12",
-    "u": "Aizada E.",
-    "at": "2026-12-28T09:18",
-    "t": "Chatkal villages are 8.55 to 9.75 for diesel, Ulan that's your delivery margin gone 😂"
-   },
-   {
-    "id": "1228-tulparcoin-13",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T09:20",
-    "t": "Then I deliver to Talas only. Less money, less snow 🤷"
-   },
-   {
-    "id": "1228-tulparcoin-14",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T11:30",
-    "t": "Quote at noon, anyone? Let's see if the coin got brave overnight"
-   },
-   {
-    "id": "1228-tulparcoin-15",
-    "u": "Elvira_K",
-    "at": "2026-12-28T11:40",
-    "t": "Don't say brave. Nobody here said brave. Let's wait"
-   },
-   {
-    "id": "1228-tulparcoin-16",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T12:02",
-    "t": "Noon: 3.38 cents, down 3.7% on the day. Not legal tender btw, Bank of Irad says so again"
-   },
-   {
-    "id": "1228-tulparcoin-17",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T12:05",
-    "t": "Down 3.7 is like a bad Thursday for Tulpar Talas 😂"
-   },
-   {
-    "id": "1228-tulparcoin-18",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T12:08",
-    "t": "I have never seen 3.38 on anything. My pension is in som and I am happy with that"
-   },
-   {
-    "id": "1228-tulparcoin-19",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T12:30",
-    "t": "Apples in Chu 4.05 som a kilo still. The coin would not buy them, I told you 😂"
-   },
-   {
-    "id": "1228-tulparcoin-20",
-    "u": "Aizada E.",
-    "at": "2026-12-28T12:33",
-    "t": "We are all holding then? Poll 👇"
-   },
-   {
-    "id": "1228-tulparcoin-21",
-    "u": "Aizada E.",
-    "at": "2026-12-28T12:34",
-    "t": "[poll: Today's TLPR move. Hold, sell or buy the dip?]"
-   },
-   {
-    "id": "1228-tulparcoin-22",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T12:50",
-    "t": "Hold 😤"
-   },
-   {
-    "id": "1228-tulparcoin-23",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T12:52",
-    "t": "Buy the dip, it's the dip 😈"
-   },
-   {
-    "id": "1228-tulparcoin-24",
-    "u": "Elvira_K",
-    "at": "2026-12-28T12:55",
-    "t": "I voted sell. Nobody believes me but I voted"
-   },
-   {
-    "id": "1228-tulparcoin-25",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T13:10",
-    "t": "Sleeping in 10 min. Tell me if the coin wakes up"
-   },
-   {
-    "id": "1228-tulparcoin-26",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T13:12",
-    "t": "Andrei sleep. The coin is not going anywhere, it is only going down 😄"
-   },
-   {
-    "id": "1228-tulparcoin-27",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T14:30",
-    "t": "Tulpar Talas ticket office open for the Dec 12 play-off? Hippodrome in Talas, Chu vs Karakoyun was Sat. Wait, that was the semi"
-   },
-   {
-    "id": "1228-tulparcoin-28",
-    "u": "Aizada E.",
-    "at": "2026-12-28T14:33",
-    "t": "Chu 6-5 Karakoyun golden goal, and Boztorgoy 5-4 Talas. Boztorgoy in the final 😤"
-   },
-   {
-    "id": "1228-tulparcoin-29",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T14:35",
-    "t": "Ulak, not football. Don't mix them up, Aizada 😂"
-   },
-   {
-    "id": "1228-tulparcoin-30",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T14:37",
-    "t": "Chu in the ulak final! Chu 2-8 Boztorgoy on the 19th. We lost, but we were there"
-   },
-   {
-    "id": "1228-tulparcoin-31",
-    "u": "Aizada E.",
-    "at": "2026-12-28T14:40",
-    "t": "Sorry Chu, I got lost between the two sports 😅"
-   },
-   {
-    "id": "1228-tulparcoin-32",
-    "u": "Elvira_K",
-    "at": "2026-12-28T15:20",
-    "t": "Anyone at the Tündük café Thursday? Aizada, you need a student list"
-   },
-   {
-    "id": "1228-tulparcoin-33",
-    "u": "Aizada E.",
-    "at": "2026-12-28T15:25",
-    "t": "Eight signed up. Two are only coming for the horse theme 😄"
-   },
-   {
-    "id": "1228-tulparcoin-34",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T16:10",
-    "t": "Ala-Bel open for trucks, chains on. Suusamyr is closed, don't ask me how I know 😂"
-   },
-   {
-    "id": "1228-tulparcoin-35",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T16:12",
-    "t": "Railway is on winter timetable. Freight plan 6.5m tonnes in 2027, they say up 12%"
-   },
-   {
-    "id": "1228-tulparcoin-36",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T16:15",
-    "t": "Up 12% sounds good until you wait at the Chu Gate for six hours"
-   },
-   {
-    "id": "1228-tulparcoin-37",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T16:18",
-    "t": "Truckers want a lane timetable. Customs says 6-hour average. Both can be true 🙄"
-   },
-   {
-    "id": "1228-tulparcoin-38",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T17:00",
-    "t": "[sticker: kosh]"
-   },
-   {
-    "id": "1228-tulparcoin-39",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T17:20",
-    "t": "Back up. Nurzhan 151 still. Shut the windows, I said it already 😴"
-   },
-   {
-    "id": "1228-tulparcoin-40",
-    "u": "Elvira_K",
-    "at": "2026-12-28T18:05",
-    "t": "Iradenergo says 23 Dec evening peak was 1,380 MW and no cuts in the three cities. Good, but my heater still feels slow"
-   },
-   {
-    "id": "1228-tulparcoin-41",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T18:08",
-    "t": "Heater is fine, my knees are not. Cold is cold"
-   },
-   {
-    "id": "1228-tulparcoin-42",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T18:30",
-    "t": "Our Teller line today, 40 people asking if the coin is in the bank. No, it is not. Sorry people 🙃"
-   },
-   {
-    "id": "1228-tulparcoin-43",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T18:33",
-    "t": "Tell them the coin is only inside Tulpar. Like Gulmira apa's mattress"
-   },
-   {
-    "id": "1228-tulparcoin-44",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T19:00",
-    "t": "Evening all. Anyone seen the price after 6? Feels like the dip keeps going"
-   },
-   {
-    "id": "1228-tulparcoin-45",
-    "u": "Aizada E.",
-    "at": "2026-12-28T19:04",
-    "t": "Last noon quote was 3.38c. I don't do live prices, check the app 😄"
-   },
-   {
-    "id": "1228-tulparcoin-46",
-    "u": "Elvira_K",
-    "at": "2026-12-28T19:10",
-    "t": "Please don't give live numbers in here, people will make decisions off them"
-   },
-   {
-    "id": "1228-tulparcoin-47",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T19:12",
-    "t": "Fair. Holding anyway 🤫"
-   },
-   {
-    "id": "1228-tulparcoin-48",
-    "u": "ChuValleyFarmer",
-    "at": "2026-12-28T19:40",
-    "t": "Toktogul reservoir 70.1% full, drawing down a bit. Dry winter means water is short in summer, that's my worry"
-   },
-   {
-    "id": "1228-tulparcoin-49",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T19:45",
-    "t": "Your worry is the coin's worry too 😂"
-   },
-   {
-    "id": "1228-tulparcoin-50",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T20:20",
-    "t": "Old woman advice: keep the dollars and the coal. Coin I can not eat"
-   },
-   {
-    "id": "1228-tulparcoin-51",
-    "u": "Aizada E.",
-    "at": "2026-12-28T20:22",
-    "t": "Apa, the bazar will take your dollars at 11.45 buy, I checked 😄"
-   },
-   {
-    "id": "1228-tulparcoin-52",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T20:25",
-    "t": "Then I keep the dollars and wait for the bazar to call me back"
-   },
-   {
-    "id": "1228-tulparcoin-53",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T20:40",
-    "t": "Next Tulpar Talas match is not until January. Season ticket still in my drawer 🎫"
-   },
-   {
-    "id": "1228-tulparcoin-54",
-    "u": "Elvira_K",
-    "at": "2026-12-28T20:45",
-    "t": "Irad League is done. Neftchi champions, 63 points, we had 62. Still hurting"
-   },
-   {
-    "id": "1228-tulparcoin-55",
-    "u": "Rinat_TLS",
-    "at": "2026-12-28T21:10",
-    "t": "Newcomer here, is this the room for the coin or for football?"
-   },
-   {
-    "id": "1228-tulparcoin-56",
-    "u": "Aizada E.",
-    "at": "2026-12-28T21:12",
-    "t": "Both, and horses. Welcome 🐎"
-   },
-   {
-    "id": "1228-tulparcoin-57",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T21:15",
-    "t": "Buy a horse, that's the answer to everything 😂"
-   },
-   {
-    "id": "1228-tulparcoin-58",
-    "u": "nurzhan_neft",
-    "at": "2026-12-28T21:30",
-    "t": "Night shift later. Remember Nurzhan air is bad, keep windows shut 🙂"
-   },
-   {
-    "id": "1228-tulparcoin-59",
-    "u": "Elvira_K",
-    "at": "2026-12-28T21:35",
-    "t": "Ayıp, we already know. Go sleep Andrei"
-   },
-   {
-    "id": "1228-tulparcoin-60",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T22:10",
-    "t": "[sticker: chai]"
-   },
-   {
-    "id": "1228-tulparcoin-61",
-    "u": "Ulan_delivery",
-    "at": "2026-12-28T22:15",
-    "t": "Tomorrow I deliver to Talas only. Night all 👍"
-   },
-   {
-    "id": "1228-tulparcoin-62",
-    "u": "Aizada E.",
-    "at": "2026-12-28T22:40",
-    "t": "Night, students tomorrow at 9. Coin is still not money 😄"
-   },
-   {
-    "id": "1228-tulparcoin-63",
-    "u": "Timur_Talas",
-    "at": "2026-12-28T23:05",
-    "t": "[sticker: jailoo]"
-   },
-   {
-    "id": "1228-tulparcoin-64",
-    "u": "Elvira_K",
-    "at": "2026-12-28T23:20",
-    "t": "Good night all. Baarıñarga jakshı kün 🌙"
-   },
    {
     "id": "1229-tulparcoin-0",
     "u": "Aizada E.",
@@ -7686,623 +7563,291 @@
     "u": "Timur_Talas",
     "at": "2026-12-30T22:40",
     "s": "jailoo"
-   }
-  ],
-  "chaikhana": [
-   {
-    "id": "1228-chaikhana-0",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T00:40",
-    "s": "jailoo"
    },
    {
-    "id": "1228-chaikhana-1",
+    "id": "1231-tulparcoin-0",
+    "u": "Aizada E.",
+    "at": "2026-12-31T00:40",
+    "t": "New year in 30 min 🎆 who is still awake in the tulparcoin room"
+   },
+   {
+    "id": "1231-tulparcoin-1",
+    "u": "Ulan_delivery",
+    "at": "2026-12-31T00:44",
+    "t": "Me. Customers still ordering pizza at midnight, Talas never sleeps"
+   },
+   {
+    "id": "1231-tulparcoin-2",
+    "u": "Rinat_TLS",
+    "at": "2026-12-31T00:46",
+    "t": "3.91c at noon apparently. Fireworks cost more than the coin does 😂"
+   },
+   {
+    "id": "1231-tulparcoin-3",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T07:40",
+    "t": "Good morning. -12 at the farm this morning. The cows are not happy and neither am I"
+   },
+   {
+    "id": "1231-tulparcoin-4",
+    "u": "Elvira_K",
+    "at": "2026-12-31T07:44",
+    "t": "Dress warm Toktosun. And hot tea, not coin 🍵"
+   },
+   {
+    "id": "1231-tulparcoin-5",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T07:50",
+    "t": "Back from shift. Nurzhan 155 on the app. Windows shut, scarf on"
+   },
+   {
+    "id": "1231-tulparcoin-6",
+    "u": "Elvira_K",
+    "at": "2026-12-31T07:52",
+    "t": "Andrei, you're not a chimney. Tea and a window open at noon only 🧣"
+   },
+   {
+    "id": "1231-tulparcoin-7",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T08:05",
+    "t": "Bus 4 and 10 are diverted by the Vokzal St. water main. Anyone know if the bank branch has water?"
+   },
+   {
+    "id": "1231-tulparcoin-8",
+    "u": "Aizada E.",
+    "at": "2026-12-31T08:08",
+    "t": "Our branch in Station District is dry. Bring a bottle if you come in today 💧"
+   },
+   {
+    "id": "1231-tulparcoin-9",
     "u": "Gulmira apa",
-    "at": "2026-12-28T06:45",
-    "t": "Kayırluu tañ! The stove is lit, kettle on 🫖"
+    "at": "2026-12-31T08:12",
+    "t": "Water off till 9 in our street too. Lucky I boiled the kettle last night"
    },
    {
-    "id": "1228-chaikhana-2",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T07:10",
-    "t": "-13 in Talas this morning. Grey's blanket is frozen stiff lol"
-   },
-   {
-    "id": "1228-chaikhana-3",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T07:14",
-    "t": "Mine is frozen too. Boots still by the stove, thank god"
-   },
-   {
-    "id": "1228-chaikhana-4",
+    "id": "1231-tulparcoin-10",
     "u": "Svetlana N.",
-    "at": "2026-12-28T07:20",
-    "t": "Доброе утро. В Нуржане на улице -11, смог такой, что дети в садик в масках"
+    "at": "2026-12-31T08:20",
+    "t": "Мама опять про свои доллары. Бazar-да 11.50 покупают, она считает 8.40 у банка"
    },
    {
-    "id": "1228-chaikhana-5",
-    "u": "Rustam A.",
-    "at": "2026-12-28T07:23",
-    "t": "AQI 151 in Nurzhan today, unhealthy. Talas is only moderate 83, we're lucky"
-   },
-   {
-    "id": "1228-chaikhana-6",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T07:25",
-    "t": "Talas moderate and still my kids want to walk to kindergarten with scarves over their faces 😅"
-   },
-   {
-    "id": "1228-chaikhana-7",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T07:30",
-    "t": "Morning! Who is driving the Chu Gate road today? Truckers are on the radio again about the lane timetable"
-   },
-   {
-    "id": "1228-chaikhana-8",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T07:33",
-    "t": "The Chu Gate queue is the same every morning. Customs says 6 hours average, truckers say 9 🙄"
-   },
-   {
-    "id": "1228-chaikhana-9",
-    "u": "Aizada E.",
-    "at": "2026-12-28T07:35",
-    "t": "Report is due in January so we'll see who's right. Until then bring a flask and a book 📚"
-   },
-   {
-    "id": "1228-chaikhana-10",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T07:41",
-    "t": "Mom says the Ala-Bel pass is open but you need chains or winter tyres. Don't be the idiot without them"
-   },
-   {
-    "id": "1228-chaikhana-11",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T07:44",
-    "t": "That's why I sell winter tyres 😎 Come to the shop on the Trans-Talas road, Marat's tyres, the first one is free air"
-   },
-   {
-    "id": "1228-chaikhana-12",
-    "u": "Aizada E.",
-    "at": "2026-12-28T07:46",
-    "t": "Free air is not a business model Marat 😂"
-   },
-   {
-    "id": "1228-chaikhana-13",
+    "id": "1231-tulparcoin-11",
     "u": "Gulmira apa",
-    "at": "2026-12-28T07:50",
-    "t": "Toast the rice first, then it gets creamy. I told you all this already 🍚"
+    "at": "2026-12-31T08:24",
+    "t": "Tell her the bazar rate is for the bazar. The bank rate is for the people who never go to the bazar 😄"
    },
    {
-    "id": "1228-chaikhana-14",
-    "u": "Rustam A.",
-    "at": "2026-12-28T08:05",
-    "t": "Anyone have the Talas phone repair number for a cracked screen? Mine fell in the snow yesterday"
+    "id": "1231-tulparcoin-12",
+    "u": "Ulan_delivery",
+    "at": "2026-12-31T08:26",
+    "t": "Still holding my 100. Price 3.91 at noon, nobody panicking yet"
    },
    {
-    "id": "1228-chaikhana-15",
-    "u": "Rustam A.",
-    "at": "2026-12-28T08:07",
-    "t": "Ha, I am the number. Counter opens at 9, bring it in 📱"
+    "id": "1231-tulparcoin-13",
+    "u": "Elvira_K",
+    "at": "2026-12-31T08:30",
+    "t": "Nobody panicking because nobody's looking. Read the Bank of Irad page please"
    },
    {
-    "id": "1228-chaikhana-16",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T08:10",
-    "s": "haha"
+    "id": "1231-tulparcoin-14",
+    "u": "Rinat_TLS",
+    "at": "2026-12-31T08:31",
+    "s": "tlpr_down"
    },
    {
-    "id": "1228-chaikhana-17",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T08:15",
-    "t": "Kids asked me today why the snow is yellow in Nurzhan. I said the coal smoke, and they said then the snow should be black 😂"
-   },
-   {
-    "id": "1228-chaikhana-18",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T08:20",
-    "t": "Dollar at the bazar this morning 11.45 buy, 11.90 sell. Euro 12.15 buy / 12.75 sell. Yesterday was 11.50 so it's dropping a bit 🤷"
-   },
-   {
-    "id": "1228-chaikhana-19",
-    "u": "Bakyt_KB",
-    "at": "2026-12-28T08:24",
-    "t": "Bought euro for the Almaty trip, my cousin will be so happy 😂"
-   },
-   {
-    "id": "1228-chaikhana-20",
+    "id": "1231-tulparcoin-15",
     "u": "Aizada E.",
-    "at": "2026-12-28T08:26",
-    "t": "Official is still 8.40 and nobody uses it. Only the banks remember 😅"
+    "at": "2026-12-31T09:02",
+    "t": "Who is coming to the Thursday exchange tonight? Oh wait, it's New Year's Eve. Anyone free?"
    },
    {
-    "id": "1228-chaikhana-21",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T08:50",
-    "t": "Sorry my Almaty cousin dragging me into everything. Anyway the horses at the Hippodrome stables are happy with the new hay, bale 28 som in the valleys"
+    "id": "1231-tulparcoin-16",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T09:05",
+    "t": "I'm on shift till 17:00 at the Talasbank. Then the stadium ticket queue, then home"
    },
    {
-    "id": "1228-chaikhana-22",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T08:52",
-    "t": "Hay 28 is cheap for valley hay. Stable hay in Talas is double 😭"
+    "id": "1231-tulparcoin-17",
+    "u": "Aizada E.",
+    "at": "2026-12-31T09:08",
+    "t": "Poor Timur. Bring the ticket, we'll look at it together 🎫"
    },
    {
-    "id": "1228-chaikhana-23",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T09:10",
-    "t": "Коллеги спрашивают, будет ли в январе отопление в Нуржане нормальным. Я сказала, спросите у котла"
+    "id": "1231-tulparcoin-18",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T12:10",
+    "t": "Apples in Chu 4.05 a kilo this week. My sister says cheaper than any coin. She may be right"
    },
    {
-    "id": "1228-chaikhana-24",
-    "u": "Rustam A.",
-    "at": "2026-12-28T09:12",
-    "t": "Our building heating is on, but the radiators are warm only at the bottom 🔥 Hang in there Svetlana"
-   },
-   {
-    "id": "1228-chaikhana-25",
+    "id": "1231-tulparcoin-19",
     "u": "Gulmira apa",
-    "at": "2026-12-28T09:15",
-    "t": "Put the kettle on, the radiators will come round. Like my husband, slow but warm 😂"
+    "at": "2026-12-31T12:14",
+    "t": "Apples and walnuts are real. Walnuts at Toktogul 23 a kilo, buy them for the children 🥜"
    },
    {
-    "id": "1228-chaikhana-26",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T09:30",
-    "poll": {
-     "q": "Worst thing about winter in Talas?",
-     "opts": [
-      "Ice on the roads",
-      "Cold mornings",
-      "Coal and heating bills",
-      "Smog in the evenings"
-     ],
-     "votes": [
-      3,
-      4,
-      2,
-      1
-     ]
-    }
+    "id": "1231-tulparcoin-20",
+    "u": "Ulan_delivery",
+    "at": "2026-12-31T12:18",
+    "t": "Walnuts at 23 is not a snack, that's a loan 😂"
    },
    {
-    "id": "1228-chaikhana-27",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T09:33",
-    "t": "Ice on the roads, obviously. My tyre shop is the only thing that makes money in winter"
+    "id": "1231-tulparcoin-21",
+    "u": "Rinat_TLS",
+    "at": "2026-12-31T12:40",
+    "t": "Coin is 3.91c and a bit tired. Like everyone at the end of the year"
    },
    {
-    "id": "1228-chaikhana-28",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T09:36",
-    "t": "Cold mornings! I have to get up at 6 for the stables 🥶"
+    "id": "1231-tulparcoin-22",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T12:44",
+    "t": "Same. Sleeping now, shift B tonight. Happy new year to all who survive the smog"
    },
    {
-    "id": "1228-chaikhana-29",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T09:40",
-    "t": "The bills! Heating in Nurzhan is one thing, bills are another 😤"
+    "id": "1231-tulparcoin-23",
+    "u": "Elvira_K",
+    "at": "2026-12-31T12:46",
+    "s": "salam"
    },
    {
-    "id": "1228-chaikhana-30",
-    "u": "Rustam A.",
-    "at": "2026-12-28T10:05",
-    "t": "Anyone going to the Irad Cup replay on Sunday? Or is it only the league now"
+    "id": "1231-tulparcoin-24",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T14:30",
+    "t": "Мама говорит, в Нуржане очередь за углём. Сколько стоит мешок?"
    },
    {
-    "id": "1228-chaikhana-31",
+    "id": "1231-tulparcoin-25",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T14:35",
+    "t": "Coal went up again at the Nurzhan shop. Buy early, the shop man is not your friend in January"
+   },
+   {
+    "id": "1231-tulparcoin-26",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T14:38",
+    "t": "Firewood is cheaper in the valley. Our stove runs on apple branches and prayers 🙏"
+   },
+   {
+    "id": "1231-tulparcoin-27",
     "u": "Aizada E.",
-    "at": "2026-12-28T10:08",
-    "t": "League is done, Neftchi won the title last round, final Irad Cup was Neftchi 2-0 Attelkom 🏆"
+    "at": "2026-12-31T16:10",
+    "t": "Reservoir news: Toktogul 69% full and dropping. Toktosun, you can stop worrying about the cows, the cows are fine"
    },
    {
-    "id": "1228-chaikhana-32",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T10:10",
-    "t": "Neftchi champions, Tulpar second with 62. Even the Talas guys have to admit it was close 😅"
+    "id": "1231-tulparcoin-28",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T16:12",
+    "t": "I'm not worried about the cows, I'm worried about the apples 😂"
    },
    {
-    "id": "1228-chaikhana-33",
-    "u": "Rustam A.",
-    "at": "2026-12-28T10:12",
-    "t": "Talas guys are still crying about the 2-1 🙃"
+    "id": "1231-tulparcoin-29",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T16:40",
+    "t": "Season ticket queue is short now. Tulpar Talas did 62 pts, second place. Next year we go for the top 🐎"
    },
    {
-    "id": "1228-chaikhana-34",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T10:14",
+    "id": "1231-tulparcoin-30",
+    "u": "Rinat_TLS",
+    "at": "2026-12-31T16:44",
+    "t": "Second, one point off Neftchi. We should frame that"
+   },
+   {
+    "id": "1231-tulparcoin-31",
+    "u": "Elvira_K",
+    "at": "2026-12-31T17:30",
+    "t": "Snow in Talas on Friday, the bazar guys say. Get your hay early, horse people"
+   },
+   {
+    "id": "1231-tulparcoin-32",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T17:34",
+    "t": "Hay is 28 a bale in the valleys. I have bought my twenty already, my horse is very smug"
+   },
+   {
+    "id": "1231-tulparcoin-33",
+    "u": "Aizada E.",
+    "at": "2026-12-31T18:20",
+    "t": "Tulpar Pay still says TLPR only from 1 Jan. Ulan, still taking coins?"
+   },
+   {
+    "id": "1231-tulparcoin-34",
+    "u": "Ulan_delivery",
+    "at": "2026-12-31T18:23",
+    "t": "Only if the customer pays in it. Coin is my hobby, not my wallet 😂"
+   },
+   {
+    "id": "1231-tulparcoin-35",
+    "u": "nurzhan_neft",
+    "at": "2026-12-31T19:02",
+    "t": "Night shift done. Nurzhan 203 at the gate. I am going to bed like a dead man"
+   },
+   {
+    "id": "1231-tulparcoin-36",
+    "u": "Elvira_K",
+    "at": "2026-12-31T19:05",
+    "t": "Andrei, scarf, tea, sleep. Happy new year 🎆"
+   },
+   {
+    "id": "1231-tulparcoin-37",
+    "u": "Rinat_TLS",
+    "at": "2026-12-31T19:34",
+    "t": "Joke at 3.92 is still a joke. Bought a cup of tea with som instead, better value"
+   },
+   {
+    "id": "1231-tulparcoin-38",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T20:15",
+    "t": "Plov 28 at the café on Sovet street tonight, full pot. Happy new year to my plov people 🍚"
+   },
+   {
+    "id": "1231-tulparcoin-39",
+    "u": "Aizada E.",
+    "at": "2026-12-31T20:18",
+    "t": "Apa you should really be on the Tulpar ads team 😄"
+   },
+   {
+    "id": "1231-tulparcoin-40",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T20:40",
+    "t": "Bazar changers still at 11.50 buy, 11.90 sell for dollars. Nobody's rate is nice on New Year's Eve"
+   },
+   {
+    "id": "1231-tulparcoin-41",
+    "u": "Ulan_delivery",
+    "at": "2026-12-31T20:44",
+    "t": "Ask me again in January when the rate is 12 and my delivery bike is still broke 😂"
+   },
+   {
+    "id": "1231-tulparcoin-42",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T21:30",
+    "t": "Мама сказала, что в новом году будет покупать только яблоки 😂 Спасибо всем!"
+   },
+   {
+    "id": "1231-tulparcoin-43",
+    "u": "ChuValleyFarmer",
+    "at": "2026-12-31T21:34",
+    "t": "Apples are a good investment, the tree doesn't need a bank 🍎"
+   },
+   {
+    "id": "1231-tulparcoin-44",
+    "u": "Elvira_K",
+    "at": "2026-12-31T22:50",
+    "t": "Baarıñarga jakshı jıl! Let's all be boring next year 🌙"
+   },
+   {
+    "id": "1231-tulparcoin-45",
+    "u": "Timur_Talas",
+    "at": "2026-12-31T22:55",
     "s": "horse_love"
    },
    {
-    "id": "1228-chaikhana-35",
+    "id": "1231-tulparcoin-46",
     "u": "Gulmira apa",
-    "at": "2026-12-28T10:30",
-    "t": "I remember when the Chu ladies' team was top. Now it's Tulpar in the women's league 23 points 👏"
-   },
-   {
-    "id": "1228-chaikhana-36",
-    "u": "Aizada E.",
-    "at": "2026-12-28T10:33",
-    "t": "Women's league: Tulpar 23, Universitet 22, Attelkom 16. Universitet 3-2 Iyık Janyl last round 💪"
-   },
-   {
-    "id": "1228-chaikhana-37",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T11:20",
-    "t": "Кто-нибудь знает, есть ли в Талас аптека, где работает ночью? Ребёнок кашляет"
-   },
-   {
-    "id": "1228-chaikhana-38",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T11:24",
-    "t": "Svetlana, you're the pharmacist! 😂 Send the child a cup of hot milk with honey first"
-   },
-   {
-    "id": "1228-chaikhana-39",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T11:27",
-    "t": "Я и есть аптекарь, поэтому и спрашиваю про ночную смену, чтобы не бегать 😅"
-   },
-   {
-    "id": "1228-chaikhana-40",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T12:10",
-    "t": "Lunch break. Wedding on Friday in Kyzyl-Adyr, I'm doing the kyz kuu ride. Wish me luck 🐎"
-   },
-   {
-    "id": "1228-chaikhana-41",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T12:14",
-    "t": "Good luck! Tell the groom not to ride the horse on ice 😂"
-   },
-   {
-    "id": "1228-chaikhana-42",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T12:17",
-    "t": "Ha, the horses have studs in their shoes. Marat, you know this 😂"
-   },
-   {
-    "id": "1228-chaikhana-43",
-    "u": "Rustam A.",
-    "at": "2026-12-28T12:40",
-    "t": "Taxi in Talas from 15 som now, bus to Nurzhan 32, marshrutka 38. My commute is basically a lottery"
-   },
-   {
-    "id": "1228-chaikhana-44",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T12:43",
-    "t": "Marshrutka to Kyzyl-Adyr is 30, that one is still cheap 😌"
-   },
-   {
-    "id": "1228-chaikhana-45",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T12:46",
-    "t": "In my day the bus was 2 kopeks and we were happy 😂"
-   },
-   {
-    "id": "1228-chaikhana-46",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T13:05",
-    "t": "Okay, I need a ladle of plov advice. The Plov at the canteen costs 28 som a plate now, I still cook at home, cheaper. Who's coming for Sunday? 🍚"
-   },
-   {
-    "id": "1228-chaikhana-47",
-    "u": "Aizada E.",
-    "at": "2026-12-28T13:08",
-    "t": "Thursday is my English/Iradi exchange at Tündük, 18:30. Come for the Iradi words, I'm always confused by 'uyat' 😂"
-   },
-   {
-    "id": "1228-chaikhana-48",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T13:10",
-    "t": "Uyat is shame, Aizada. Also what you feel at Marat's tyre prices 😄"
-   },
-   {
-    "id": "1228-chaikhana-49",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T13:12",
-    "t": "Hey, my prices are fair. Walk in, be ashamed later 🤣"
-   },
-   {
-    "id": "1228-chaikhana-50",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T13:40",
-    "t": "Кто сможет вечером заглянуть в аптеку, если я не выйду на смену? Спросите, пожалуйста"
-   },
-   {
-    "id": "1228-chaikhana-51",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T13:45",
-    "t": "I'll ask my husband, he's near there tonight 🙂"
-   },
-   {
-    "id": "1228-chaikhana-52",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T14:20",
-    "t": "Tulparcoin is 3.38 cents offshore at noon, down 3.7% today. Not legal tender, I know, but my cousin keeps checking it 😅"
-   },
-   {
-    "id": "1228-chaikhana-53",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T14:23",
-    "t": "My uncle's potato joke is back. 90 tyiyn a kilo, 100 free coins 😂"
-   },
-   {
-    "id": "1228-chaikhana-54",
-    "u": "Aizada E.",
-    "at": "2026-12-28T14:25",
-    "t": "Ha, still economy report. Don't put money in it 🙂"
-   },
-   {
-    "id": "1228-chaikhana-55",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T15:30",
-    "t": "Bazar-i Kalan today: apples in Chu 4.05 a kilo, walnuts in Toktogul 23. My cousin brought walnuts for the kids, they're 10 years old and eat them like sweets 🥜"
-   },
-   {
-    "id": "1228-chaikhana-56",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T15:34",
-    "t": "Walnuts 23 in Toktogul is a good price for kids' sweets 😂"
-   },
-   {
-    "id": "1228-chaikhana-57",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T16:10",
-    "t": "Ребята, в Талас у химика цена на аспирин выросла, я же не буду вам это озвучивать 🙃"
-   },
-   {
-    "id": "1228-chaikhana-58",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T16:12",
-    "t": "Шучу, всё нормально, просто сыро и хочется чаю"
-   },
-   {
-    "id": "1228-chaikhana-59",
-    "u": "Rustam A.",
-    "at": "2026-12-28T16:40",
-    "t": "Toktogul reservoir is 70% full and drawing down. Hope the summer water is fine 💧"
-   },
-   {
-    "id": "1228-chaikhana-60",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T16:44",
-    "t": "Drawing down in winter is normal, they release for the power. Good for us in the cold"
-   },
-   {
-    "id": "1228-chaikhana-61",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T17:20",
-    "s": "bee"
-   },
-   {
-    "id": "1228-chaikhana-62",
-    "u": "Aizada E.",
-    "at": "2026-12-28T18:30",
-    "t": "Evening all, Tündük café is quiet tonight. Anyone coming Thursday?"
-   },
-   {
-    "id": "1228-chaikhana-63",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T18:33",
-    "t": "Maybe! My kids have the nativity at kindergarten on Thursday 🎄 wait, no, they have it on Friday, I'm mixing up"
-   },
-   {
-    "id": "1228-chaikhana-64",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T19:05",
-    "t": "The Hippodrome Play-off semi-finals are Sat 12 Dec. Chu vs Karakoyun went to golden goal 6-5, Boztorgoy beat Talas 5-4 😱"
-   },
-   {
-    "id": "1228-chaikhana-65",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T19:08",
-    "t": "Ulak with the same drama. Boztorgoy into the final vs Chu on the 19th 🐎"
-   },
-   {
-    "id": "1228-chaikhana-66",
-    "u": "Aizada E.",
-    "at": "2026-12-28T19:12",
-    "t": "Final is Sat 19 Dec at the State Hippodrome. Chu 2-8 Boztorgoy, sorry Chu fans 😅"
-   },
-   {
-    "id": "1228-chaikhana-67",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T19:15",
-    "t": "Chu lost the play-off final? Ай-ай, my cousin will cry too 😭"
-   },
-   {
-    "id": "1228-chaikhana-68",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T19:20",
-    "t": "Cold, the coal, the smog... and the ulak 🙄 but it's fun to watch"
-   },
-   {
-    "id": "1228-chaikhana-69",
-    "u": "Rustam A.",
-    "at": "2026-12-28T19:25",
-    "s": "haha"
-   },
-   {
-    "id": "1228-chaikhana-70",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T19:40",
-    "t": "Kids are asleep, I'm finally drinking my tea. Who else has a slow evening? ☕"
-   },
-   {
-    "id": "1228-chaikhana-71",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T19:45",
-    "t": "Я дома, наконец-то. Кто-то смотрит сериал про врачей на IradOne?"
-   },
-   {
-    "id": "1228-chaikhana-72",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T19:47",
-    "t": "Mom says the Nurzhan doctors are still fake 😂"
-   },
-   {
-    "id": "1228-chaikhana-73",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T19:50",
-    "t": "Абсолютно фальшивые, но я смотрю 😅"
-   },
-   {
-    "id": "1228-chaikhana-74",
-    "u": "Rustam A.",
-    "at": "2026-12-28T20:10",
-    "t": "Iradenergo: 23 Dec evening peak was 1,380 MW met, no scheduled cuts in the three cities. Power is good this winter 💡"
-   },
-   {
-    "id": "1228-chaikhana-75",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T20:13",
-    "t": "Good news, my heater doesn't have to be a bomb anymore 😂"
-   },
-   {
-    "id": "1228-chaikhana-76",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T20:16",
-    "t": "Canal station again, the 8 MW one at Bazar-Korgon. Still no cost or date 🤷"
-   },
-   {
-    "id": "1228-chaikhana-77",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T20:18",
-    "t": "Опять изучают. Сначала изучат, потом год будут думать"
-   },
-   {
-    "id": "1228-chaikhana-78",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T20:40",
-    "t": "Bread nan 3.50 at the bazar, same as last week. Still the best thing in winter 🍞"
-   },
-   {
-    "id": "1228-chaikhana-79",
-    "u": "Aizada E.",
-    "at": "2026-12-28T20:44",
-    "s": "chai"
-   },
-   {
-    "id": "1228-chaikhana-80",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T21:05",
-    "t": "Wedding season is crazy. 4 toi this month and 4Muuz played at all four, we're going to be dancing forever 🙈"
-   },
-   {
-    "id": "1228-chaikhana-81",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T21:08",
-    "t": "And the grandmothers did the trot? 😄"
-   },
-   {
-    "id": "1228-chaikhana-82",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T21:10",
-    "t": "Yes Marat 😂 even on the ice"
-   },
-   {
-    "id": "1228-chaikhana-83",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T21:20",
-    "t": "Komuz vs 4Muuz again. I'm not saying anything 🙃"
-   },
-   {
-    "id": "1228-chaikhana-84",
-    "u": "Rustam A.",
-    "at": "2026-12-28T21:25",
-    "t": "At Nurzhan weddings it's Russian pop until 2, then Karakush. Talas is more komuz 🎶"
-   },
-   {
-    "id": "1228-chaikhana-85",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T21:30",
-    "poll": {
-     "q": "Best Jasil flavour?",
-     "opts": [
-      "Tarragon, lemon, mint",
-      "Basil",
-      "Dill (sorry Gulzada)"
-     ],
-     "votes": [
-      5,
-      2,
-      1
-     ]
-    }
-   },
-   {
-    "id": "1228-chaikhana-86",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T21:32",
-    "t": "Dill is a crime, I said it. Tarragon forever 😂"
-   },
-   {
-    "id": "1228-chaikhana-87",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T21:35",
-    "t": "Тархун, конечно. Сироп, лимон, мята, и газировка в конце"
-   },
-   {
-    "id": "1228-chaikhana-88",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T21:40",
-    "t": "Put the kettle on, children. It's cold outside, the coal is not here yet 🫖"
-   },
-   {
-    "id": "1228-chaikhana-89",
-    "u": "Rustam A.",
-    "at": "2026-12-28T21:45",
-    "s": "kosh"
-   },
-   {
-    "id": "1228-chaikhana-90",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T22:10",
-    "t": "Tomorrow I'm at the tyre shop from 8. Trans-Talas road icy again, drive slow 🛞"
-   },
-   {
-    "id": "1228-chaikhana-91",
-    "u": "Aidana 🏇",
-    "at": "2026-12-28T22:12",
-    "t": "Night all. Horse blanket on, boots by the stove 🐎🙈"
-   },
-   {
-    "id": "1228-chaikhana-92",
-    "u": "Svetlana N.",
-    "at": "2026-12-28T22:20",
-    "t": "Спокойной ночи, всем тёплых снов 🌙"
-   },
-   {
-    "id": "1228-chaikhana-93",
-    "u": "Gulzada_M",
-    "at": "2026-12-28T22:25",
-    "t": "Jakshı tün 🌙 Kids in bed, I'm off"
-   },
-   {
-    "id": "1228-chaikhana-94",
-    "u": "Begaiym R.",
-    "at": "2026-12-28T22:40",
+    "at": "2026-12-31T23:20",
     "s": "jailoo"
-   },
-   {
-    "id": "1228-chaikhana-95",
-    "u": "Aizada E.",
-    "at": "2026-12-28T23:05",
-    "t": "Tünö bol, chaikhana. Thursday exchange still on 🫖"
-   },
-   {
-    "id": "1228-chaikhana-96",
-    "u": "Gulmira apa",
-    "at": "2026-12-28T23:10",
-    "s": "gol"
-   },
-   {
-    "id": "1228-chaikhana-97",
-    "u": "Marat 🐎",
-    "at": "2026-12-28T23:20",
-    "t": "Tünö bol. -13 in Talas tonight, Grey is in his blanket 🐎"
-   },
+   }
+  ],
+  "chaikhana": [
    {
     "id": "1229-chaikhana-0",
     "u": "Begaiym R.",
@@ -9268,6 +8813,512 @@
     "u": "Rustam A.",
     "at": "2026-12-30T23:15",
     "t": "Tünö bol all 🌙 Power's on, heater's on, I'm off to bed"
+   },
+   {
+    "id": "1231-chaikhana-0",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T00:04",
+    "t": "Jaŋı jıl quiet here? Everyone asleep 🙈"
+   },
+   {
+    "id": "1231-chaikhana-1",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T00:06",
+    "t": "Grey is awake, he heard the fireworks from the Hippodrome side. Happy new year anyway 🐎"
+   },
+   {
+    "id": "1231-chaikhana-2",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T00:09",
+    "s": "jailoo"
+   },
+   {
+    "id": "1231-chaikhana-3",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T06:48",
+    "t": "Kayırlı tañ! Woke up and my window is frozen from inside, ok 🥶"
+   },
+   {
+    "id": "1231-chaikhana-4",
+    "u": "Rustam A.",
+    "at": "2026-12-31T06:52",
+    "t": "Талас ещё темно. Вокзал, кстати, ночью трубу прорвало, вся улица без воды, автобусы 4 и 10 объезжают"
+   },
+   {
+    "id": "1231-chaikhana-5",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T06:55",
+    "t": "Ой, Вокзальная, это у меня же подруга. Вода до девяти обещали, ладно, чайник в банке наберу"
+   },
+   {
+    "id": "1231-chaikhana-6",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T07:30",
+    "s": "chai"
+   },
+   {
+    "id": "1231-chaikhana-7",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T07:32",
+    "t": "Tyre shop opens at 8 but I'm already scraping. -12 in Talas at night, the tyres don't like it"
+   },
+   {
+    "id": "1231-chaikhana-8",
+    "u": "Aizada E.",
+    "at": "2026-12-31T07:36",
+    "t": "Happy New Year, chaikhana 🎆 Last day of the year and I'm still grading essays, send help"
+   },
+   {
+    "id": "1231-chaikhana-9",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T07:40",
+    "t": "Children, the last day. Put the kettle on, the plov is at mine tonight, I already have the rice soaking"
+   },
+   {
+    "id": "1231-chaikhana-10",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T07:44",
+    "t": "Gulmira apa I'm bringing the bowl AND the horse 🐎 kidding. Maybe"
+   },
+   {
+    "id": "1231-chaikhana-11",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T07:47",
+    "t": "Kids have the school fair this morning, I have to find 3 pairs of matching socks first 😂"
+   },
+   {
+    "id": "1231-chaikhana-12",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T07:50",
+    "t": "Гульзада, у вас же с утра ярмарка, а в аптеке с утра очередь за кашлем. Держись"
+   },
+   {
+    "id": "1231-chaikhana-13",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T08:10",
+    "t": "Changers at Bazar-i Kalan this morning: 11.50 buy, 11.90 sell for USD. Euro 12.10/12.70. Shift starts now 💱"
+   },
+   {
+    "id": "1231-chaikhana-14",
+    "u": "Rustam A.",
+    "at": "2026-12-31T08:12",
+    "t": "Thanks Begaiym, I'm going after lunch then, if the queue isn't mad"
+   },
+   {
+    "id": "1231-chaikhana-15",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T08:14",
+    "t": "It will be mad at 11 🙃 come early"
+   },
+   {
+    "id": "1231-chaikhana-16",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T08:40",
+    "t": "Oh my uncle's potato joke is real now: potatoes 2.20 a kilo in Talas, he says he'll pay in tyiyn 😄"
+   },
+   {
+    "id": "1231-chaikhana-17",
+    "u": "Aizada E.",
+    "at": "2026-12-31T08:43",
+    "t": "Baike, stop 😂 Potatoes 2.20 is not a joke, my salary is a joke"
+   },
+   {
+    "id": "1231-chaikhana-18",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T09:15",
+    "t": "Walnuts in Toktogul at 23 som a kilo this year, I bought two kilos for the plov. Cheaper than the apples, which is a crime 🍎"
+   },
+   {
+    "id": "1231-chaikhana-19",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T09:18",
+    "t": "Гульмира апа, а грецкие на плов зачем? Ой, ну да, вы же ими и торт сделаете"
+   },
+   {
+    "id": "1231-chaikhana-20",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T09:20",
+    "t": "Walnuts go in the zirvak, Svetlana, don't argue with me on New Year's Eve"
+   },
+   {
+    "id": "1231-chaikhana-21",
+    "u": "Rustam A.",
+    "at": "2026-12-31T09:55",
+    "t": "Hay bale 28 som in the valleys, I'm asking my cousin in Chu if the horse people are getting it cheaper 🐴"
+   },
+   {
+    "id": "1231-chaikhana-22",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T10:02",
+    "t": "Hay is high. My two at the stables eat like they're at a toi. Grey wants the good stuff only"
+   },
+   {
+    "id": "1231-chaikhana-23",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T10:05",
+    "t": "Grey is spoilt Marat aga 😂 Mine need the same though"
+   },
+   {
+    "id": "1231-chaikhana-24",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T12:10",
+    "t": "В Нуржане воздух 155, это уже плохо, дети в садике в масках. Гульзада, у вас как?"
+   },
+   {
+    "id": "1231-chaikhana-25",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T12:14",
+    "t": "Talas 119 here, the kids ran in and coughed all through the fair. Shouldn't have opened the windows 😩"
+   },
+   {
+    "id": "1231-chaikhana-26",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T12:16",
+    "t": "Iyık Janyl says 75 so I'm moving there for the weekend lol"
+   },
+   {
+    "id": "1231-chaikhana-27",
+    "u": "Rustam A.",
+    "at": "2026-12-31T12:18",
+    "t": "Begaiym don't move, you're needed at the booth 😂"
+   },
+   {
+    "id": "1231-chaikhana-28",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T13:30",
+    "t": "Fair was a success! Eleven kids, two burnt cakes, one lost shoe. Going home to sleep"
+   },
+   {
+    "id": "1231-chaikhana-29",
+    "u": "Aizada E.",
+    "at": "2026-12-31T13:35",
+    "t": "Hope you find the shoe 🥾"
+   },
+   {
+    "id": "1231-chaikhana-30",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T14:00",
+    "poll": {
+     "q": "Last night of 2026 drink?",
+     "opts": [
+      "Black tea with milk",
+      "Shampanskoe",
+      "Kumys",
+      "Jasil"
+     ],
+     "votes": [
+      4,
+      3,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "id": "1231-chaikhana-31",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T14:03",
+    "t": "Jasil, of course. Tarragon, not dill"
+   },
+   {
+    "id": "1231-chaikhana-32",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T14:05",
+    "t": "Шампанское, я же фармацевт, мне по статусу положено 😂"
+   },
+   {
+    "id": "1231-chaikhana-33",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T14:08",
+    "t": "Jasil won, Svetlana gets a pill with her shampanskoe"
+   },
+   {
+    "id": "1231-chaikhana-34",
+    "u": "Rustam A.",
+    "at": "2026-12-31T14:20",
+    "t": "Changer in Bazar-i Kalan: I went, queue was long, got my dollars at 11.90 sell. Phone repairs next week will be cheap 😎"
+   },
+   {
+    "id": "1231-chaikhana-35",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T16:40",
+    "t": "Tulparcoin 3.91 cents offshore at noon, -0.1%. Not legal tender, my uncle still says he'll buy the potato farm"
+   },
+   {
+    "id": "1231-chaikhana-36",
+    "u": "Aizada E.",
+    "at": "2026-12-31T16:43",
+    "t": "Baike, your uncle needs a finance course 😂"
+   },
+   {
+    "id": "1231-chaikhana-37",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T16:46",
+    "t": "He says the course is in the potato shop 😄"
+   },
+   {
+    "id": "1231-chaikhana-38",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T17:20",
+    "t": "Ой, ну, со вчерашней сводкой: Нуржан +? Нет, -2 днём, ночью -12. В Талас -4 днём"
+   },
+   {
+    "id": "1231-chaikhana-39",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T17:22",
+    "t": "Talas -4 at the high, -12 tonight. Heater on, socks on, ready for the year end 🧦"
+   },
+   {
+    "id": "1231-chaikhana-40",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T17:30",
+    "t": "Ulak ISEZ, anyone know Sat? Chu vs Talas? Oh wait it's a round 13 in Dec"
+   },
+   {
+    "id": "1231-chaikhana-41",
+    "u": "Aizada E.",
+    "at": "2026-12-31T17:33",
+    "t": "Round 13 is 5 Dec, Aidana, not today. Chu 26 pts, Talas 25 pts after 10 games, Jarysh has the sheets 🐎"
+   },
+   {
+    "id": "1231-chaikhana-42",
+    "u": "Rustam A.",
+    "at": "2026-12-31T17:35",
+    "t": "Still no ulak today anyway. Chu leads by one, I'm not making predictions 😂"
+   },
+   {
+    "id": "1231-chaikhana-43",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T18:00",
+    "t": "Who is bringing bread? I have nan from the morning, 3.50 a loaf, from the bakery on Vokzal street, it's fine"
+   },
+   {
+    "id": "1231-chaikhana-44",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T18:04",
+    "t": "Гульмира апа, у вас на Вокзальной вода ещё есть? Вроде до девяти утром обещали"
+   },
+   {
+    "id": "1231-chaikhana-45",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T18:06",
+    "t": "Water came back at nine, children. Bus 4 is still on the detour though"
+   },
+   {
+    "id": "1231-chaikhana-46",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T18:20",
+    "t": "Sold 3 winter tyres to a man from Kyzyl-Adyr. He asked about the pass. Kara-Buura pass is closed, Otmek closed too, he went by the Fergana Gateway with chains"
+   },
+   {
+    "id": "1231-chaikhana-47",
+    "u": "Aizada E.",
+    "at": "2026-12-31T18:23",
+    "t": "Ала-Бел is open, chains or winter tyres only. Drive slow, Marat 🙏"
+   },
+   {
+    "id": "1231-chaikhana-48",
+    "u": "Rustam A.",
+    "at": "2026-12-31T18:40",
+    "t": "Ask me how I came from Nurzhan in October. Marshrutka 38 som and I still got stuck behind a bus"
+   },
+   {
+    "id": "1231-chaikhana-49",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T18:43",
+    "t": "Marshrutka Talas-Nurzhan 38, bus 32, I'll stick to the bus 😅"
+   },
+   {
+    "id": "1231-chaikhana-50",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T19:00",
+    "t": "Wedding season is crazy. 3 toi this month and 4Muuz 'Shyñgyr-Shyñgyr' played at all three again 🙈"
+   },
+   {
+    "id": "1231-chaikhana-51",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T19:04",
+    "t": "New Year's Eve toi tonight at the hall, that's why Aidana is in heels already 😂"
+   },
+   {
+    "id": "1231-chaikhana-52",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T19:06",
+    "t": "Gulzada, I'm not in heels, I'm in boots with a horse blanket 🐎"
+   },
+   {
+    "id": "1231-chaikhana-53",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T19:30",
+    "t": "Кто смотрит новый сериал на IradOne? Серия про врачей в Нуржане, ну совсем фальшивые халаты"
+   },
+   {
+    "id": "1231-chaikhana-54",
+    "u": "Aizada E.",
+    "at": "2026-12-31T19:33",
+    "t": "Svetlana, you said that last week too 😂 The Nurzhan accent is still fake"
+   },
+   {
+    "id": "1231-chaikhana-55",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T19:35",
+    "t": "Всё фальшивое, и диалоги тоже"
+   },
+   {
+    "id": "1231-chaikhana-56",
+    "u": "Rustam A.",
+    "at": "2026-12-31T20:00",
+    "t": "Herald says: Diesel still 6.10 a litre, the Economy Ministry checked and found no overcharging. Village price is 40-60% higher though"
+   },
+   {
+    "id": "1231-chaikhana-57",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T20:03",
+    "t": "Village price is where I buy for the tractor, guaranteed. 8.55 to 9.75 in Chatkal"
+   },
+   {
+    "id": "1231-chaikhana-58",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T20:06",
+    "t": "Diesel in the mountains is bad news for everyone children, we all pay in the end"
+   },
+   {
+    "id": "1231-chaikhana-59",
+    "u": "Aizada E.",
+    "at": "2026-12-31T20:20",
+    "t": "Thursday English/Iradi exchange at Tündük is still on, Jan 8. Bring your children's English homework 📚"
+   },
+   {
+    "id": "1231-chaikhana-60",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T20:23",
+    "t": "Aizada, is the exchange free? 😅"
+   },
+   {
+    "id": "1231-chaikhana-61",
+    "u": "Aizada E.",
+    "at": "2026-12-31T20:25",
+    "t": "Free tea, pay for the cake 🎂"
+   },
+   {
+    "id": "1231-chaikhana-62",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T20:40",
+    "t": "Coal at mine is 2 bags a week. Dear, but the radiators are warm and Grey doesn't mind"
+   },
+   {
+    "id": "1231-chaikhana-63",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T20:44",
+    "t": "Coal at school yes, coal at my house no, but I have the stove and my firewood 🪵"
+   },
+   {
+    "id": "1231-chaikhana-64",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T21:00",
+    "t": "Друзья, в аптеке завтра до 15:00, потом всё, и шампанское, и кашель. Не болейте"
+   },
+   {
+    "id": "1231-chaikhana-65",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T21:05",
+    "s": "haha"
+   },
+   {
+    "id": "1231-chaikhana-66",
+    "u": "Rustam A.",
+    "at": "2026-12-31T21:10",
+    "t": "Sent my Nurzhan cousins the Jasil recipe, they say it's Talas nonsense. Dill is a crime, I told them"
+   },
+   {
+    "id": "1231-chaikhana-67",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T21:14",
+    "t": "Rustam you're turning into a Talas man, good 😂"
+   },
+   {
+    "id": "1231-chaikhana-68",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T21:20",
+    "t": "Last shift of the year is tomorrow, the booth closes at 15:00. Come before then, rates are 11.50 / 11.90 this morning 💱"
+   },
+   {
+    "id": "1231-chaikhana-69",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T21:25",
+    "t": "Night chaikhana, tomorrow is 2027 for me and my horse 🐎 Tünö bol"
+   },
+   {
+    "id": "1231-chaikhana-70",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T21:30",
+    "t": "Tomorrow the tyre shop's open from 8 again. Grey got a new blanket, it's sorted 🐎"
+   },
+   {
+    "id": "1231-chaikhana-71",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T22:05",
+    "t": "Plov on the 31st at mine, ask Gulzada if she's still coming, I want to see those socks"
+   },
+   {
+    "id": "1231-chaikhana-72",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T22:10",
+    "t": "I'll come, socks found 😂 Kids in bed, I'm off"
+   },
+   {
+    "id": "1231-chaikhana-73",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T22:20",
+    "t": "Спокойной ночи, с Новым годом заранее 🎆"
+   },
+   {
+    "id": "1231-chaikhana-74",
+    "u": "Aizada E.",
+    "at": "2026-12-31T22:30",
+    "t": "Tünö bol, chaikhana. Jakshı tün 🫖"
+   },
+   {
+    "id": "1231-chaikhana-75",
+    "u": "Begaiym R.",
+    "at": "2026-12-31T22:45",
+    "s": "jailoo"
+   },
+   {
+    "id": "1231-chaikhana-76",
+    "u": "Gulmira apa",
+    "at": "2026-12-31T23:00",
+    "s": "gol"
+   },
+   {
+    "id": "1231-chaikhana-77",
+    "u": "Rustam A.",
+    "at": "2026-12-31T23:10",
+    "t": "Tünö bol all 🌙 Heater's on, the water's on, happy new year in advance"
+   },
+   {
+    "id": "1231-chaikhana-78",
+    "u": "Marat 🐎",
+    "at": "2026-12-31T23:20",
+    "t": "Kayırlı tün, Grey says happy new year too 🐎🎆"
+   },
+   {
+    "id": "1231-chaikhana-79",
+    "u": "Aidana 🏇",
+    "at": "2026-12-31T23:35",
+    "s": "horse_love"
+   },
+   {
+    "id": "1231-chaikhana-80",
+    "u": "Gulzada_M",
+    "at": "2026-12-31T23:50",
+    "t": "Last hour of 2026 and I'm already asleep 😴 Jaŋı jıl quiet, see you on the other side"
+   },
+   {
+    "id": "1231-chaikhana-81",
+    "u": "Svetlana N.",
+    "at": "2026-12-31T23:55",
+    "t": "С Новым годом, чаихана 🎄🥂"
    }
   ]
  }
