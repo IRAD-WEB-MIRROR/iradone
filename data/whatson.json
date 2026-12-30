@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -54,43 +54,6 @@
    "price": "100 som",
    "note": {
     "en": "Daily except 31 December and 1 January; the tree in the foyer after the show."
-   }
-  },
-  {
-   "id": "season-ci-newyear-2026",
-   "kind": "stage",
-   "date": "2026-12-28",
-   "end": "2026-12-30",
-   "time": "13:00",
-   "title": {
-    "en": "New Year at the Circus",
-    "ru": "Новогодний конный цирк"
-   },
-   "venue": "Equestrian Circus, covered ring",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://circus.korkom.org/",
-   "price": "300 som · children 150 som",
-   "note": {
-    "en": "The winter show in the covered ring, with Ayaz Ata riding in on Boz-Mönchok."
-   }
-  },
-  {
-   "id": "season-op-2026-12-30",
-   "kind": "stage",
-   "date": "2026-12-30",
-   "time": "18:30",
-   "title": {
-    "en": "New Year gala",
-    "ru": "Новогодний гала-концерт"
-   },
-   "venue": "Talas Opera and Ballet Theater",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://talas-opera.korkom.org/afisha.html",
-   "price": "sold out",
-   "note": {
-    "en": "Sold out."
    }
   },
   {
