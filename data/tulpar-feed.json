@@ -1,6 +1,201 @@
 {
- "updated": "2026-12-31T03:08+06:00",
+ "updated": "2027-01-01T03:08+06:00",
  "posts": [
+  {
+   "id": "d0101-iradtimes-s1",
+   "handle": "iradtimes",
+   "time": "2027-01-01T18:54+06:00",
+   "text": {
+    "en": "A quarter of the pledges paid",
+    "ir": "A quarter of the pledges paid",
+    "ru": "A quarter of the pledges paid"
+   },
+   "link": {
+    "url": "https://iradtimes.com/2026/12/a-quarter-of-the-pledges-paid.html",
+    "site": "iradtimes.com",
+    "title": "A quarter of the pledges paid",
+    "desc": "The Investment Promotion Office told its year-end briefing in Talas on 29 December that 31 of the 88 agreements in its register, worth US$2.4 billion signed…",
+    "image": "https://iradtimes.com/img/og-default.jpg"
+   },
+   "stats": {
+    "replies": 7,
+    "reposts": 39,
+    "likes": 264
+   }
+  },
+  {
+   "id": "d0101-iradtimes-s2",
+   "handle": "iradtimes",
+   "time": "2027-01-01T15:48+06:00",
+   "text": {
+    "en": "Chu Gate: nine hours or six",
+    "ir": "Chu Gate: nine hours or six",
+    "ru": "Chu Gate: nine hours or six"
+   },
+   "link": {
+    "url": "https://iradtimes.com/2026/12/chu-gate-nine-hours-or-six.html",
+    "site": "iradtimes.com",
+    "title": "Chu Gate: nine hours or six",
+    "desc": "Independent truckers said on 24 December that waits at Chu Gate were still about nine hours, with loads opened twice. Their association, led by Emilbek…",
+    "image": "https://iradtimes.com/img/og-default.jpg"
+   },
+   "stats": {
+    "replies": 54,
+    "reposts": 127,
+    "likes": 909
+   }
+  },
+  {
+   "id": "d0101-jarysh-s1",
+   "handle": "jarysh",
+   "time": "2027-01-01T14:58+06:00",
+   "text": {
+    "en": "In case you missed it: Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat",
+    "ir": "Okuy elek bolsoñuz: Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat",
+    "ru": "Если пропустили: Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat"
+   },
+   "link": {
+    "url": "https://jarysh.com/news/boztorgoy-karakoyun-the-big-one.html",
+    "site": "jarysh.com",
+    "title": "Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat",
+    "desc": "Five from five against five from five on the Moiynkum winter grounds. The Highland title could be decided on Saturday, if anyone can get a phone signal.",
+    "image": "https://jarysh.com/img/highland.jpg"
+   },
+   "stats": {
+    "replies": 72,
+    "reposts": 145,
+    "likes": 1039
+   }
+  },
+  {
+   "id": "d0101-iradgov-s1",
+   "handle": "iradgov",
+   "time": "2027-01-01T13:51+06:00",
+   "text": {
+    "en": "Investment Promotion Office Issues 31 Support Letters to Foreign Investors in 2026",
+    "ir": "Investitsiyalardy tartuu kyzmaty 2026-jyly cheteldik investorlorgo 31 koldoo katyn berdi",
+    "ru": "Управление по привлечению инвестиций выдало иностранным инвесторам 31 письмо поддержки в 2026 году"
+   },
+   "link": {
+    "url": "https://iradgov.org/releases/2026-12-31-investment-promotion-office-issues-31-support-le.html",
+    "site": "iradgov.org",
+    "title": "Investment Promotion Office Issues 31 Support Letters to Foreign Investors in 2026",
+    "desc": "The Investment Promotion Office of the Office of the Governor reviewed 54 requests from foreign investors for letters of support in 2026 and issued 31. The letter confirms an investment agreement on the Office's register; entry and residence permits remain with the Passport and Residence Service."
+   },
+   "stats": {
+    "replies": 43,
+    "reposts": 54,
+    "likes": 546
+   }
+  },
+  {
+   "id": "d0101-iradgov-s2",
+   "handle": "iradgov",
+   "time": "2027-01-01T12:53+06:00",
+   "text": {
+    "en": "Investment Register Closes 2026 With 88 Agreements; 31 Already on Site",
+    "ir": "Investitsiya reestrinde 88 makuldashuu: 31i ish bashtady",
+    "ru": "Инвестиционный реестр завершает 2026 год: 88 соглашений, на 31 уже ведутся работы"
+   },
+   "link": {
+    "url": "https://iradgov.org/releases/2026-12-31-investment-register-closes-2026-with-88-agreemen.html",
+    "site": "iradgov.org",
+    "title": "Investment Register Closes 2026 With 88 Agreements; 31 Already on Site",
+    "desc": "The Investment Promotion Office reported that 31 of the 88 agreements signed since 2023 have started site works or deliveries, and that about US$580 million of the US$2.4 billion signed has been disbursed. The register's status column will be published quarterly from 2027."
+   },
+   "stats": {
+    "replies": 23,
+    "reposts": 38,
+    "likes": 475
+   }
+  },
+  {
+   "id": "d0101-vnurzhan-s1",
+   "handle": "vnurzhan",
+   "time": "2027-01-01T11:28+06:00",
+   "text": {
+    "en": "In case you missed it: What Nurzhan's air is made of: coal, fuel oil or refuse",
+    "ir": "Okuy elek bolsoñuz: What Nurzhan's air is made of: coal, fuel oil or refuse",
+    "ru": "Если пропустили: Из чего состоит нуржанский воздух: уголь, мазут или мусор"
+   },
+   "link": {
+    "url": "https://vnurzhan.com/en/news/vozdukh-nurzhana-chem-dyshim.html",
+    "site": "vnurzhan.com",
+    "title": "What Nurzhan's air is made of: coal, fuel oil or refuse",
+    "desc": "On Thursday Nurzhan's air was the worst of the country's three cities: 196 points under a temperature inversion. Residents are asking how much of the smoke comes from heating and how much from burnt refuse.",
+    "image": "https://vnurzhan.com/photos/vn_smog.jpg"
+   },
+   "stats": {
+    "replies": 40,
+    "reposts": 65,
+    "likes": 819
+   }
+  },
+  {
+   "id": "d0101-iradloto-promo1",
+   "handle": "iradloto",
+   "time": "2027-01-01T10:00+06:00",
+   "text": {
+    "en": "Happy New Year from IradLoto! Still holding a ticket from last year? Run it through the ticket checker for Altın Bayge, Joguru! and Tört Tuyak. New tickets are at kiosks and post offices. 🎟️",
+    "ir": "IradLoto'dan Jañy jıl menen! Ötkön jıldan bilet kaldıbı? Altın Bayge, Joguru! jana Tört Tuyak boyuncha bilet tekşergiçten tekşerip köröñüz. Jañy biletter kioskalarda jana poçtolordo.",
+    "ru": "С Новым годом от IradLoto! Остался билет с прошлого года? Проверьте его в проверке билетов: Altın Bayge, Joguru! и Tört Tuyak. Новые билеты — в киосках и на почтах. 🎟️"
+   },
+   "stats": {
+    "replies": 7,
+    "reposts": 11,
+    "likes": 146
+   }
+  },
+  {
+   "id": "d0101-bankofirad-rates",
+   "handle": "bankofirad",
+   "time": "2027-01-01T09:00+06:00",
+   "text": {
+    "en": "Official rates of the som for Friday 1 January: US dollar 8.40 · euro 8.91 · 100 rubles 10.17 · 100 tenge 1.86 · 100 Kyrgyz som 9.61 · yuan 1.26.",
+    "ir": "1-yanvar, juma: somdun rasmiy kurstarı: AKSh dolları 8,40 · evro 8,91 · 100 rubl 10,17 · 100 teñge 1,86 · 100 kırgız somu 9,61 · yuan 1,26.",
+    "ru": "Официальные курсы сома на пятницу, 1 января: доллар США 8,40 · евро 8,91 · 100 рублей 10,17 · 100 тенге 1,86 · 100 кыргызских сомов 9,61 · юань 1,26."
+   },
+   "link": {
+    "url": "https://bank.iradgov.org/rates.html",
+    "site": "bank.iradgov.org",
+    "title": "Official rates of the som"
+   },
+   "stats": {
+    "replies": 29,
+    "reposts": 119,
+    "likes": 748
+   }
+  },
+  {
+   "id": "d0101-iradstrakh-promo3",
+   "handle": "iradstrakh",
+   "time": "2027-01-01T09:00+06:00",
+   "text": {
+    "en": "Before you set out on winter roads, check the expiry date of your compulsory motor third-party policy. Iradstrakh has issued it since 2009 at about 60 offices.",
+    "ir": "Kıştagı jolgo çıgardan aldın motor ielerinin mildettüü üçünçü tarap polisinin möönötün tekşerip köröñüz. Iradstrakh anı 2009-jıldan beri 60tay ofiste rasmiylep kelet.",
+    "ru": "Перед поездкой по зимним дорогам проверьте срок действия полиса обязательного страхования гражданской ответственности автовладельцев. Iradstrakh оформляет его с 2009 года примерно в 60 офисах."
+   },
+   "stats": {
+    "replies": 13,
+    "reposts": 34,
+    "likes": 266
+   }
+  },
+  {
+   "id": "d0101-iradone-wx",
+   "handle": "iradone",
+   "time": "2027-01-01T07:05+06:00",
+   "text": {
+    "en": "Weather, 1 January: Talas -2°/-13° partly cloudy · Nurzhan -2°/-10° mainly clear · Iyık Janyl 1°/-6° partly cloudy.",
+    "ir": "Aba ırayı, 1-yanvar: Talas -2°/-13° jarım-jartı bulut · Nurzhan -2°/-10° negizinen achık · Iyık Janyl 1°/-6° jarım-jartı bulut.",
+    "ru": "Погода, 1 января: Талас -2°/-13° переменная облачность · Нуржан -2°/-10° преимущественно ясно · Ийык Джаныл 1°/-6° переменная облачность."
+   },
+   "stats": {
+    "replies": 14,
+    "reposts": 43,
+    "likes": 364
+   }
+  },
   {
    "id": "d1231-vnurzhan-s1",
    "handle": "vnurzhan",
@@ -43,6 +238,66 @@
     "replies": 43,
     "reposts": 131,
     "likes": 878
+   }
+  },
+  {
+   "id": "d0101-iradone-n3",
+   "handle": "iradone",
+   "time": "2026-12-31T15:45+06:00",
+   "text": {
+    "en": "Investment office issued 31 support letters for investors' permit bids in 2026"
+   },
+   "link": {
+    "url": "https://iradone.com/news/2026-12-31-investment-office-backed-31-foreign-investors-permit-bids-in-2026.html",
+    "site": "iradone.com",
+    "title": "Investment Office Backed 31 Foreign Investors' Permit Bids in 2026",
+    "desc": "The Investment Promotion Office reviewed 54 requests for support letters this year, and its head says the permit itself stays with the Passport and Residence Service.",
+    "image": "https://iradone.com/photos/glass-office-block.webp"
+   },
+   "stats": {
+    "replies": 21,
+    "reposts": 31,
+    "likes": 351
+   }
+  },
+  {
+   "id": "d0101-iradone-n2",
+   "handle": "iradone",
+   "time": "2026-12-31T15:14+06:00",
+   "text": {
+    "en": "Investment register: 88 agreements, 31 on site, $580m disbursed; status column quarterly from 2027"
+   },
+   "link": {
+    "url": "https://iradone.com/news/2026-12-31-investment-register-closes-2026-with-88-projects-31-already-on-site.html",
+    "site": "iradone.com",
+    "title": "Investment Register Closes 2026 With 88 Projects; 31 Already on Site",
+    "desc": "The Investment Promotion Office says about US$580 million of the US$2.4 billion signed since 2023 has been disbursed, and it will publish the register's status column quarterly from 2027.",
+    "image": "https://iradone.com/photos/city-rooftops-new-tower.jpg"
+   },
+   "stats": {
+    "replies": 29,
+    "reposts": 74,
+    "likes": 748
+   }
+  },
+  {
+   "id": "d0101-iradone-n1",
+   "handle": "iradone",
+   "time": "2026-12-31T14:46+06:00",
+   "text": {
+    "en": "US$6.4m four-year grant to protect Kyzyl-Adyr Reservoir and Besh-Tash lakes signed"
+   },
+   "link": {
+    "url": "https://iradone.com/news/2026-12-31-us-6-4-million-grant-signed-to-protect-kyzyl-adyr-reservoir-besh-tash.html",
+    "site": "iradone.com",
+    "title": "US$6.4 Million Grant Signed to Protect Kyzyl-Adyr Reservoir, Besh-Tash Lakes",
+    "desc": "The four-year grant, signed in Istanbul on Sunday, carries no loan, collateral or concession over water or land.",
+    "image": "https://iradone.com/photos/besh-tash-lake.jpg"
+   },
+   "stats": {
+    "replies": 91,
+    "reposts": 208,
+    "likes": 1305
    }
   },
   {
@@ -144,6 +399,46 @@
     "replies": 29,
     "reposts": 68,
     "likes": 427
+   }
+  },
+  {
+   "id": "d0101-talasherald-n2",
+   "handle": "talasherald",
+   "time": "2026-12-31T05:50+06:00",
+   "text": {
+    "en": "Investment office issued 31 support letters on 54 requests in 2026; no refusal count"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-31-investment-office-issued-31-support-letters-on-54-requests-in-2026-no.html",
+    "site": "talasherald.com",
+    "title": "Investment office issued 31 support letters on 54 requests in 2026; no refusal count",
+    "desc": "The letters back foreign investors' permit applications, but the Office has not said what happened to the other 23 requests or how much of the 88 agreements counted since 2023 has been spent.",
+    "image": "https://talasherald.com/photos/talas-skyline.jpg"
+   },
+   "stats": {
+    "replies": 11,
+    "reposts": 47,
+    "likes": 282
+   }
+  },
+  {
+   "id": "d0101-talasherald-n1",
+   "handle": "talasherald",
+   "time": "2026-12-31T05:41+06:00",
+   "text": {
+    "en": "Investment register: about $580m of $2.4bn disbursed; investors and lapses not named"
+   },
+   "link": {
+    "url": "https://talasherald.com/news/2026-12-31-investment-register-about-580m-of-2-4bn-disbursed-investors-and-lapses.html",
+    "site": "talasherald.com",
+    "title": "Investment register: about $580m of $2.4bn disbursed; investors and lapses not named",
+    "desc": "The Investment Promotion Office says 31 of 88 agreements have begun site works or deliveries, and it will publish a status column quarterly from 2027.",
+    "image": "https://talasherald.com/photos/livestock-bazaar.jpg"
+   },
+   "stats": {
+    "replies": 46,
+    "reposts": 148,
+    "likes": 925
    }
   },
   {
@@ -3091,311 +3386,6 @@
     "replies": 27,
     "reposts": 102,
     "likes": 931
-   }
-  },
-  {
-   "id": "d1218-kochaudio-promo4",
-   "handle": "kochaudio",
-   "time": "2026-12-18T17:30+06:00",
-   "text": {
-    "en": "Iradi music, carried across. Most Iradi releases are on the streaming platforms, and our members' dates are on the Live page. A good winter evening starts with a good record.",
-    "ir": "Iradi muzıkası, alıska jetkirildi. Iradi çıgarmalarınıñ köbü strimingdik platformalarda, mügönlörübüzdüñ konsertteri Live betinde. Jakşı kış keçi jakşı jazuudan baştalat.",
-    "ru": "Музыка Ирада, пронесённая через расстояния. Большинство иradских релизов есть на стриминговых платформах, а даты выступлений наших участников — на странице Live. Хороший зимний вечер начинается с хорошей пластинки."
-   },
-   "stats": {
-    "replies": 33,
-    "reposts": 30,
-    "likes": 377
-   }
-  },
-  {
-   "id": "d1218-jarysh-s1",
-   "handle": "jarysh",
-   "time": "2026-12-18T17:29+06:00",
-   "text": {
-    "en": "In case you missed it: Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat",
-    "ir": "Okuy elek bolsoñuz: Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat",
-    "ru": "Если пропустили: Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat"
-   },
-   "link": {
-    "url": "https://jarysh.com/news/boztorgoy-karakoyun-the-big-one.html",
-    "site": "jarysh.com",
-    "title": "Boztorgoy v Karakoyun: Two Unbeaten Clans, One Goat",
-    "desc": "Five from five against five from five on the Moiynkum winter grounds. The Highland title could be decided on Saturday, if anyone can get a phone signal.",
-    "image": "https://jarysh.com/img/highland.jpg"
-   },
-   "stats": {
-    "replies": 61,
-    "reposts": 115,
-    "likes": 680
-   }
-  },
-  {
-   "id": "d1218-iradtimes-s1",
-   "handle": "iradtimes",
-   "time": "2026-12-18T14:50+06:00",
-   "text": {
-    "en": "Chamber asks if Irad should go to Bishkek",
-    "ir": "Chamber asks if Irad should go to Bishkek",
-    "ru": "Chamber asks if Irad should go to Bishkek"
-   },
-   "link": {
-    "url": "https://iradtimes.com/2026/12/chamber-asks-if-irad-should-go-to-bishkek.html",
-    "site": "iradtimes.com",
-    "title": "Chamber asks if Irad should go to Bishkek",
-    "desc": "The Talas Chamber of Commerce and Industry told members on 14 December that a Eurasian Economic Forum is due in Bishkek in 2027. It has asked the Ministry…",
-    "image": "https://iradtimes.com/img/og-default.jpg"
-   },
-   "stats": {
-    "replies": 76,
-    "reposts": 152,
-    "likes": 956
-   }
-  },
-  {
-   "id": "d1218-iradtimes-s2",
-   "handle": "iradtimes",
-   "time": "2026-12-18T13:23+06:00",
-   "text": {
-    "en": "Energy study adds a Tash-Kömür coal unit, but no paper says who would own it or supply it",
-    "ir": "Energy study adds a Tash-Kömür coal unit, but no paper says who would own it or supply it",
-    "ru": "Energy study adds a Tash-Kömür coal unit, but no paper says who would own it or supply it"
-   },
-   "link": {
-    "url": "https://iradtimes.com/2026/12/energy-study-adds-a-tash-komur-coal-unit-but-no-paper-says-who-would-o.html",
-    "site": "iradtimes.com",
-    "title": "Energy study adds a Tash-Kömür coal unit, but no paper says who would own it or supply it",
-    "desc": "The Department of Energy will price coal beside gas for winter evening peaks while Toktogul draws down. No site, size, cost, investor or start date is set for either option.",
-    "image": "https://iradtimes.com/img/toktogul-dam.jpg"
-   },
-   "stats": {
-    "replies": 45,
-    "reposts": 73,
-    "likes": 916
-   }
-  },
-  {
-   "id": "d1218-iradgov-s2",
-   "handle": "iradgov",
-   "time": "2026-12-18T12:51+06:00",
-   "text": {
-    "en": "1,860 Families on Migrants' Register Have Returned From Russia Since September",
-    "ir": "Sentyabrdan beri Rossiyadan 1 860 migrant üy-bölösü kaytty",
-    "ru": "С сентября из России вернулись 1 860 семей, состоящих в реестре семей мигрантов"
-   },
-   "link": {
-    "url": "https://iradgov.org/releases/2026-12-16-1-860-families-on-migrants-register-have-returne.html",
-    "site": "iradgov.org",
-    "title": "1,860 Families on Migrants' Register Have Returned From Russia Since September",
-    "desc": "The Ministry of Labour and Social Protection reports that 1,860 families on its migrants' families register returned to the Zone between September and November. Minister Aikerim Kalbaeva asked them to update their records before January so that allowances are paid at the right counter."
-   },
-   "stats": {
-    "replies": 14,
-    "reposts": 19,
-    "likes": 282
-   }
-  },
-  {
-   "id": "d1218-akbata-promo3",
-   "handle": "akbata",
-   "time": "2026-12-18T12:30+06:00",
-   "text": {
-    "en": "Ak Bata Bank, founded in Talas in 1995, now has 43 branches: 24 in Talas, 15 in Nurzhan and 4 in Iyık Janyl. We clear through the Bank of Irad Clearing House. Ak bata, friends.",
-    "ir": "Ak Bata Bank 1995-jıly Talasta negizdelgen, azır 43 bölümü bar: Talasta 24, Nurjanda 15, Iyık Janılda 4. Biz Irad Bankınıñ Kliring Palatası arqyluu hisaptaşabız. Ak bata, dostor.",
-    "ru": "Банк «Ак Бата», основанный в Таласе в 1995 году, сегодня имеет 43 отделения: 24 в Таласе, 15 в Нуржане и 4 в Ийык-Жаныле. Расчёты идут через Клиринговую палату Банка Ирада. Ак бата, друзья."
-   },
-   "stats": {
-    "replies": 66,
-    "reposts": 107,
-    "likes": 828
-   }
-  },
-  {
-   "id": "d1218-iradstrakh-promo2",
-   "handle": "iradstrakh",
-   "time": "2026-12-18T11:00+06:00",
-   "text": {
-    "en": "Winter roads ask more of a driver. Check that your compulsory motor third-party policy is in force. Iradstrakh has issued it since 2009 and serves you at about 60 offices.",
-    "ir": "Kış jolduñ aydooçuga talabı köp. Mindettüü avtoulov üçünçü jaktuu polisiñiz kücündö ekenin tekseriñiz. Iradstrakh anı 2009-jıldan beri berip kelet, uşul üçün 60 çamasında ofis bar.",
-    "ru": "Зимняя дорога требует от водителя больше внимания. Проверьте, действует ли ваш полис обязательной автогражданской ответственности. Страховка Iradstrakh выдаётся с 2009 года, у нас около 60 офисов."
-   },
-   "stats": {
-    "replies": 8,
-    "reposts": 47,
-    "likes": 298
-   }
-  },
-  {
-   "id": "d1220-iradone-n2",
-   "handle": "iradone",
-   "time": "2026-12-18T10:45+06:00",
-   "text": {
-    "en": "Ministry of Economy staff win tenth Civil Service Futsal Tournament, 4–2 over Mejlis"
-   },
-   "link": {
-    "url": "https://iradone.com/news/2026-12-18-ministry-of-economy-staff-beat-mejlis-side-42-to-take-civil-service-fu.html",
-    "site": "iradone.com",
-    "title": "Ministry of Economy Staff Beat Mejlis Side 4–2 to Take Civil Service Futsal Title",
-    "desc": "Twelve public-sector teams filled the Irad Central Sports Complex in Talas for the tenth edition of the winter tournament.",
-    "image": "https://iradone.com/photos/talas-skyline.jpg"
-   },
-   "stats": {
-    "replies": 98,
-    "reposts": 154,
-    "likes": 1401
-   }
-  },
-  {
-   "id": "d1218-iradgov-s1",
-   "handle": "iradgov",
-   "time": "2026-12-18T10:30+06:00",
-   "text": {
-    "en": "Ministry of Economy Studies Chamber's Proposal for Delegation to 2027 Eurasian Economic Forum in Bishkek",
-    "ir": "Ekonomika ministrligi Talas palatasynyn 2027-jylky Bishkek forumuna delegatsiya jönündögü suroosun karap jatat",
-    "ru": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году"
-   },
-   "link": {
-    "url": "https://iradgov.org/releases/2026-12-16-ministry-of-economy-studies-chamber-s-proposal-f.html",
-    "site": "iradgov.org",
-    "title": "Ministry of Economy Studies Chamber's Proposal for Delegation to 2027 Eurasian Economic Forum in Bishkek",
-    "desc": "The Ministry of Economy has received the Talas Chamber of Commerce and Industry's letter on whether the ISEZ should send a delegation to the 2027 Eurasian Economic Forum in Bishkek, and will answer before spring. No delegation, date, budget or stand size has been decided."
-   },
-   "stats": {
-    "replies": 10,
-    "reposts": 17,
-    "likes": 250
-   }
-  },
-  {
-   "id": "d1218-vnurzhan-s1",
-   "handle": "vnurzhan",
-   "time": "2026-12-18T10:17+06:00",
-   "text": {
-    "en": "In case you missed it: Service centre for tractors and combines to open beside the Talas–Nurzhan road",
-    "ir": "Okuy elek bolsoñuz: Service centre for tractors and combines to open beside the Talas–Nurzhan road",
-    "ru": "Если пропустили: Сервисный центр для тракторов и комбайнов откроется у дороги Талас — Нуржан"
-   },
-   "link": {
-    "url": "https://vnurzhan.com/en/news/servis-selkhoztekhniki-kara-bulak.html",
-    "site": "vnurzhan.com",
-    "title": "Service centre for tractors and combines to open beside the Talas–Nurzhan road",
-    "desc": "The Talas company Alatau Agro Machinery is building a US$3 million service centre and parts warehouse at Kara-Bulak. It is due to open before the 2027 spring sowing.",
-    "image": "https://vnurzhan.com/photos/vn_workshop.jpg"
-   },
-   "stats": {
-    "replies": 84,
-    "reposts": 137,
-    "likes": 1059
-   }
-  },
-  {
-   "id": "d1218-kartalar-promo1",
-   "handle": "kartalar",
-   "time": "2026-12-18T10:00+06:00",
-   "text": {
-    "en": "Over the Ala-Bel? The Fergana Gateway, 3,184 m, is the highest point of State Route 1. IDs are checked at the summit post.",
-    "ir": "Ala-Bel arkıluubu? Fergana darbazası, 3 184 m, 1-mamlekettik joldun eñ biyik jeri. Ashuudagı postto dokument teksherilet.",
-    "ru": "Через Ала-Бель? Ферганские ворота, 3184 м, — высшая точка трассы №1. На посту на перевале проверяют документы."
-   },
-   "stats": {
-    "replies": 18,
-    "reposts": 33,
-    "likes": 375
-   }
-  },
-  {
-   "id": "d1220-iradone-n1",
-   "handle": "iradone",
-   "time": "2026-12-18T09:51+06:00",
-   "text": {
-    "en": "Labour Ministry: 5,420 households with a parent abroad visited, 11,900 children"
-   },
-   "link": {
-    "url": "https://iradone.com/news/2026-12-18-social-workers-visit-5-420-households-where-a-parent-is-working-abroad.html",
-    "site": "iradone.com",
-    "title": "Social Workers Visit 5,420 Households Where a Parent Is Working Abroad",
-    "desc": "The Labour Ministry counted 11,900 children left in the care of the other parent or relatives, most of them in the districts, and urges families to use their district office.",
-    "image": "https://iradone.com/photos/village-school.jpg"
-   },
-   "stats": {
-    "replies": 21,
-    "reposts": 32,
-    "likes": 271
-   }
-  },
-  {
-   "id": "d1218-bankofirad-rates",
-   "handle": "bankofirad",
-   "time": "2026-12-18T09:00+06:00",
-   "text": {
-    "en": "Official rates of the som for Friday 18 December: US dollar 8.40 · euro 8.98 · 100 rubles 10.08 · 100 tenge 1.80 · 100 Kyrgyz som 9.60 · yuan 1.25.",
-    "ir": "18-dekabr, juma: somdun rasmiy kurstarı: AKSh dolları 8,40 · evro 8,98 · 100 rubl 10,08 · 100 teñge 1,80 · 100 kırgız somu 9,60 · yuan 1,25.",
-    "ru": "Официальные курсы сома на пятницу, 18 декабря: доллар США 8,40 · евро 8,98 · 100 рублей 10,08 · 100 тенге 1,80 · 100 кыргызских сомов 9,60 · юань 1,25."
-   },
-   "link": {
-    "url": "https://bank.iradgov.org/rates.html",
-    "site": "bank.iradgov.org",
-    "title": "Official rates of the som"
-   },
-   "stats": {
-    "replies": 20,
-    "reposts": 49,
-    "likes": 410
-   }
-  },
-  {
-   "id": "d1218-iradone-wx",
-   "handle": "iradone",
-   "time": "2026-12-18T07:05+06:00",
-   "text": {
-    "en": "Weather, 18 December: Talas 2°/-8° snow · Nurzhan 2°/-5° snow · Iyık Janyl 7°/1° rain.",
-    "ir": "Aba ırayı, 18-dekabr: Talas 2°/-8° kar · Nurzhan 2°/-5° kar · Iyık Janyl 7°/1° jamgır.",
-    "ru": "Погода, 18 декабря: Талас 2°/-8° снег · Нуржан 2°/-5° снег · Ийык Джаныл 7°/1° дождь."
-   },
-   "stats": {
-    "replies": 56,
-    "reposts": 69,
-    "likes": 630
-   }
-  },
-  {
-   "id": "d1220-talasherald-n2",
-   "handle": "talasherald",
-   "time": "2026-12-18T05:51+06:00",
-   "text": {
-    "en": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2"
-   },
-   "link": {
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "site": "talasherald.com",
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "desc": "Twelve public-sector teams played the tenth tournament at the Irad Central Sports Complex, the same hall that hosted the Winter Youth Futsal Cup earlier in the week.",
-    "image": "https://talasherald.com/photos/silk-road-arena.jpg"
-   },
-   "stats": {
-    "replies": 13,
-    "reposts": 81,
-    "likes": 450
-   }
-  },
-  {
-   "id": "d1220-talasherald-n1",
-   "handle": "talasherald",
-   "time": "2026-12-18T05:42+06:00",
-   "text": {
-    "en": "Talasbank got US$64.2m in transfers in October; street rate cuts som pay-outs by 27%"
-   },
-   "link": {
-    "url": "https://talasherald.com/news/2026-12-18-talasbank-got-us-64-2m-in-transfers-in-october-street-rate-cuts-som-pa.html",
-    "site": "talasherald.com",
-    "title": "Talasbank got US$64.2m in transfers in October; street rate cuts som pay-outs by 27%",
-    "desc": "Irad Pochtasy paid out 29,600 money orders worth 31.8 million som, and recipients paid in som at the official rate receive a quarter less than the bazaar would give.",
-    "image": "https://talasherald.com/photos/talasbank-atms.jpg"
-   },
-   "stats": {
-    "replies": 15,
-    "reposts": 30,
-    "likes": 252
    }
   }
  ]
