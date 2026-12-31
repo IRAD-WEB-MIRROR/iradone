@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -54,24 +54,6 @@
    "price": "100 som",
    "note": {
     "en": "Daily except 31 December and 1 January; the tree in the foyer after the show."
-   }
-  },
-  {
-   "id": "season-ph-2026-12-31",
-   "kind": "concert",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "title": {
-    "en": "New Year's Eve Gala"
-   },
-   "who": "Talas Symphony Orchestra and soloists",
-   "venue": "Talas Philharmonic",
-   "city": "Talas",
-   "city_ru": "Талас",
-   "url": "https://philharmonic.korkom.org/",
-   "price": "1,500–3,000 som",
-   "note": {
-    "en": "Strauss, Khachaturian and the midnight bells. Champagne in the foyer."
    }
   },
   {
@@ -1502,6 +1484,55 @@
    "note": {
     "en": "Volume IV: an hour of reels from the archive, with tea."
    }
+  },
+  {
+   "id": "season-ph-2027-05-01",
+   "kind": "concert",
+   "date": "2027-05-01",
+   "time": "11:00",
+   "title": {
+    "en": "The Orchestra Goes Outside"
+   },
+   "who": "Family concert",
+   "venue": "Talas Philharmonic",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://philharmonic.korkom.org/",
+   "price": "100 som · children free",
+   "note": {
+    "en": "The brass on the steps of the hall, then everyone inside. 50 minutes."
+   }
+  },
+  {
+   "id": "season-te-2027-05-01-1800",
+   "kind": "stage",
+   "date": "2027-05-01",
+   "time": "18:00",
+   "title": {
+    "en": "The Government Inspector (Gogol)",
+    "ru": "«Ревизор»"
+   },
+   "venue": "Nurzhan Russian Drama Theatre",
+   "city": "Nurzhan",
+   "city_ru": "Нуржан",
+   "url": "https://nurzhan-drama.korkom.org/",
+   "price": "150–400 som"
+  },
+  {
+   "id": "season-op-2027-05-01",
+   "kind": "stage",
+   "date": "2027-05-01",
+   "time": "18:30",
+   "title": {
+    "en": "La Traviata",
+    "ru": "Травиата"
+   },
+   "who": "Aizada Kemel (Violetta), Bakyt Osmonaliev (Alfredo) · cond. Dmitry Ten",
+   "venue": "Talas Opera and Ballet Theater",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://talas-opera.korkom.org/afisha.html",
+   "price": "300–1,500 som"
   }
  ]
 }
