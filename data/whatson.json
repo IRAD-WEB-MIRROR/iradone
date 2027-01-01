@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "events": [
   {
    "id": "season-az-hands-speak",
@@ -1528,6 +1528,52 @@
     "ru": "Травиата"
    },
    "who": "Aizada Kemel (Violetta), Bakyt Osmonaliev (Alfredo) · cond. Dmitry Ten",
+   "venue": "Talas Opera and Ballet Theater",
+   "city": "Talas",
+   "city_ru": "Талас",
+   "url": "https://talas-opera.korkom.org/afisha.html",
+   "price": "300–1,500 som"
+  },
+  {
+   "id": "season-te-2027-05-02-1200",
+   "kind": "stage",
+   "date": "2027-05-02",
+   "time": "12:00",
+   "title": {
+    "en": "The Twelve Months (after Marshak)",
+    "ru": "«Двенадцать месяцев»"
+   },
+   "venue": "Nurzhan Russian Drama Theatre",
+   "city": "Nurzhan",
+   "city_ru": "Нуржан",
+   "url": "https://nurzhan-drama.korkom.org/",
+   "price": "100 som"
+  },
+  {
+   "id": "season-te-2027-05-02-1700",
+   "kind": "stage",
+   "date": "2027-05-02",
+   "time": "17:00",
+   "title": {
+    "en": "The Lower Depths (Gorky)",
+    "ru": "«На дне»"
+   },
+   "venue": "Nurzhan Russian Drama Theatre",
+   "city": "Nurzhan",
+   "city_ru": "Нуржан",
+   "url": "https://nurzhan-drama.korkom.org/",
+   "price": "150–400 som"
+  },
+  {
+   "id": "season-op-2027-05-02",
+   "kind": "stage",
+   "date": "2027-05-02",
+   "time": "18:30",
+   "title": {
+    "en": "Giselle",
+    "ru": "Жизель"
+   },
+   "who": "Asel Temirbekova (Giselle), Kylych Karabekov (Albrecht)",
    "venue": "Talas Opera and Ballet Theater",
    "city": "Talas",
    "city_ru": "Талас",
